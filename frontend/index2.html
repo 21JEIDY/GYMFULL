@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GymFull | Inicio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/index2.css?v=1000">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         BARRA LATERAL
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <a href="index2.html" class="sidebar-logo">
+
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GymFull">
+            </span>
+
+            <span class="sidebar-logo-text">
+                Gym<span>Full</span>
+            </span>
+
+        </a>
+
+
+        <nav class="sidebar-menu">
+
+            <a href="index2.html" class="sidebar-link active">
+                <span class="sidebar-icon">⌂</span>
+                <span>Inicio</span>
+            </a>
+
+
+            <a href="rutinas.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Rutinas</span>
+            </a>
+
+
+            <a href="entrenadores.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Entrenadores</span>
+            </a>
+
+
+            <a href="clases.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Clases</span>
+            </a>
+
+
+            <a href="comunidad.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Comunidad</span>
+            </a>
+
+
+            <a href="perfil.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Mi perfil</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="sidebar-link logout">
+
+                <span class="sidebar-icon">
+                    ↪
+                </span>
+
+                <span>
+                    Cerrar sesión
+                </span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+    ====================================================== -->
+
+    <main class="dashboard">
+
+
+        <!-- =================================================
+             BARRA SUPERIOR
+        ================================================== -->
+
+        <header class="topbar">
+
+            <div class="welcome-user">
+
+                <div class="profile-photo">
+                    <span>👤</span>
+                </div>
+
+
+                <h1>
+                    Bienvenido
+                    <span id="nombreGrande">
+                        Usuario
+                    </span>
+                </h1>
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <div class="streak">
+
+                    <span class="streak-icon">
+                        🔥
+                    </span>
+
+                    <div>
+
+                        <strong id="rachaActual">
+                            0
+                        </strong>
+
+                        <small>
+                            días
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <button class="notification-button" id="notificationButton" type="button">
+                                    🔔
+                <span class="notification-dot"></span>
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             CONTENIDO
+        ================================================== -->
+
+        <div class="dashboard-content">
+
+
+            <!-- =================================================
+                 TU PROGRESO
+            ================================================== -->
+
+            <section class="dashboard-section">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            SEGUIMIENTO
+                        </span>
+
+                        <h2>
+                            Tu progreso
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="progress-grid">
+
+
+                    <article class="dashboard-card progress-card">
+
+                        <div class="card-top">
+
+                            <span class="card-icon">
+                                ⚖️
+                            </span>
+
+                            <span class="card-status">
+                                Actual
+                            </span>
+
+                        </div>
+
+
+                        <p>
+                            Peso
+                        </p>
+
+
+                        <strong class="card-number">
+                            -- <small>kg</small>
+                        </strong>
+
+
+                        <span class="card-info">
+                            Registra tu peso para comenzar
+                        </span>
+
+                    </article>
+
+
+
+                    <article class="dashboard-card progress-card">
+
+                        <div class="card-top">
+
+                            <span class="card-icon">
+                                ◉
+                            </span>
+
+                            <span class="card-status">
+                                Actual
+                            </span>
+
+                        </div>
+
+
+                        <p>
+                            Grasa
+                        </p>
+
+
+                        <strong class="card-number">
+                            -- <small>%</small>
+                        </strong>
+
+
+                        <span class="card-info">
+                            Consulta tu porcentaje corporal
+                        </span>
+
+                    </article>
+
+
+
+                    <article class="dashboard-card progress-card">
+
+                        <div class="card-top">
+
+                            <span class="card-icon">
+                                💪
+                            </span>
+
+                            <span class="card-status">
+                                Actual
+                            </span>
+
+                        </div>
+
+
+                        <p>
+                            Músculo
+                        </p>
+
+
+                        <strong class="card-number">
+                            -- <small>kg</small>
+                        </strong>
+
+
+                        <span class="card-info">
+                            Lleva el control de tu masa muscular
+                        </span>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 TU ACTIVIDAD
+            ================================================== -->
+
+            <section class="dashboard-section">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            ENTRENAMIENTO
+                        </span>
+
+                        <h2>
+                            Tu actividad
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="activity-grid">
+
+
+                    <article class="dashboard-card activity-card">
+
+                        <div class="activity-icon">
+                            🏋️
+                        </div>
+
+
+                        <div>
+
+                            <p>
+                                Sesiones
+                            </p>
+
+                            <strong>
+                                --
+                            </strong>
+
+                            <span>
+                                entrenamientos realizados
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <article class="dashboard-card activity-card">
+
+                        <div class="activity-icon progress">
+                            📈
+                        </div>
+
+
+                        <div class="activity-progress-content">
+
+                            <p>
+                                Avance
+                            </p>
+
+
+                            <div class="progress-value">
+
+                                <strong>
+                                    --%
+                                </strong>
+
+                            </div>
+
+
+                            <div class="progress-bar">
+                                <span></span>
+                            </div>
+
+
+                            <small>
+                                Tu progreso aparecerá aquí
+                            </small>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 CALORÍAS
+            ================================================== -->
+
+            <section class="dashboard-section">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            NUTRICIÓN
+                        </span>
+
+                        <h2>
+                            Calorías
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="calories-layout">
+
+
+                    <article class="dashboard-card calories-main">
+
+                        <div class="calories-header">
+
+                            <div>
+
+                                <p>
+                                    Calorías restantes
+                                </p>
+
+                                <strong>
+                                    -- <small>kcal</small>
+                                </strong>
+
+                            </div>
+
+
+                            <div class="calories-circle">
+
+                                <span>
+                                    kcal
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="calories-line">
+
+                            <div>
+
+                                <span>
+                                    Calorías diarias
+                                </span>
+
+                                <strong>
+                                    -- kcal
+                                </strong>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>
+                                    Consumidas
+                                </span>
+
+                                <strong>
+                                    -- kcal
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <article class="dashboard-card food-card">
+
+                        <div class="food-card-header">
+
+                            <div>
+
+                                <span class="section-label">
+                                    REGISTROS
+                                </span>
+
+                                <h3>
+                                    Registra tu comida
+                                </h3>
+
+                            </div>
+
+
+                            <button class="camera-button" type="button" id="foodButton">
+                                📷
+                            </button>
+
+                        </div>
+
+
+                        <p>
+                            ¿Cómo quieres añadir tu comida?
+                        </p>
+
+
+                        <div class="food-options">
+
+                            <button type="button" class="food-option">
+
+                                <span>
+                                    📷
+                                </span>
+
+                                Cámara
+
+                            </button>
+
+
+                            <button type="button" class="food-option">
+
+                                <span>
+                                    🖼️
+                                </span>
+
+                                Galería
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 GYMFULL PRIME
+            ================================================== -->
+
+            <section class="dashboard-section prime-section">
+
+
+                <div class="section-heading prime-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            CONTENIDO EXCLUSIVO
+                        </span>
+
+
+                        <h2>
+                            GymFull
+                            <span>
+                                Prime
+                            </span>
+                        </h2>
+
+
+                        <p>
+                            Encuentra contenido para acompañar cada
+                            etapa de tu entrenamiento.
+                        </p>
+
+                    </div>
+
+
+                    <span class="prime-badge">
+                        PRIME
+                    </span>
+
+                </div>
+
+
+
+                <div class="prime-carousel">
+
+
+                    <button class="prime-arrow prime-arrow-left" type="button" aria-label="Contenido anterior">
+                        ❮
+                    </button>
+
+
+
+                    <div class="prime-grid">
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/hit.jpg" alt="HIIT">
+
+                            <strong>
+                                HIIT
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/tu_peso_ideal.jpg" alt="Tu peso ideal">
+
+                            <strong>
+                                Tu peso ideal
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/mente_y_cuerpo.jpg" alt="Mente y cuerpo">
+
+                            <strong>
+                                Mente y cuerpo
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/fuerza_y_tono.jpg" alt="Fuerza y tono">
+
+                            <strong>
+                                Fuerza y tono
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/rumba.jpg" alt="Rumba">
+
+                            <strong>
+                                Rumba
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/cycling.jpg" alt="Cycling">
+
+                            <strong>
+                                Cycling
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/artes_marciales.jpg" alt="Artes marciales">
+
+                            <strong>
+                                Artes marciales
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/mas_fuertes_que_ayer.webp" alt="Más fuertes que ayer">
+
+                            <strong>
+                                Más fuertes que ayer
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/tonificar_tu_cuerpo.jpg" alt="Tonificar tu cuerpo">
+
+                            <strong>
+                                Tonificar tu cuerpo
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/equilibrio_mente_cuerpo.jpg" alt="Equilibrio, mente y cuerpo">
+
+                            <strong>
+                                Equilibrio, mente y cuerpo
+                            </strong>
+
+                        </button>
+
+
+
+                        <button class="prime-card" type="button">
+
+                            <img src="img/mompower.webp" alt="Mompower">
+
+                            <strong>
+                                Mompower
+                            </strong>
+
+                        </button>
+
+
+                    </div>
+
+
+
+                    <button class="prime-arrow prime-arrow-right" type="button" aria-label="Siguiente contenido">
+                        ❯
+                    </button>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =========================
+     ENTRENAMIENTO DE HOY
+========================= -->
+
+            <section class="dashboard-section">
+
+                <div class="section-heading"></div>
+
+
+                <article class="today-workout">
+
+                    <!-- IMAGEN DE LA RUTINA -->
+
+                    <div class="workout-image">
+
+                        <img id="imagenRutina" src="img/lunes.avif" alt="Rutina del día">
+
+                    </div>
+
+
+                    <!-- INFORMACIÓN DE LA RUTINA -->
+
+                    <div class="workout-info">
+
+                        <span class="workout-tag">
+                            RUTINA DEL DÍA
+                        </span>
+
+                        <span id="diaActual" class="workout-day"></span>
+
+
+                        <h3 id="rutinaTitulo">
+                            Cargando rutina...
+                        </h3>
+
+
+                        <p id="rutinaDescripcion">
+                            Cargando información de la rutina...
+                        </p>
+
+
+                        <div class="workout-details">
+
+                            <span id="rutinaDuracion">
+                                ⏱ 45 min
+                            </span>
+
+                            <span id="rutinaIntensidad">
+                                🔥 Intensidad media
+                            </span>
+
+                            <span id="rutinaTipo">
+                                💪 Fuerza
+                            </span>
+
+                        </div>
+
+
+                        <a href="rutinas.html" class="workout-button">
+                            Comenzar rutina →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- =================================================
+                 GYMFULL QUIERE ESCUCHARTE
+            ================================================== -->
+
+            <section class="feedback-card">
+
+
+                <div class="feedback-image">
+
+                    <img src="img/tu_opinion.jpg" alt="Tu opinión cuenta">
+
+                </div>
+
+
+                <div class="feedback-content">
+
+
+                    <span class="section-label">
+                        TU OPINIÓN CUENTA
+                    </span>
+
+
+                    <h2>
+                        GymFull quiere escucharte
+                    </h2>
+
+
+                    <p>
+                        Cuéntanos qué te gusta, qué podemos mejorar
+                        y qué te gustaría encontrar en GymFull.
+                    </p>
+
+
+                    <a href="#" class="feedback-button">
+                        Ver →
+                    </a>
+
+
+                </div>
+
+            </section>
+
+            <section class="manual-section">
+
+    <div class="manual-content">
+
+        <span class="section-label">
+            CENTRO DE AYUDA
+        </span>
+
+        <h2>
+            ¿Necesitas ayuda con <span>GymFull</span>?
+        </h2>
+
+        <p>
+            Consulta nuestro manual de usuario y descubre
+            cómo aprovechar todas las funcionalidades de
+            nuestra plataforma.
+        </p>
+
+        <a
+            href="documentos/Manual de Usuario - GymFull.pdf|"
+            class="manual-button"
+            download
+        >
+            <span>📄</span>
+            Descargar manual de usuario
+            <span>⬇</span>
+        </a>
+
+        <small>
+            Documento PDF (.pdf)
+        </small>
+
+    </div>
+
+</section>  
+
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         SCRIPTS
+    ====================================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <script src="js/app.js"></script>
+
+
+
+    <!-- =================================================
+         JAVASCRIPT DEL INICIO
+    ================================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+
+            /* =================================================
+               USUARIO
+            ================================================== */
+
+            let usuarioGuardado = null;
+
+
+            try {
+
+                usuarioGuardado = JSON.parse(
+                    localStorage.getItem("usuario")
+                );
+
+            } catch (error) {
+
+                usuarioGuardado = null;
+
+            }
+
+
+            let nombre = "Usuario";
+
+
+            if (usuarioGuardado) {
+
+                nombre =
+                    usuarioGuardado.nombre ||
+                    usuarioGuardado.nombres ||
+                    usuarioGuardado.nombre_usuario ||
+                    "Usuario";
+
+            }
+
+
+            const nombreGrande =
+                document.getElementById("nombreGrande");
+
+
+            const saludoNombre =
+                document.getElementById("saludoNombre");
+
+
+            if (nombreGrande) {
+
+                nombreGrande.textContent =
+                    nombre;
+
+            }
+
+
+            if (saludoNombre) {
+
+                saludoNombre.textContent =
+                    nombre;
+
+            }
+
+
+
+            /* =================================================
+               DÍA ACTUAL
+            ================================================== */
+
+            const dias = [
+
+                "domingo",
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes",
+                "sábado"
+
+            ];
+
+
+            const hoy = new Date();
+
+
+            const nombreDia =
+                dias[hoy.getDay()];
+
+
+            const diaActual =
+                document.getElementById("diaActual");
+
+
+            if (diaActual) {
+
+                diaActual.textContent =
+                    nombreDia.toUpperCase();
+
+            }
+
+
+
+            /* =================================================
+               RUTINAS DE CADA DÍA
+            ================================================== */
+
+            const rutinas = {
+
+
+                lunes: {
+
+                    titulo: "Pecho y tríceps",
+
+                    descripcion:
+                        "Entrenamiento enfocado en fortalecer el pecho y trabajar los tríceps.",
+
+                    imagen:
+                        "img/lunes.avif",
+
+                    duracion:
+                        "⏱ 45 min",
+
+                    intensidad:
+                        "🔥 Intensidad media",
+
+                    tipo:
+                        "💪 Fuerza"
+
+                },
+
+
+                martes: {
+
+                    titulo: "Espalda y bíceps",
+
+                    descripcion:
+                        "Rutina para fortalecer la espalda y desarrollar los músculos de los brazos.",
+
+                    imagen:
+                        "img/martes.webp",
+
+                    duracion:
+                        "⏱ 45 min",
+
+                    intensidad:
+                        "🔥 Intensidad media",
+
+                    tipo:
+                        "💪 Fuerza"
+
+                },
+
+
+                miércoles: {
+
+                    titulo: "Piernas",
+
+                    descripcion:
+                        "Entrenamiento enfocado en fortalecer las piernas y mejorar la resistencia muscular.",
+
+                    imagen:
+                        "img/miercoles.jpg",
+
+                    duracion:
+                        "⏱ 50 min",
+
+                    intensidad:
+                        "🔥 Intensidad alta",
+
+                    tipo:
+                        "🦵 Piernas"
+
+                },
+
+
+                jueves: {
+
+                    titulo: "Hombros y abdomen",
+
+                    descripcion:
+                        "Trabaja los hombros y fortalece el abdomen con ejercicios de estabilidad.",
+
+                    imagen:
+                        "img/jueves.webp",
+
+                    duracion:
+                        "⏱ 40 min",
+
+                    intensidad:
+                        "🔥 Intensidad media",
+
+                    tipo:
+                        "💪 Fuerza"
+
+                },
+
+
+                viernes: {
+
+                    titulo: "Glúteos y piernas",
+
+                    descripcion:
+                        "Rutina enfocada en fortalecer glúteos y piernas mediante ejercicios de fuerza.",
+
+                    imagen:
+                        "img/viernes.webp",
+
+                    duracion:
+                        "⏱ 50 min",
+
+                    intensidad:
+                        "🔥 Intensidad alta",
+
+                    tipo:
+                        "🍑 Tren inferior"
+
+                },
+
+
+                sábado: {
+
+                    titulo: "Cuerpo completo",
+
+                    descripcion:
+                        "Entrenamiento general para trabajar diferentes grupos musculares de todo el cuerpo.",
+
+                    imagen:
+                        "img/sabado.webp",
+
+                    duracion:
+                        "⏱ 45 min",
+
+                    intensidad:
+                        "🔥 Intensidad media",
+
+                    tipo:
+                        "🏋️ Full body"
+
+                },
+
+
+                domingo: {
+
+                    titulo: "Recuperación y movilidad",
+
+                    descripcion:
+                        "Día para recuperar el cuerpo, realizar movilidad y preparar los músculos para la semana.",
+
+                    imagen:
+                        "img/domingo.jpg",
+
+                    duracion:
+                        "⏱ 30 min",
+
+                    intensidad:
+                        "🌿 Intensidad baja",
+
+                    tipo:
+                        "🧘 Recuperación"
+
+                }
+
+            };
+
+
+
+            /* =================================================
+               MOSTRAR LA RUTINA DEL DÍA
+            ================================================== */
+
+            const rutinaDelDia =
+                rutinas[nombreDia];
+
+
+            const rutinaTitulo =
+                document.getElementById("rutinaTitulo");
+
+
+            const rutinaDescripcion =
+                document.getElementById("rutinaDescripcion");
+
+
+            const imagenRutina =
+                document.getElementById("imagenRutina");
+
+
+            const rutinaDuracion =
+                document.getElementById("rutinaDuracion");
+
+
+            const rutinaIntensidad =
+                document.getElementById("rutinaIntensidad");
+
+
+            const rutinaTipo =
+                document.getElementById("rutinaTipo");
+
+
+            if (rutinaDelDia) {
+
+
+                if (rutinaTitulo) {
+
+                    rutinaTitulo.textContent =
+                        rutinaDelDia.titulo;
+
+                }
+
+
+                if (rutinaDescripcion) {
+
+                    rutinaDescripcion.textContent =
+                        rutinaDelDia.descripcion;
+
+                }
+
+
+                if (imagenRutina) {
+
+                    imagenRutina.src =
+                        rutinaDelDia.imagen;
+
+                    imagenRutina.alt =
+                        rutinaDelDia.titulo;
+
+                }
+
+
+                if (rutinaDuracion) {
+
+                    rutinaDuracion.textContent =
+                        rutinaDelDia.duracion;
+
+                }
+
+
+                if (rutinaIntensidad) {
+
+                    rutinaIntensidad.textContent =
+                        rutinaDelDia.intensidad;
+
+                }
+
+
+                if (rutinaTipo) {
+
+                    rutinaTipo.textContent =
+                        rutinaDelDia.tipo;
+
+                }
+
+            }
+
+            const notificationButton = document.getElementById("notificationButton");
+
+            notificationButton.addEventListener("click", () => {
+            window.location.href = "comunicados.html";
+            });
+
+            /* =================================================
+               CARRUSEL GYMFULL PRIME
+            ================================================== */
+
+            const primeGrid =
+                document.querySelector(".prime-grid");
+
+
+            const primeLeft =
+                document.querySelector(".prime-arrow-left");
+
+
+            const primeRight =
+                document.querySelector(".prime-arrow-right");
+
+
+            if (
+                primeGrid &&
+                primeLeft &&
+                primeRight
+            ) {
+
+
+                primeLeft.addEventListener(
+                    "click",
+                    function () {
+
+                        primeGrid.scrollBy({
+
+                            left: -260,
+
+                            behavior: "smooth"
+
+                        });
+
+                    }
+                );
+
+
+                primeRight.addEventListener(
+                    "click",
+                    function () {
+
+                        primeGrid.scrollBy({
+
+                            left: 260,
+
+                            behavior: "smooth"
+
+                        });
+
+                    }
+                );
+
+            }
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,807 @@
+/* =========================================================
+   CONFIGURACIÓN GENERAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #111416;
+}
+
+
+/* =========================================================
+   BARRA DE NAVEGACIÓN
+========================================================= */
+
+.navbar {
+    width: 100%;
+    height: 110px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 55px;
+
+    position: relative;
+    z-index: 20;
+
+    background: rgba(10, 13, 14, 0.96);
+
+    border-bottom: 1px solid rgba(57, 255, 20, 0.18);
+
+    box-shadow:
+        0 5px 25px rgba(0, 0, 0, 0.45);
+}
+
+
+/* =========================================================
+   LOGO GYMFULL
+========================================================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 130px;
+    height: 55px;
+
+    margin-right: auto;
+
+    text-decoration: none;
+
+    overflow: hidden;
+
+    transition: 0.25s ease;
+}
+
+.logo-img {
+    display: block;
+
+    width: 90px !important;
+    height: 45px !important;
+
+    max-width: 90px !important;
+    max-height: 45px !important;
+
+    object-fit: contain;
+
+    filter:
+        drop-shadow(0 0 5px rgba(57, 255, 20, 0.35)) drop-shadow(0 0 12px rgba(57, 255, 20, 0.15));
+
+    transition: 0.3s ease;
+}
+
+.logo:hover .logo-img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================================
+   MENÚ
+========================================================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+
+    margin-right: 35px;
+}
+
+.nav-links a {
+    position: relative;
+
+    color: #c5c9ca;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.25s ease;
+}
+
+.nav-links a:hover {
+    color: #39ff14;
+}
+
+.nav-links a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: -9px;
+
+    width: 0;
+    height: 2px;
+
+    transform: translateX(-50%);
+
+    background: #39ff14;
+
+    box-shadow:
+        0 0 8px rgba(57, 255, 20, 0.8);
+
+    transition: 0.25s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================================================
+   BOTONES DE NAVEGACIÓN
+========================================================= */
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.btn-login,
+.btn-register {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 18px;
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    transition: 0.25s ease;
+}
+
+
+/* =========================================================
+   INICIAR SESIÓN
+========================================================= */
+
+.btn-login {
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.20);
+
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.btn-login:hover {
+    color: #39ff14;
+
+    border-color: rgba(57, 255, 20, 0.45);
+
+    background: rgba(57, 255, 20, 0.06);
+}
+
+
+/* =========================================================
+   REGISTRARSE
+========================================================= */
+
+.btn-register {
+    color: #071006;
+
+    background:
+        linear-gradient(100deg,
+            #39ff14,
+            #8aff70,
+            #39ff14);
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 18px rgba(57, 255, 20, 0.18);
+}
+
+.btn-register:hover {
+    transform: translateY(-2px);
+
+    background-position: 100% 0;
+
+    box-shadow:
+        0 0 28px rgba(57, 255, 20, 0.35);
+}
+
+
+/* =========================================================
+   HERO PRINCIPAL
+========================================================= */
+
+.hero {
+    position: relative;
+
+    width: 100%;
+
+    min-height: calc(100vh - 100px);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    background: #111416;
+}
+
+
+/* =========================================================
+   IMAGEN DE FONDO
+========================================================= */
+
+.hero-image {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: 0;
+
+    background-image: url("../img/gym_fondo.png");
+
+    background-size: cover;
+
+    background-position: center center;
+
+    background-repeat: no-repeat;
+}
+
+
+/* =========================================================
+   CAPA OSCURA SOBRE LA IMAGEN
+========================================================= */
+
+.hero-overlay {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: 1;
+
+    background:
+        linear-gradient(90deg,
+            rgba(5, 8, 9, 0.94) 0%,
+            rgba(5, 8, 9, 0.78) 35%,
+            rgba(5, 8, 9, 0.48) 65%,
+            rgba(5, 8, 9, 0.68) 100%);
+}
+
+
+/* =========================================================
+   EFECTO VERDE NEÓN
+========================================================= */
+
+.hero-glow {
+    position: absolute;
+
+    width: 650px;
+    height: 650px;
+
+    right: -180px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 2;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(circle,
+            rgba(57, 255, 20, 0.20),
+            rgba(57, 255, 20, 0.06) 35%,
+            transparent 70%);
+
+    filter: blur(20px);
+
+    pointer-events: none;
+
+    animation:
+        greenGlow 5s ease-in-out infinite;
+}
+
+@keyframes greenGlow {
+
+    0%,
+    100% {
+        transform: translateY(-50%) scale(1);
+        opacity: 0.75;
+    }
+
+    50% {
+        transform: translateY(-50%) scale(1.08);
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   CONTENIDO PRINCIPAL
+========================================================= */
+
+.hero-content {
+    position: relative;
+
+    z-index: 5;
+
+    width: 100%;
+
+    max-width: 900px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding: 80px 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   BADGE
+========================================================= */
+
+.badge {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 9px 15px;
+
+    margin: 0 auto 25px auto;
+
+    color: #39ff14;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    border: 1px solid rgba(57, 255, 20, 0.35);
+
+    border-radius: 30px;
+
+    background: rgba(57, 255, 20, 0.07);
+
+    box-shadow:
+        0 0 18px rgba(57, 255, 20, 0.07);
+}
+
+.badge span {
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #39ff14;
+
+    box-shadow:
+        0 0 8px #39ff14,
+        0 0 16px rgba(57, 255, 20, 0.7);
+
+    animation:
+        badgePulse 1.8s infinite;
+}
+
+@keyframes badgePulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(0.65);
+        opacity: 0.55;
+    }
+}
+
+
+/* =========================================================
+   TÍTULO PRINCIPAL
+========================================================= */
+
+.hero-content h1 {
+    width: 100%;
+
+    max-width: 750px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    margin-bottom: 25px;
+
+    text-align: center;
+
+    color: #ffffff;
+
+    font-size: clamp(55px, 7vw, 92px);
+
+    line-height: 0.95;
+
+    letter-spacing: -4px;
+
+    font-weight: 900;
+
+    text-shadow:
+        0 5px 30px rgba(0, 0, 0, 0.50);
+
+    animation:
+        tituloEntrada 1s ease-out both;
+}
+
+
+/* =========================================================
+   PALABRA VERDE DEL TÍTULO
+========================================================= */
+
+.hero-content h1 span {
+    background:
+        linear-gradient(90deg,
+            #39ff14,
+            #ffffff,
+            #39ff14,
+            #b7ff9f,
+            #39ff14);
+
+    background-size: 300% auto;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    animation:
+        energiaNeon 4s linear infinite;
+
+    filter:
+        drop-shadow(0 0 8px rgba(57, 255, 20, 0.45));
+}
+
+
+/* =========================================================
+   DESCRIPCIÓN
+========================================================= */
+
+.hero-content p {
+    width: 100%;
+
+    max-width: 620px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    margin-bottom: 35px;
+
+    text-align: center;
+
+    color: #d0d4d5;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    text-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+
+/* =========================================================
+   BOTONES DEL HERO
+========================================================= */
+
+.hero-buttons {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* =========================================================
+   ESTILO GENERAL DE BOTONES
+========================================================= */
+
+.btn-primary,
+.btn-secondary {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 210px;
+
+    padding: 16px 24px;
+
+    border-radius: 11px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 900;
+
+    transition: 0.3s ease;
+}
+
+
+/* =========================================================
+   BOTÓN PRINCIPAL
+========================================================= */
+
+.btn-primary {
+    color: #071006;
+
+    background:
+        linear-gradient(100deg,
+            #39ff14,
+            #8aff70,
+            #39ff14);
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 25px rgba(57, 255, 20, 0.20),
+        0 10px 30px rgba(0, 0, 0, 0.30);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+
+    background-position: 100% 0;
+
+    box-shadow:
+        0 0 38px rgba(57, 255, 20, 0.35),
+        0 14px 35px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================================
+   BOTÓN SECUNDARIO
+========================================================= */
+
+.btn-secondary {
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    background:
+        rgba(255, 255, 255, 0.06);
+
+    backdrop-filter: blur(5px);
+}
+
+.btn-secondary:hover {
+    color: #39ff14;
+
+    border-color: rgba(57, 255, 20, 0.45);
+
+    background:
+        rgba(57, 255, 20, 0.08);
+
+    box-shadow:
+        0 0 20px rgba(57, 255, 20, 0.10);
+}
+
+
+/* =========================================================
+   ANIMACIÓN DEL CONTENIDO
+========================================================= */
+
+@keyframes heroEnter {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================================
+   ANIMACIÓN DEL TÍTULO
+========================================================= */
+
+@keyframes tituloEntrada {
+
+    0% {
+        opacity: 0;
+
+        transform: translateY(35px);
+
+        filter: blur(8px);
+    }
+
+    100% {
+        opacity: 1;
+
+        transform: translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* =========================================================
+   ANIMACIÓN DEL VERDE
+========================================================= */
+
+@keyframes energiaNeon {
+
+    0% {
+        background-position: 0% center;
+    }
+
+    50% {
+        background-position: 100% center;
+    }
+
+    100% {
+        background-position: 0% center;
+    }
+}
+
+
+/* =========================================================
+   TABLETS
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 30px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero-content {
+        width: 90%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(52px, 9vw, 78px);
+    }
+}
+
+
+/* =========================================================
+   CELULARES
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: 65px;
+
+        padding: 0 18px;
+    }
+
+    .logo {
+        width: 110px;
+        height: 50px;
+    }
+
+    .logo-img {
+        width: 90px !important;
+        height: 45px !important;
+        max-width: 90px !important;
+        max-height: 45px !important;
+        object-fit: contain;
+    }
+
+    .btn-login {
+        display: none;
+    }
+
+    .btn-register {
+        padding: 9px 14px;
+
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: calc(100vh - 65px);
+    }
+
+    .hero-content {
+        width: 90%;
+
+        padding: 60px 0;
+    }
+
+    .badge {
+        font-size: 11px;
+
+        padding: 8px 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 53px;
+
+        letter-spacing: -2px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+
+        line-height: 1.6;
+    }
+
+    .hero-buttons {
+        width: 100%;
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+    }
+
+    .hero-image {
+        background-position: center center;
+    }
+}
+

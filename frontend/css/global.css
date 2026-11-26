@@ -1,0 +1,441 @@
+/* =========================================================
+   GYMFULL - GLOBAL.CSS
+   ESTILOS GENERALES DEL PROYECTO
+   ========================================================= */
+
+
+/* =========================
+   VARIABLES
+   ========================= */
+
+:root {
+    --green: #39ff14;
+    --green-light: #8cff70;
+    --green-dark: #20b90d;
+
+    --red: #ff3b3b;
+    --red-dark: #c92525;
+
+    --white: #ffffff;
+    --text: #f5f5f5;
+    --text-soft: #c7ceca;
+    --text-muted: #8d9692;
+
+    --dark: #171b1e;
+    --dark-2: #111517;
+    --dark-3: #0c1012;
+
+    --card: #202629;
+    --card-2: #252d30;
+
+    --border-green: rgba(57, 255, 20, 0.18);
+    --border-green-strong: rgba(57, 255, 20, 0.45);
+
+    --border-red: rgba(255, 59, 59, 0.25);
+
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    --green-shadow: 0 0 25px rgba(57, 255, 20, 0.15);
+
+    --radius: 14px;
+    --transition: 0.25s ease;
+}
+
+
+/* =========================
+   RESET
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    min-height: 100vh;
+
+    margin: 0;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+
+    color: var(--text);
+
+    background:
+        radial-gradient(
+            circle at 10% 15%,
+            rgba(57, 255, 20, 0.10),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(255, 59, 59, 0.08),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 50% 100%,
+            rgba(57, 255, 20, 0.07),
+            transparent 30%
+        ),
+        var(--dark);
+
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   LINKS
+   ========================= */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+a:hover {
+    color: var(--green);
+}
+
+
+/* =========================
+   IMÁGENES
+   ========================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* =========================
+   BOTONES
+   ========================= */
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* =========================
+   INPUTS
+   ========================= */
+
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+
+/* =========================
+   SELECCIÓN
+   ========================= */
+
+::selection {
+    background: var(--green);
+    color: #071007;
+}
+
+
+/* =========================
+   SCROLLBAR
+   ========================= */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+
+::-webkit-scrollbar-track {
+    background: var(--dark-3);
+}
+
+
+::-webkit-scrollbar-thumb {
+    background: var(--green-dark);
+    border-radius: 20px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--green);
+}
+
+
+/* =========================
+   TEXTOS
+   ========================= */
+
+.text-green {
+    color: var(--green);
+}
+
+
+.text-red {
+    color: var(--red);
+}
+
+
+.text-muted {
+    color: var(--text-muted);
+}
+
+
+.text-center {
+    text-align: center;
+}
+
+
+/* =========================
+   UTILIDADES
+   ========================= */
+
+.hidden {
+    display: none !important;
+}
+
+
+.flex {
+    display: flex;
+}
+
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================
+   BOTÓN VERDE
+   ========================= */
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 22px;
+
+    color: #071007;
+
+    background: linear-gradient(
+        135deg,
+        var(--green),
+        var(--green-light)
+    );
+
+    border: none;
+    border-radius: 9px;
+
+    font-weight: 700;
+
+    transition: all var(--transition);
+
+    box-shadow:
+        0 0 18px rgba(57, 255, 20, 0.18);
+}
+
+
+.btn-primary:hover {
+    color: #071007;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 30px rgba(57, 255, 20, 0.35);
+}
+
+
+/* =========================
+   BOTÓN ROJO
+   ========================= */
+
+.btn-danger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 22px;
+
+    color: var(--white);
+
+    background: linear-gradient(
+        135deg,
+        var(--red),
+        var(--red-dark)
+    );
+
+    border: none;
+    border-radius: 9px;
+
+    font-weight: 700;
+
+    transition: all var(--transition);
+}
+
+
+.btn-danger:hover {
+    color: var(--white);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 25px rgba(255, 59, 59, 0.25);
+}
+
+
+/* =========================
+   BOTÓN OUTLINE
+   ========================= */
+
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 21px;
+
+    color: var(--green);
+
+    background: rgba(57, 255, 20, 0.04);
+
+    border: 1px solid var(--border-green-strong);
+    border-radius: 9px;
+
+    font-weight: 700;
+
+    transition: all var(--transition);
+}
+
+
+.btn-outline:hover {
+    color: #071007;
+
+    background: var(--green);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 25px rgba(57, 255, 20, 0.25);
+}
+
+
+/* =========================
+   CARD GENERAL
+   ========================= */
+
+.card {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(37, 45, 48, 0.98),
+            rgba(22, 27, 29, 0.98)
+        );
+
+    border: 1px solid var(--border-green);
+
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+
+.card:hover {
+    transform: translateY(-3px);
+
+    border-color: var(--border-green-strong);
+
+    box-shadow:
+        var(--shadow),
+        var(--green-shadow);
+}
+
+
+/* =========================
+   TITULOS
+   ========================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--white);
+
+    font-family: "Lobster", cursive;
+
+    font-weight: 400;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================
+   EFECTO NEÓN
+   ========================= */
+
+.neon-text {
+    color: var(--green);
+
+    text-shadow:
+        0 0 8px rgba(57, 255, 20, 0.35),
+        0 0 20px rgba(57, 255, 20, 0.15);
+}
+
+
+.neon-glow {
+    box-shadow:
+        0 0 12px rgba(57, 255, 20, 0.12),
+        0 0 25px rgba(57, 255, 20, 0.06);
+}
+
+
+/* =========================
+   ANIMACIONES
+   ========================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.fade-in {
+    animation: fadeIn 0.5s ease;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+    }
+
+}

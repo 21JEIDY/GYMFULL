@@ -1,0 +1,127 @@
+/* GYMFULL — TEMA GLOBAL FINAL VERDE */
+:root{
+  --gf-green:#39ff14;
+  --gf-green-2:#8cff70;
+  --gf-green-3:#18c90a;
+  --gf-bg:#070b08;
+  --gf-bg2:#0b120c;
+  --gf-card:rgba(15,27,17,.92);
+  --gf-card2:rgba(20,36,22,.94);
+  --gf-border:rgba(57,255,20,.24);
+  --gf-border-strong:rgba(57,255,20,.55);
+  --gf-text:#f5fff3;
+  --gf-muted:#91a08f;
+  --gf-shadow:0 18px 55px rgba(0,0,0,.42);
+  --gf-glow:0 0 28px rgba(57,255,20,.16);
+}
+
+html{background:var(--gf-bg)!important;}
+body{
+  background:
+    radial-gradient(circle at 8% 8%,rgba(57,255,20,.11),transparent 24%),
+    radial-gradient(circle at 92% 12%,rgba(57,255,20,.07),transparent 25%),
+    linear-gradient(135deg,#050805 0%,#0a100b 52%,#071008 100%)!important;
+  color:var(--gf-text)!important;
+}
+
+/* navegación común */
+.navbar,.topbar,.sidebar{
+  background:rgba(8,14,9,.94)!important;
+  border-color:var(--gf-border)!important;
+  backdrop-filter:blur(14px);
+}
+.navbar{box-shadow:0 8px 30px rgba(0,0,0,.28);}
+.nav-links a,.sidebar-link,.menu-btn{color:#c8d4c6!important;}
+.nav-links a:hover,.nav-links a.active,.sidebar-link:hover,.sidebar-link.active,.menu-btn:hover,.menu-btn.active{color:#071007!important;background:linear-gradient(100deg,var(--gf-green),#a2ff88)!important;box-shadow:0 0 20px rgba(57,255,20,.18)!important;}
+.logo,.sidebar-logo-text,.brand h1{color:#fff!important;}
+.logo-green,.logo span:last-child,.section-label,.hero-label,.section-kicker,.module-label,.sidebar-logo-text span{color:var(--gf-green)!important;}
+
+/* botones */
+button,.btn-primary,.primary-button,.main-button,.login-button,.register-button,.publish-button,.boton-reservar,.outline-btn{
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease!important;
+}
+.btn-primary,.primary-button,.main-button,.login-button,.register-button,.publish-button,.boton-reservar{
+  background:linear-gradient(110deg,#39ff14,#20d70d)!important;
+  color:#061006!important;
+  border-color:transparent!important;
+  box-shadow:0 8px 24px rgba(57,255,20,.18)!important;
+}
+.btn-primary:hover,.primary-button:hover,.main-button:hover,.login-button:hover,.register-button:hover,.publish-button:hover,.boton-reservar:hover{
+  transform:translateY(-2px)!important;
+  box-shadow:0 12px 32px rgba(57,255,20,.3)!important;
+}
+.secondary-button,.outline-btn,.refresh-button,.edit-button,.logout{
+  background:rgba(13,27,15,.88)!important;
+  color:var(--gf-green-2)!important;
+  border:1px solid var(--gf-border-strong)!important;
+}
+.secondary-button:hover,.outline-btn:hover,.refresh-button:hover,.edit-button:hover,.logout:hover{background:rgba(57,255,20,.1)!important;color:#fff!important;}
+
+/* tarjetas y paneles */
+.card,.dashboard-card,.info-card,.profile-card,.content-card,.stat-card,.quick-card,.value-card,.number-card,.community-card,.clase-card,.create-post,.wall,.management,.table-container,.login-card,.register-card{
+  background:linear-gradient(145deg,rgba(18,31,20,.96),rgba(8,15,9,.96))!important;
+  border-color:var(--gf-border)!important;
+  box-shadow:var(--gf-shadow),var(--gf-glow)!important;
+}
+.card:hover,.dashboard-card:hover,.info-card:hover,.profile-card:hover,.content-card:hover,.stat-card:hover,.quick-card:hover,.value-card:hover,.number-card:hover,.community-card:hover,.clase-card:hover{
+  border-color:var(--gf-border-strong)!important;
+  box-shadow:0 20px 60px rgba(0,0,0,.45),0 0 30px rgba(57,255,20,.12)!important;
+}
+
+/* textos */
+h1,h2,h3,h4,strong,.section-heading,.page-heading,.card-heading{color:#f3fff0!important;}
+p,.subtitle,.welcome-text,.text-muted,.community-header p,.rutinas-info p{color:#a9b6a7!important;}
+
+/* formularios */
+input,textarea,select{
+  background:#080e09!important;
+  color:#f5fff3!important;
+  border:1px solid rgba(57,255,20,.25)!important;
+  outline:none!important;
+}
+input:focus,textarea:focus,select:focus{border-color:var(--gf-green)!important;box-shadow:0 0 0 3px rgba(57,255,20,.08),0 0 20px rgba(57,255,20,.12)!important;}
+
+/* Clases */
+.clases-container{max-width:1150px!important;}
+.clase-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#122716,#081008)!important;border:1px solid rgba(57,255,20,.28)!important;}
+.clase-card:before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,#39ff14,transparent);}
+.clase-card h2{color:#dfffd8!important;}
+.clase-card .boton-clase{background:linear-gradient(100deg,#39ff14,#20d70d)!important;color:#061006!important;}
+#claseModal .modal-content{background:#0b130c!important;border-color:var(--gf-border-strong)!important;}
+
+/* Comunidad */
+.community-container{max-width:1050px!important;}
+.community-header h1 span{background:linear-gradient(100deg,#d7ffd0,#39ff14,#19c90b)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;}
+.create-post,.wall{background:rgba(10,18,11,.92)!important;}
+.user-avatar{background:linear-gradient(135deg,#39ff14,#19c90b)!important;color:#061006!important;box-shadow:0 0 22px rgba(57,255,20,.22);}
+
+/* Entrenador */
+body:has(.topbar .trainer-account) .topbar,body:has(.topbar .trainer-account) .sidebar{background:#080e09!important;}
+body:has(.topbar .trainer-account) .stat-card,body:has(.topbar .trainer-account) .content-card,body:has(.topbar .trainer-account) .quick-card{background:linear-gradient(145deg,#122016,#090f0a)!important;border-color:rgba(57,255,20,.25)!important;}
+body:has(.topbar .trainer-account) .menu-btn.active{background:linear-gradient(100deg,#39ff14,#8cff70)!important;color:#061006!important;}
+
+/* Login / registro */
+.login-container,.register-container{background:transparent!important;}
+.login-card,.register-card{border:1px solid rgba(57,255,20,.28)!important;}
+.logo-icon{background:linear-gradient(135deg,#39ff14,#1ab80c)!important;color:#061006!important;box-shadow:0 0 25px rgba(57,255,20,.18)!important;}
+
+/* Admin */
+.admin-header,.section-title{border-color:var(--gf-border)!important;}
+.admin-badge,.badge{color:var(--gf-green-2)!important;}
+
+/* modales */
+.modal,#claseModal{background:rgba(0,0,0,.78)!important;}
+.modal-content{background:#0a120b!important;border-color:var(--gf-border-strong)!important;}
+
+/* restablecer */
+#formRestablecer{width:min(460px,calc(100% - 32px));margin:40px auto;padding:30px;border:1px solid var(--gf-border);border-radius:20px;background:linear-gradient(145deg,#122016,#090f0a);box-shadow:var(--gf-shadow);display:flex;flex-direction:column;gap:10px;}
+body:has(#formRestablecer){display:block;padding:50px 16px;}
+body:has(#formRestablecer) h1{text-align:center;color:var(--gf-green)!important;}
+#formRestablecer button{margin-top:12px;padding:12px;border:0;border-radius:10px;background:linear-gradient(100deg,#39ff14,#20d70d);color:#061006;font-weight:800;cursor:pointer;}
+
+@media(max-width:800px){
+  .navbar{padding-left:16px!important;padding-right:16px!important;}
+  .sidebar{position:relative!important;top:auto!important;left:auto!important;width:100%!important;height:auto!important;}
+  .layout{display:block!important;}
+  .community-container,.clases-container{padding-left:16px!important;padding-right:16px!important;}
+}

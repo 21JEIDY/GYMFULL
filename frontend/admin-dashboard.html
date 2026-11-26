@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GymFull | Resumen general</title>
+
+<link rel="stylesheet" href="css/global.css?v=10000">
+<link rel="stylesheet" href="css/admin.css?v=10000">
+<link rel="stylesheet" href="css/admin-dashboard.css?v=10002">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <a href="admin.html" class="sidebar-logo">
+
+            <span class="sidebar-logo-icon">
+
+                <img src="img/LOGOOO.png" alt="GymFull">
+
+            </span>
+
+
+            <span class="sidebar-logo-text">
+
+                Gym<span>Full</span>
+
+            </span>
+
+        </a>
+
+
+        <!-- MENÚ -->
+
+        <nav class="sidebar-menu">
+
+
+            <a href="admin.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Inicio
+                </span>
+
+            </a>
+
+
+            <a href="admin-dashboard.html" class="sidebar-link active">
+
+                <span class="sidebar-icon">
+                    ◈
+                </span>
+
+                <span>
+                    Resumen general
+                </span>
+
+            </a>
+
+
+            <a href="admin-usuarios.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    👥
+                </span>
+
+                <span>
+                    Usuarios
+                </span>
+
+            </a>
+
+
+            <a href="admin-comunicados.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    📢
+                </span>
+
+                <span>
+                    Comunicados
+                </span>
+
+            </a>
+
+
+            <a href="admin-publicaciones.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    💬
+                </span>
+
+                <span>
+                    Publicaciones
+                </span>
+
+            </a>
+
+
+            <a href="admin-reportes.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    📊
+                </span>
+
+                <span>
+                    Reportes
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- CERRAR SESIÓN -->
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="sidebar-link logout">
+
+                <span class="sidebar-icon">
+                    ↪
+                </span>
+
+                <span>
+                    Cerrar sesión
+                </span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+    ====================================================== -->
+
+    <main class="dashboard-container">
+
+
+        <!-- =================================================
+             ENCABEZADO
+        ================================================== -->
+
+        <section class="dashboard-header">
+
+
+            <div>
+
+                <div class="dashboard-status">
+
+                    <span></span>
+
+                    RESUMEN GENERAL
+
+                </div>
+
+
+                <h1>
+
+                    Panel de
+                    <span>
+                        GymFull
+                    </span>
+
+                </h1>
+
+
+                <p>
+
+                    Consulta de forma rápida los principales
+                    indicadores y datos del gimnasio.
+
+                </p>
+
+            </div>
+
+
+            <div class="dashboard-header-icon">
+
+                ◈
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ESTADÍSTICAS PRINCIPALES
+        ================================================== -->
+
+        <section class="dashboard-section">
+
+
+            <div class="dashboard-section-title">
+
+                <div>
+
+                    <span>
+                        INDICADORES
+                    </span>
+
+                    <h2>
+                        Estadísticas principales
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="stats-grid">
+
+
+                <!-- USUARIOS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">
+                        👥
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            Usuarios
+                        </span>
+
+                        <strong id="totalUsuarios">
+                            0
+                        </strong>
+
+                        <small>
+                            Usuarios registrados
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ACTIVOS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">
+                        🟢
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            Usuarios activos
+                        </span>
+
+                        <strong id="usuariosActivosNumero">
+                            0
+                        </strong>
+
+                        <small>
+                            Cuentas activas
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- BLOQUEADOS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">
+                        🔴
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            Bloqueados
+                        </span>
+
+                        <strong id="usuariosInactivos">
+                            0
+                        </strong>
+
+                        <small>
+                            Cuentas bloqueadas
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- RUTINAS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">
+                        🏋️
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            Rutinas
+                        </span>
+
+                        <strong id="totalRutinas">
+                            0
+                        </strong>
+
+                        <small>
+                            Rutinas creadas
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- CLASES -->
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">
+                        📚
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            Clases
+                        </span>
+
+                        <strong id="totalClases">
+                            0
+                        </strong>
+
+                        <small>
+                            Clases registradas
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PUBLICACIONES -->
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">
+                        💬
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            Publicaciones
+                        </span>
+
+                        <strong id="totalPublicaciones">
+                            0
+                        </strong>
+
+                        <small>
+                            En la comunidad
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- INGRESOS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">
+                        💰
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            Ingresos
+                        </span>
+
+                        <strong id="totalIngresos">
+                            $0
+                        </strong>
+
+                        <small>
+                            Ingresos registrados
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ASISTENCIAS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-icon">
+                        🏃
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            Asistencias
+                        </span>
+
+                        <strong id="totalAsistencias">
+                            0
+                        </strong>
+
+                        <small>
+                            Registros de asistencia
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             RESUMEN DE ESTADO
+        ================================================== -->
+
+        <section class="dashboard-section">
+
+
+            <div class="dashboard-section-title">
+
+                <div>
+
+                    <span>
+                        ESTADO
+                    </span>
+
+                    <h2>
+                        Resumen del gimnasio
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="status-grid">
+
+
+                <!-- USUARIOS -->
+
+                <article class="status-card">
+
+                    <div class="status-card-header">
+
+                        <div class="status-card-icon">
+                            👥
+                        </div>
+
+                        <span>
+                            Usuarios
+                        </span>
+
+                    </div>
+
+
+                    <div class="status-bar">
+
+                        <div class="status-bar-fill" id="barraUsuarios" style="width: 0%;"></div>
+
+                    </div>
+
+
+                    <div class="status-values">
+
+                        <strong id="usuariosActivos">
+                            0
+                        </strong>
+
+                        <span>
+                            activos
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PUBLICACIONES -->
+
+                <article class="status-card">
+
+                    <div class="status-card-header">
+
+                        <div class="status-card-icon">
+                            💬
+                        </div>
+
+                        <span>
+                            Comunidad
+                        </span>
+
+                    </div>
+
+
+                    <div class="status-bar">
+
+                        <div class="status-bar-fill" id="barraPublicaciones" style="width: 0%;"></div>
+
+                    </div>
+
+
+                    <div class="status-values">
+
+                        <strong id="publicacionesEstado">
+                            0
+                        </strong>
+
+                        <span>
+                            publicaciones
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- CLASES -->
+
+                <article class="status-card">
+
+                    <div class="status-card-header">
+
+                        <div class="status-card-icon">
+                            📚
+                        </div>
+
+                        <span>
+                            Clases
+                        </span>
+
+                    </div>
+
+
+                    <div class="status-bar">
+
+                        <div class="status-bar-fill" id="barraClases" style="width: 0%;"></div>
+
+                    </div>
+
+
+                    <div class="status-values">
+
+                        <strong id="clasesEstado">
+                            0
+                        </strong>
+
+                        <span>
+                            registradas
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MENSAJE INFORMATIVO
+        ================================================== -->
+
+        <section class="dashboard-info">
+
+            <div class="dashboard-info-icon">
+                📊
+            </div>
+
+
+            <div>
+
+                <span>
+                    INFORMACIÓN DEL SISTEMA
+                </span>
+
+                <h3>
+                    Resumen de actividad de GymFull
+                </h3>
+
+                <p>
+                    Esta sección reúne los principales indicadores
+                    del gimnasio para facilitar la consulta de la
+                    información administrativa.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FOOTER
+        ================================================== -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                Gym<span>Full</span>
+            </span>
+
+            <p>
+                Resumen general del administrador
+            </p>
+
+        </footer>
+
+
+    </main>
+
+<script src="js/admin-dashboard.js?v=10001"></script>
+</body>
+
+</html>

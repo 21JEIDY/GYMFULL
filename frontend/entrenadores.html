@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>GymFull | Entrenadores</title>
+
+
+    <!-- FUENTES -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lobster&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- ESTILOS -->
+
+    <link
+        rel="stylesheet"
+        href="./css/index2.css?v=9999"
+    >
+
+    <link
+        rel="stylesheet"
+        href="./css/entrenadores.css?v=10000"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <a href="index2.html" class="sidebar-logo">
+
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GymFull">
+            </span>
+
+            <span class="sidebar-logo-text">
+                Gym<span>Full</span>
+            </span>
+
+        </a>
+
+
+        <!-- MENÚ -->
+
+        <nav class="sidebar-menu">
+
+
+            <a
+                href="index2.html"
+                class="sidebar-link"
+            >
+
+                <span class="sidebar-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Inicio
+                </span>
+
+            </a>
+
+
+            <a
+                href="rutinas.html"
+                class="sidebar-link"
+            >
+
+                <span class="sidebar-icon">
+                    
+                </span>
+
+                <span>
+                    Rutinas
+                </span>
+
+            </a>
+
+
+            <a
+                href="entrenadores.html"
+                class="sidebar-link active"
+            >
+
+                <span class="sidebar-icon">
+                    
+                </span>
+
+                <span>
+                    Entrenadores
+                </span>
+
+            </a>
+
+
+            <a
+                href="clases.html"
+                class="sidebar-link"
+            >
+
+                <span class="sidebar-icon">
+                    
+                </span>
+
+                <span>
+                    Clases
+                </span>
+
+            </a>
+
+
+            <a
+                href="comunidad.html"
+                class="sidebar-link"
+            >
+
+                <span class="sidebar-icon">
+                    
+                </span>
+
+                <span>
+                    Comunidad
+                </span>
+
+            </a>
+
+
+            <a
+                href="perfil.html"
+                class="sidebar-link"
+            >
+
+                <span class="sidebar-icon">
+                    
+                </span>
+
+                <span>
+                    Mi perfil
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- CERRAR SESIÓN -->
+
+        <div class="sidebar-bottom">
+
+            <a
+                href="index.html"
+                class="sidebar-link logout"
+            >
+
+                <span class="sidebar-icon">
+                    ↪
+                </span>
+
+                <span>
+                    Cerrar sesión
+                </span>
+
+            </a>
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="trainer-hero">
+
+
+        <div class="trainer-hero-decoration decoration-one"></div>
+
+        <div class="trainer-hero-decoration decoration-two"></div>
+
+
+        <div class="trainer-hero-content">
+
+
+            <div class="trainer-label">
+
+                <span>👤</span>
+
+                NUESTROS ENTRENADORES
+
+            </div>
+
+
+            <h1>
+
+                Encuentra tu
+
+                <span>
+                    entrenador.
+                </span>
+
+            </h1>
+
+
+            <p>
+
+                Conoce a nuestro equipo de profesionales y elige
+                el entrenador que quieres que te acompañe en tu proceso.
+
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+    ====================================================== -->
+
+    <main class="trainers-main">
+
+
+        <div class="trainers-container">
+
+
+            <!-- ENCABEZADO -->
+
+            <div class="trainers-heading">
+
+
+                <div class="heading-line"></div>
+
+
+                <div class="heading-content">
+
+                    <span class="heading-kicker">
+                        EQUIPO GYMFULL
+                    </span>
+
+
+                    <h2>
+                        Elige a tu entrenador
+                    </h2>
+
+
+                    <p>
+
+                        Selecciona el profesional que quieres que
+                        te acompañe durante tu proceso.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- LISTA DE ENTRENADORES -->
+
+            <section
+                id="entrenadoresList"
+                class="trainers-grid"
+            >
+
+
+                <div class="trainer-loading">
+
+
+                    <div class="loading-icon">
+                        💪
+                    </div>
+
+
+                    <p>
+                        Cargando entrenadores...
+                    </p>
+
+
+                </div>
+
+
+            </section>
+
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="trainer-footer">
+
+
+        <div class="footer-content">
+
+
+            <div class="footer-icon">
+                📅
+            </div>
+
+
+            <p>
+                Tu progreso comienza con el equipo correcto.
+            </p>
+
+
+            <a
+                href="#entrenadoresList"
+                class="footer-button"
+            >
+                Ver entrenadores →
+            </a>
+
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- TOAST -->
+
+    <div
+        id="copyToast"
+        class="copy-toast"
+    ></div>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="./js/entrenadores.js"></script>
+
+
+</body>
+
+</html>

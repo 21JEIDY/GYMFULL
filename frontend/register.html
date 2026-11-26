@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymFull | Crear cuenta</title>
+    <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+    <header class="register-header">
+        <a href="index.html" class="logo">
+            <span class="logo-icon"></span>
+            <span>GYMFULL</span>
+        </a>
+
+        <a href="login.html" class="back">
+            ← Ya tengo una cuenta
+        </a>
+    </header>
+
+    <main class="register-container">
+
+        <!-- PANEL IZQUIERDO -->
+        <section class="register-visual">
+
+            <img src="img/register-gym.jpg" alt="Deportista entrenando con mancuernas" class="gym-image">
+
+            <div class="image-overlay"></div>
+
+            <div class="visual-content">
+
+                <span class="visual-label">GYMFULL FITNESS</span>
+
+                <h2>
+                    ÚNETE A LA
+                    <span>COMUNIDAD GYMFULL.</span>
+                </h2>
+
+                <p>
+                    Entrena, mejora y alcanza
+                    tus objetivos con nosotros.
+                </p>
+
+                <div class="visual-line"></div>
+
+                <span class="visual-footer">
+                    FUERZA · DISCIPLINA · CONSTANCIA
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- PANEL DERECHO -->
+        <section class="register-content">
+
+            <div class="register-card">
+
+                <div class="badge">
+                    <span></span>
+                    PLATAFORMA FITNESS
+                </div>
+
+                <h1>Crea tu cuenta</h1>
+
+                <p class="subtitle">
+                    Comienza tu transformación.
+                </p>
+
+                <form id="registerForm">
+
+                    <!-- DATOS PERSONALES -->
+                    <div class="section-title">
+                        <span>01</span>
+                        <h2>Datos personales</h2>
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="nombre">Nombres</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tus nombres" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="apellido">Apellidos</label>
+                            <input type="text" id="apellido" name="apellido" placeholder="Tus apellidos" required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="tipo_documento">Tipo de documento</label>
+                            <select id="tipo_documento" name="tipo_documento" required>
+                                <option value="">Selecciona tu documento</option>
+                                <option value="CC">Cédula de ciudadanía (CC)</option>
+                                <option value="TI">Tarjeta de identidad (TI)</option>
+                                <option value="CE">Cédula de extranjería (CE)</option>
+                                <option value="PPT">Permiso por Protección Temporal (PPT)</option>
+                                <option value="PEP">Permiso Especial de Permanencia (PEP)</option>
+                                <option value="PA">Pasaporte (PA)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="numero_documento">Número de documento</label>
+                            <input type="text" id="numero_documento" name="numero_documento"
+                                placeholder="Máximo 10 dígitos" maxlength="10" inputmode="numeric" pattern="[0-9]{1,10}"
+                                required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fecha_nacimiento">Fecha de nacimiento</label>
+                        <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+                    </div>
+
+                    <!-- INFORMACIÓN FÍSICA -->
+                    <div class="section-title">
+                        <span>02</span>
+                        <h2>Información física</h2>
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="peso_declarado">Peso (kg)</label>
+                            <input type="number" id="peso_declarado" name="peso_declarado" placeholder="Ej. 65" min="1"
+                                step="0.1" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="estatura_declarada">Estatura (cm)</label>
+                            <input type="text" id="estatura_declarada" name="estatura_declarada" placeholder="Ej. 1,60"
+                                inputmode="decimal" required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="objetivo">Objetivo principal</label>
+                        <select id="objetivo" name="objetivo" required>
+                            <option value="">Selecciona tu objetivo</option>
+                            <option value="Ganar masa muscular">Ganar masa muscular</option>
+                            <option value="Perder grasa">Perder grasa</option>
+                            <option value="Mejorar resistencia">Mejorar resistencia</option>
+                            <option value="Mantenerme en forma">Mantenerme en forma</option>
+                            <option value="Mejorar salud">Mejorar mi salud</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="condiciones_declaradas">
+                            Condiciones físicas (opcional)
+                        </label>
+                        <textarea id="condiciones_declaradas" name="condiciones_declaradas"
+                            placeholder="Describe alguna lesión o condición física que debamos conocer. Si no tienes, déjalo vacío."
+                            rows="3"></textarea>
+                    </div>
+
+                    <!-- SEGURIDAD -->
+                    <div class="section-title">
+                        <span>03</span>
+                        <h2>Seguridad</h2>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="tu@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Número de teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej. 3001234567" maxlength="10"
+                            minlength="10" pattern="[0-9]{10}" inputmode="numeric" required>
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="password">Contraseña</label>
+                            <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres"
+                                minlength="8" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmarPassword">
+                                Confirmar contraseña
+                            </label>
+                            <input type="password" id="confirmarPassword" name="confirmarPassword"
+                                placeholder="Repite tu contraseña" minlength="8" required>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="register-button" id="registerButton">
+                        CREAR MI CUENTA
+                    </button>
+
+                </form>
+
+                <div id="mensaje" role="alert"></div>
+
+                <div class="login-text">
+                    ¿Ya tienes una cuenta?
+                    <a href="login.html">Inicia sesión aquí</a>
+                </div>
+
+                <div class="register-footer">
+                    GYMFULL © 2026 · TODOS LOS DERECHOS RESERVADOS
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/register.js"></script>
+
+</body>
+
+</html>

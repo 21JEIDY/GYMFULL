@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GymFull | Comunidad</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lobster&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/index2.css?v=9999">
+    <link rel="stylesheet" href="css/global.css?v=9999">
+    <link rel="stylesheet" href="css/comunidad.css?v=9999">
+</head>
+
+<body>
+
+    <!-- =========================
+         BARRA LATERAL
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <a href="index2.html" class="sidebar-logo">
+
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GymFull">
+            </span>
+
+            <span class="sidebar-logo-text">
+                Gym<span>Full</span>
+            </span>
+
+        </a>
+
+
+        <nav class="sidebar-menu">
+
+            <a href="index2.html" class="sidebar-link">
+
+                <span class="sidebar-icon">⌂</span>
+
+                <span>Inicio</span>
+
+            </a>
+
+
+            <a href="rutinas.html" class="sidebar-link">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Rutinas</span>
+
+            </a>
+
+
+            <a href="entrenadores.html" class="sidebar-link">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Entrenadores</span>
+
+            </a>
+
+
+            <a href="clases.html" class="sidebar-link">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Clases</span>
+
+            </a>
+
+
+            <a href="comunidad.html" class="sidebar-link active">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Comunidad</span>
+
+            </a>
+
+
+            <a href="perfil.html" class="sidebar-link">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Mi perfil</span>
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="sidebar-link logout">
+
+                <span class="sidebar-icon">↪</span>
+
+                <span>Cerrar sesión</span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================
+         CONTENIDO
+    ========================== -->
+
+    <main class="community-container">
+
+
+        <!-- ENCABEZADO -->
+
+        <section class="community-header">
+
+            <span class="section-label">
+                GYMFULL COMMUNITY
+            </span>
+
+            <h1>
+                Comparte tu
+                <span>progreso.</span>
+            </h1>
+
+            <p>
+                Comparte tus entrenamientos, logros y experiencias
+                con la comunidad GymFull.
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             CREAR PUBLICACIÓN
+        ========================== -->
+
+        <section class="create-post">
+
+            <div class="user-avatar">
+                👤
+            </div>
+
+
+            <div class="create-content">
+
+                <textarea
+                    id="postText"
+                    placeholder="¿Qué estás entrenando hoy?"
+                    maxlength="500"></textarea>
+
+
+                <div class="create-footer">
+
+                    <span id="characterCount">
+                        0 / 500
+                    </span>
+
+
+                    <button
+                        id="publishButton"
+                        class="publish-button">
+
+                        Publicar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             MURO
+        ========================== -->
+
+        <section class="wall">
+
+            <div class="wall-header">
+
+                <h2>
+                    Publicaciones recientes
+                </h2>
+
+
+                <button
+                    id="refreshPosts"
+                    class="refresh-button">
+
+                    ↻ Actualizar
+
+                </button>
+
+            </div>
+
+
+            <div id="postsContainer"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         MODAL EDITAR
+    ========================== -->
+
+    <div id="editModal" class="modal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2>
+                    Editar publicación
+                </h2>
+
+
+                <button id="closeModal">
+                    ×
+                </button>
+
+            </div>
+
+
+            <textarea
+                id="editPostText"
+                maxlength="500"></textarea>
+
+
+            <button
+                id="saveEdit"
+                class="publish-button">
+
+                Guardar cambios
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/comunidad.js?v=9999"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,735 @@
+/* =========================================================
+   GYMFULL - CLASES NEON
+   ========================================================= */
+
+.clases-container {
+    width: calc(100% - 185px);
+    min-height: 100vh;
+    margin-left: 185px;
+    padding: 45px 50px 70px;
+}
+
+
+/* =========================================================
+   TITULO
+   ========================================================= */
+
+.clases-container h1 {
+    text-align: center;
+    margin: 5px auto 10px;
+
+    color: #ffffff;
+    font-size: 44px;
+    letter-spacing: 1px;
+
+    text-shadow:
+        0 0 6px #39ff14,
+        0 0 15px rgba(57, 255, 20, 0.8),
+        0 0 30px rgba(57, 255, 20, 0.35);
+}
+
+
+/* LINEA VERDE */
+
+.clases-container h1::after {
+    content: "";
+
+    display: block;
+
+    width: 100px;
+    height: 4px;
+
+    margin: 14px auto 0;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #39ff14,
+        #8cff70,
+        #39ff14,
+        transparent
+    );
+
+    box-shadow:
+        0 0 8px #39ff14,
+        0 0 20px rgba(57, 255, 20, 0.7);
+}
+
+
+/* SUBTITULO */
+
+.subtitulo-clases {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: 17px auto 45px;
+
+    color: #cbd5cf;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   GRID DE CARDS
+   ========================================================= */
+
+#listaClases {
+    width: 100%;
+    max-width: 1280px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 28px;
+}
+
+
+/* =========================================================
+   CARD
+   ========================================================= */
+
+.clase-card {
+    position: relative;
+
+    min-height: 365px;
+
+    padding: 28px 25px 24px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(57, 255, 20, 0.55);
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(57, 255, 20, 0.22),
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 10% 90%,
+            rgba(0, 255, 140, 0.10),
+            transparent 35%
+        ),
+
+        linear-gradient(
+            145deg,
+            #263b2c,
+            #16261c 45%,
+            #09120d
+        );
+
+    box-shadow:
+        inset 0 0 25px rgba(57, 255, 20, 0.06),
+        0 10px 30px rgba(0, 0, 0, 0.5),
+        0 0 12px rgba(57, 255, 20, 0.18),
+        0 0 30px rgba(57, 255, 20, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* =========================================================
+   LINEA NEON SUPERIOR
+   ========================================================= */
+
+.clase-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #20b90d,
+        #39ff14,
+        #c0ffad,
+        #39ff14,
+        #20b90d
+    );
+
+    box-shadow:
+        0 0 6px #39ff14,
+        0 0 15px #39ff14,
+        0 0 30px rgba(57, 255, 20, 0.7);
+}
+
+
+/* =========================================================
+   BRILLO DECORATIVO
+   ========================================================= */
+
+.clase-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 90px;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #39ff14,
+        #ffffff,
+        #39ff14,
+        transparent
+    );
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 6px #39ff14,
+        0 0 14px #39ff14,
+        0 0 25px rgba(57, 255, 20, 0.9);
+
+    animation: recorrerCard 4s linear infinite;
+
+    z-index: 20;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   EFECTO HOVER
+   ========================================================= */
+
+.clase-card:hover {
+    transform: translateY(-9px) scale(1.015);
+
+    border-color: #39ff14;
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(57, 255, 20, 0.35),
+            transparent 32%
+        ),
+
+        radial-gradient(
+            circle at 10% 90%,
+            rgba(0, 255, 140, 0.12),
+            transparent 38%
+        ),
+
+        linear-gradient(
+            145deg,
+            #2d4d34,
+            #193321 45%,
+            #08120c
+        );
+
+    box-shadow:
+        inset 0 0 35px rgba(57, 255, 20, 0.12),
+        0 15px 35px rgba(0, 0, 0, 0.6),
+        0 0 12px #39ff14,
+        0 0 30px rgba(57, 255, 20, 0.6),
+        0 0 55px rgba(57, 255, 20, 0.25);
+}
+
+
+/* =========================================================
+   TITULO DE CADA CARD
+   ========================================================= */
+
+.clase-card h2 {
+    position: relative;
+
+    margin: 7px 0 18px;
+
+    color: #ffffff;
+
+    font-size: 27px;
+
+    line-height: 1.2;
+
+    text-shadow:
+        0 0 5px rgba(57, 255, 20, 0.8),
+        0 0 15px rgba(57, 255, 20, 0.35);
+
+    transition: 0.3s ease;
+}
+
+
+.clase-card:hover h2 {
+    color: #39ff14;
+
+    text-shadow:
+        0 0 5px #39ff14,
+        0 0 15px #39ff14,
+        0 0 28px rgba(57, 255, 20, 0.8);
+}
+
+
+/* =========================================================
+   INFORMACION
+   ========================================================= */
+
+.clase-card p {
+    margin: 7px 0;
+
+    color: #e6eee9;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+/* DESCRIPCION */
+
+.clase-card p:first-of-type {
+    min-height: 62px;
+
+    margin-bottom: 15px;
+
+    color: #c5d0ca;
+
+    line-height: 1.55;
+}
+
+
+/* DATOS */
+
+.clase-card p:not(:first-of-type) {
+    padding: 7px 10px;
+
+    background: linear-gradient(
+        90deg,
+        rgba(57, 255, 20, 0.10),
+        rgba(57, 255, 20, 0.03),
+        transparent
+    );
+
+    border-left: 2px solid #39ff14;
+
+    border-radius: 5px;
+
+    transition: 0.25s ease;
+}
+
+
+.clase-card:hover p:not(:first-of-type) {
+    background: linear-gradient(
+        90deg,
+        rgba(57, 255, 20, 0.17),
+        rgba(57, 255, 20, 0.04),
+        transparent
+    );
+
+    box-shadow:
+        0 0 8px rgba(57, 255, 20, 0.05);
+}
+
+
+/* =========================================================
+   BOTON VER CLASE
+   ========================================================= */
+
+.clase-card .boton-clase {
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 14px;
+
+    border: 1px solid #39ff14;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #39ff14,
+        #8cff70,
+        #39ff14
+    );
+
+    color: #061006;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 8px rgba(57, 255, 20, 0.7),
+        0 0 20px rgba(57, 255, 20, 0.3);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.clase-card .boton-clase:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 10px #39ff14,
+        0 0 25px #39ff14,
+        0 0 40px rgba(57, 255, 20, 0.5);
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+#claseModal {
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(0, 0, 0, 0.82);
+
+    z-index: 9999;
+}
+
+
+#claseModal.show {
+    display: flex;
+}
+
+
+/* =========================================================
+   MODAL CONTENT
+   ========================================================= */
+
+#claseModal .modal-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 520px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    border: 1px solid #39ff14;
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(57, 255, 20, 0.18),
+            transparent 30%
+        ),
+
+        linear-gradient(
+            145deg,
+            #263b2c,
+            #121b16
+        );
+
+    box-shadow:
+        inset 0 0 35px rgba(57, 255, 20, 0.07),
+        0 25px 80px rgba(0, 0, 0, 0.75),
+        0 0 15px #39ff14,
+        0 0 40px rgba(57, 255, 20, 0.35);
+}
+
+
+/* TITULO MODAL */
+
+#claseModal .modal-content h2 {
+    color: #39ff14;
+
+    font-size: 30px;
+
+    margin-bottom: 22px;
+
+    text-shadow:
+        0 0 5px #39ff14,
+        0 0 15px rgba(57, 255, 20, 0.6);
+}
+
+
+/* INFORMACION MODAL */
+
+#claseModal .modal-content p {
+    color: #e5eae7;
+
+    margin: 10px 0;
+
+    padding: 8px 10px;
+
+    line-height: 1.5;
+
+    background: linear-gradient(
+        90deg,
+        rgba(57, 255, 20, 0.08),
+        transparent
+    );
+
+    border-left: 2px solid #39ff14;
+
+    border-radius: 5px;
+}
+
+
+/* =========================================================
+   CERRAR MODAL
+   ========================================================= */
+
+.cerrar-modal {
+    position: absolute;
+
+    top: 12px;
+    right: 16px;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #ffffff;
+
+    font-size: 30px;
+
+    line-height: 30px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.cerrar-modal:hover {
+    color: #39ff14;
+
+    transform: scale(1.15);
+
+    text-shadow:
+        0 0 8px #39ff14,
+        0 0 20px #39ff14;
+}
+
+
+/* =========================================================
+   BOTON RESERVAR
+   ========================================================= */
+
+.boton-reservar {
+    width: 100%;
+
+    margin-top: 22px;
+
+    padding: 14px;
+
+    border: 1px solid #39ff14;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #39ff14,
+        #8cff70,
+        #39ff14
+    );
+
+    color: #061006;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 10px #39ff14,
+        0 0 25px rgba(57, 255, 20, 0.4);
+
+    transition: 0.25s ease;
+}
+
+
+.boton-reservar:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 12px #39ff14,
+        0 0 30px #39ff14,
+        0 0 45px rgba(57, 255, 20, 0.5);
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    #listaClases {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 23px;
+    }
+
+}
+
+
+/* =========================================================
+   CELULAR
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .clases-container {
+        width: 100%;
+        margin-left: 0;
+        padding: 35px 20px 50px;
+    }
+
+    .clases-container h1 {
+        font-size: 36px;
+    }
+
+    #listaClases {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .clase-card {
+        min-height: 340px;
+    }
+
+}
+
+
+/* =========================================================
+   CELULARES PEQUEÑOS
+   ========================================================= */
+
+@media (max-width: 500px) {
+
+    .clases-container {
+        padding: 30px 15px 45px;
+    }
+
+    .clases-container h1 {
+        font-size: 31px;
+    }
+
+    .clase-card {
+        padding: 25px 20px 20px;
+    }
+
+    .clase-card h2 {
+        font-size: 24px;
+    }
+
+    #claseModal .modal-content {
+        padding: 30px 22px;
+    }
+
+}
+
+/* =========================================================
+   CÍRCULOS DE ENERGÍA ALREDEDOR DE CADA CARD
+   ========================================================= */
+
+.circulos-neon {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 15;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.circulos-neon::before,
+.circulos-neon::after {
+    content: "";
+    position: absolute;
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #39ff14;
+
+    box-shadow:
+        0 0 5px #39ff14,
+        0 0 12px #39ff14,
+        0 0 22px rgba(57, 255, 20, 0.9);
+
+    animation: circuloRecorreCard 5s linear infinite;
+}
+
+.circulos-neon::after {
+    width: 5px;
+    height: 5px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 5px #ffffff,
+        0 0 12px #39ff14,
+        0 0 20px #39ff14;
+
+    animation-delay: -2.5s;
+}
+
+@keyframes circuloRecorreCard {
+
+    0% {
+        top: 0;
+        left: 0;
+    }
+
+    25% {
+        top: 0;
+        left: calc(100% - 7px);
+    }
+
+    50% {
+        top: calc(100% - 7px);
+        left: calc(100% - 7px);
+    }
+
+    75% {
+        top: calc(100% - 7px);
+        left: 0;
+    }
+
+    100% {
+        top: 0;
+        left: 0;
+    }
+}

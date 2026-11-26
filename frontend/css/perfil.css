@@ -1,0 +1,1546 @@
+/* =========================================================
+   GYMFULL - PERFIL
+   Gris oscuro + Verde Neón + Blanco + Rojo
+   ========================================================= */
+
+
+/* =========================================================
+   CONTENEDOR PRINCIPAL
+   ========================================================= */
+
+.container {
+    width: calc(100% - 245px);
+    margin-left: 245px;
+    min-height: 100vh;
+    padding: 40px 45px 60px;
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(
+            circle at 80% 10%,
+            rgba(57, 255, 20, 0.07),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 20% 90%,
+            rgba(255, 59, 59, 0.05),
+            transparent 30%
+        );
+}
+
+
+/* =========================================================
+   ENCABEZADO
+   ========================================================= */
+
+.perfil-header {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 35px;
+    padding: 30px 35px;
+    box-sizing: border-box;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(32, 38, 41, 0.98),
+            rgba(23, 27, 30, 0.98)
+        );
+
+    border: 1px solid rgba(57, 255, 20, 0.25);
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.35),
+        0 0 25px rgba(57, 255, 20, 0.07);
+
+    position: relative;
+    overflow: hidden;
+}
+
+.perfil-header::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #39ff14,
+            transparent
+        );
+
+    box-shadow:
+        0 0 18px rgba(57, 255, 20, 0.50);
+}
+
+.perfil-header h1 {
+    margin: 0 0 10px;
+
+    color: #ffffff;
+
+    font-family: "Lobster", cursive;
+    font-size: 42px;
+    font-weight: 400;
+
+    letter-spacing: 0.5px;
+}
+
+.perfil-header p {
+    margin: 0;
+
+    color: #c7ceca;
+
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   BADGE
+   ========================================================= */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 8px 16px;
+    margin-bottom: 15px;
+
+    color: #071007;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70
+        );
+
+    border: 1px solid #39ff14;
+    border-radius: 999px;
+
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    box-shadow:
+        0 0 18px rgba(57, 255, 20, 0.22);
+}
+
+.badge span {
+    width: 8px;
+    height: 8px;
+
+    margin-right: 8px;
+
+    border-radius: 50%;
+
+    background: #071007;
+}
+
+
+/* =========================================================
+   ESTRUCTURA DEL PERFIL
+   ========================================================= */
+
+.profile-layout {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        310px minmax(0, 1fr);
+
+    gap: 28px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   TARJETA PRINCIPAL DEL PERFIL
+   ========================================================= */
+
+.profile-card {
+    position: relative;
+
+    padding: 32px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(57, 255, 20, 0.22),
+            rgba(30, 55, 35, 0.95) 45%,
+            rgba(17, 21, 23, 0.98)
+        );
+
+    border: 2px solid rgba(57, 255, 20, 0.65);
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.40),
+        0 0 25px rgba(57, 255, 20, 0.20),
+        inset 0 0 25px rgba(57, 255, 20, 0.06);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #39ff14;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.45),
+        0 0 35px rgba(57, 255, 20, 0.30);
+}
+
+.profile-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #39ff14,
+            transparent
+        );
+
+    box-shadow:
+        0 0 18px rgba(57, 255, 20, 0.55);
+}
+
+
+/* =========================================================
+   AVATAR
+   ========================================================= */
+
+.avatar {
+    width: 110px;
+    height: 110px;
+
+    display: grid;
+    place-items: center;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    color: #071007;
+
+    font-size: 42px;
+    font-weight: bold;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70
+        );
+
+    border: 3px solid rgba(57, 255, 20, 0.55);
+
+    box-shadow:
+        0 0 25px rgba(57, 255, 20, 0.25),
+        inset 0 0 15px rgba(255, 255, 255, 0.15);
+}
+
+.profile-card h2 {
+    margin: 0 0 8px;
+
+    color: #ffffff;
+
+    font-family: "Lobster", cursive;
+    font-size: 27px;
+    font-weight: 400;
+
+    text-align: center;
+}
+
+.profile-card > p {
+    margin: 0 0 18px;
+
+    color: #c7ceca;
+
+    font-size: 16px;
+
+    text-align: center;
+}
+
+.user-type {
+    display: block;
+
+    width: fit-content;
+
+    margin: 0 auto;
+
+    padding: 7px 14px;
+
+    color: #39ff14;
+
+    background:
+        rgba(57, 255, 20, 0.08);
+
+    border: 1px solid rgba(57, 255, 20, 0.30);
+    border-radius: 20px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.profile-line {
+    height: 1px;
+
+    margin: 28px 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(57, 255, 20, 0.35),
+            transparent
+        );
+}
+
+.profile-stat {
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+
+    margin-bottom: 20px;
+}
+
+.profile-stat span {
+    color: #9fa9a4;
+    font-size: 14px;
+}
+
+.profile-stat strong {
+    color: #ffffff;
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   BOTONES
+   ========================================================= */
+
+.main-button,
+.save-button {
+    width: 100%;
+
+    padding: 14px 18px;
+
+    border: none;
+    border-radius: 11px;
+
+    color: #071007;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70
+        );
+
+    font-size: 16px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.main-button:hover,
+.save-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 25px rgba(57, 255, 20, 0.30);
+}
+
+.edit-button {
+    padding: 9px 16px;
+
+    color: #39ff14;
+
+    background:
+        rgba(57, 255, 20, 0.05);
+
+    border: 1px solid rgba(57, 255, 20, 0.30);
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.edit-button:hover {
+    color: #071007;
+
+    background: #39ff14;
+
+    border-color: #39ff14;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   CONTENIDO
+   ========================================================= */
+
+.profile-content {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 35px;
+}
+
+
+/* =========================================================
+   CARDS DE INFORMACIÓN
+   ========================================================= */
+
+.info-card {
+    position: relative;
+
+    padding: 28px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(57, 255, 20, 0.20),
+            rgba(30, 55, 35, 0.95) 45%,
+            rgba(17, 21, 23, 0.98)
+        );
+
+    border: 2px solid rgba(57, 255, 20, 0.60);
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.40),
+        0 0 25px rgba(57, 255, 20, 0.18),
+        inset 0 0 25px rgba(57, 255, 20, 0.05);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-3px);
+
+    border-color: #39ff14;
+
+    box-shadow:
+        0 13px 32px rgba(0, 0, 0, 0.40),
+        0 0 35px rgba(57, 255, 20, 0.28);
+}
+
+.info-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #39ff14,
+            transparent
+        );
+
+    box-shadow:
+        0 0 14px rgba(57, 255, 20, 0.35);
+}
+
+.profile-card::after,
+.info-card::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 5px;
+    height: 100%;
+
+    background: #39ff14;
+
+    box-shadow:
+        0 0 18px rgba(57, 255, 20, 0.70);
+
+    opacity: 0.85;
+}
+
+
+/* =========================================================
+   TÍTULOS DE LAS CARDS
+   ========================================================= */
+
+.card-title {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 24px;
+
+    color: #ffffff;
+
+    font-family: "Lobster", cursive;
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.card-title::after {
+    content: "";
+
+    flex: 1;
+
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(57, 255, 20, 0.40),
+            transparent
+        );
+}
+
+.title-info {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.section-icon {
+    width: 50px;
+    height: 50px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 13px;
+
+    font-size: 23px;
+
+    background:
+        rgba(57, 255, 20, 0.08);
+
+    border: 1px solid rgba(57, 255, 20, 0.20);
+
+    box-shadow:
+        0 0 18px rgba(57, 255, 20, 0.07);
+}
+
+.card-title h2 {
+    margin: 0 0 6px;
+
+    color: #ffffff;
+
+    font-size: 22px;
+}
+
+.card-title p {
+    margin: 0;
+
+    color: #aeb8b3;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   INFORMACIÓN
+   ========================================================= */
+
+.info-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+.info-item {
+    padding: 17px;
+
+    background:
+        rgba(10, 15, 12, 0.55);
+
+    border: 1px solid rgba(57, 255, 20, 0.12);
+    border-radius: 12px;
+
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease;
+}
+
+.info-item:hover {
+    border-color: rgba(57, 255, 20, 0.30);
+
+    background:
+        rgba(57, 255, 20, 0.05);
+}
+
+.info-item span,
+.trainer-info span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #9fa9a4;
+
+    font-size: 14px;
+}
+
+.info-item strong,
+.trainer-info strong {
+    color: #ffffff;
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   OBJETIVOS
+   ========================================================= */
+
+.goals {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+.goal {
+    display: flex;
+
+    gap: 13px;
+
+    padding: 17px;
+
+    background:
+        rgba(57, 255, 20, 0.04);
+
+    border: 1px solid rgba(57, 255, 20, 0.12);
+    border-radius: 13px;
+
+    transition:
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        background 0.25s ease;
+}
+
+.goal:hover {
+    border-color: rgba(57, 255, 20, 0.30);
+
+    background:
+        rgba(57, 255, 20, 0.07);
+
+    transform: translateY(-2px);
+}
+
+.goal > span {
+    font-size: 24px;
+}
+
+.goal strong {
+    color: #ffffff;
+
+    font-size: 16px;
+}
+
+.goal p {
+    margin-top: 7px;
+
+    color: #c7ceca;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   ENTRENADOR
+   ========================================================= */
+
+.trainer-card {
+    border-color:
+        rgba(57, 255, 20, 0.25);
+}
+
+.trainer-info {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+.trainer-info > div {
+    padding: 17px;
+
+    background:
+        rgba(57, 255, 20, 0.04);
+
+    border: 1px solid rgba(57, 255, 20, 0.12);
+    border-radius: 12px;
+}
+
+
+/* =========================================================
+   PRIVACIDAD
+   ========================================================= */
+
+.privacy-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+.privacy-card h2 {
+    margin-bottom: 8px;
+
+    color: #ffffff;
+
+    font-size: 21px;
+}
+
+.privacy-card p {
+    color: #c7ceca;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   SWITCH
+   ========================================================= */
+
+.switch {
+    position: relative;
+
+    width: 54px;
+    height: 28px;
+
+    flex-shrink: 0;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    background: #303638;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+
+    position: absolute;
+
+    width: 22px;
+    height: 22px;
+
+    left: 2px;
+    top: 2px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+    background: #39ff14;
+
+    box-shadow:
+        0 0 15px rgba(57, 255, 20, 0.25);
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(26px);
+
+    background: #071007;
+}
+
+
+/* =========================================================
+   MODALES
+   ========================================================= */
+
+.modal {
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        rgba(0, 0, 0, 0.78);
+
+    backdrop-filter: blur(5px);
+
+    z-index: 100;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 500px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    position: relative;
+
+    padding: 32px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #252d30,
+            #111517
+        );
+
+    border: 1px solid rgba(57, 255, 20, 0.28);
+    border-radius: 20px;
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.65),
+        0 0 30px rgba(57, 255, 20, 0.08);
+}
+
+.modal-content h2 {
+    margin-bottom: 10px;
+
+    font-size: 27px;
+}
+
+.modal-content > p {
+    color: #c7ceca;
+
+    font-size: 15px;
+
+    margin-bottom: 25px;
+}
+
+.close {
+    position: absolute;
+
+    top: 15px;
+    right: 18px;
+
+    border: none;
+
+    color: #aeb7b3;
+
+    background: transparent;
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.close:hover {
+    color: #ff3b3b;
+
+    transform: scale(1.08);
+}
+
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+}
+
+.modal-content label {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+    color: #c7ceca;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.modal-content input,
+.modal-content select {
+    width: 100%;
+
+    padding: 14px;
+
+    box-sizing: border-box;
+
+    border: 1px solid rgba(57, 255, 20, 0.20);
+    border-radius: 10px;
+
+    outline: none;
+
+    color: #071007;
+
+    background:
+        rgba(57, 255, 20, 0.10);
+
+    font-size: 15px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.modal-content input::placeholder {
+    color: rgba(7, 16, 7, 0.55);
+}
+
+.modal-content input:focus,
+.modal-content select:focus {
+    border-color: #39ff14;
+
+    background:
+        rgba(57, 255, 20, 0.16);
+
+    box-shadow:
+        0 0 15px rgba(57, 255, 20, 0.12);
+}
+
+.save-button {
+    margin-top: 8px;
+}
+
+
+/* =========================================================
+   PERFIL PÚBLICO
+   ========================================================= */
+
+.public-avatar {
+    width: 90px;
+    height: 90px;
+
+    display: grid;
+    place-items: center;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    color: #071007;
+
+    font-size: 32px;
+    font-weight: bold;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70
+        );
+
+    box-shadow:
+        0 0 25px rgba(57, 255, 20, 0.20);
+}
+
+.modal-content:has(.public-avatar) {
+    text-align: center;
+}
+
+.public-label {
+    color: #39ff14 !important;
+}
+
+.public-info {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 14px;
+
+    margin-top: 20px;
+}
+
+.public-info div {
+    padding: 16px;
+
+    background:
+        rgba(57, 255, 20, 0.04);
+
+    border: 1px solid rgba(57, 255, 20, 0.12);
+    border-radius: 12px;
+}
+
+.public-info span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #9fa9a4;
+
+    font-size: 14px;
+}
+
+.public-info strong {
+    color: #ffffff;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   BOTONES PERFIL FÍSICO
+   ========================================================= */
+
+#physicalProfileButtons {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+
+    width: 100%;
+
+    margin-top: 25px;
+}
+
+#physicalProfileButtons .physical-btn {
+    display: block !important;
+
+    width: 100% !important;
+
+    padding: 15px 20px !important;
+
+    box-sizing: border-box;
+
+    border-radius: 12px !important;
+
+    font-size: 15px !important;
+    font-weight: bold !important;
+
+    cursor: pointer !important;
+
+    transition: 0.25s ease !important;
+}
+
+#physicalProfileButtons .yes-btn {
+    color: #071007 !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70
+        ) !important;
+
+    border: none !important;
+}
+
+#physicalProfileButtons .create-btn {
+    color: #c7ceca !important;
+
+    background:
+        rgba(255, 255, 255, 0.03) !important;
+
+    border: 1px solid rgba(57, 255, 20, 0.25) !important;
+}
+
+#physicalProfileButtons .physical-btn:hover {
+    transform: translateY(-2px) !important;
+
+    box-shadow:
+        0 0 22px rgba(57, 255, 20, 0.15);
+}
+
+
+/* =========================================================
+   MIS CLASES RESERVADAS
+   ========================================================= */
+
+/*
+   Esta clase se agregará solamente a la sección
+   "Mis clases reservadas".
+*/
+
+.reservas-card-section {
+    width: 85%;
+    max-width: 1000px;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* CONTENEDOR DE RESERVAS */
+
+#listaReservas {
+    width: 100%;
+    max-width: 850px;
+
+    margin: 20px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* TARJETA DE RESERVA */
+
+.reserva-card {
+    position: relative;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 24px 25px;
+
+    border-radius: 16px;
+
+    border: 1px solid #39ff14;
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(57, 255, 20, 0.30),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 10% 90%,
+            rgba(57, 255, 20, 0.16),
+            transparent 40%
+        ),
+        linear-gradient(
+            145deg,
+            #294a32,
+            #193522 50%,
+            #0d1c11
+        );
+
+    box-shadow:
+        inset 0 0 25px rgba(57, 255, 20, 0.08),
+        0 8px 25px rgba(0, 0, 0, 0.50),
+        0 0 15px rgba(57, 255, 20, 0.30),
+        0 0 30px rgba(57, 255, 20, 0.12);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* LÍNEA NEÓN SUPERIOR */
+
+.reserva-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #20b90d,
+            #39ff14,
+            #c0ffad,
+            #39ff14,
+            #20b90d
+        );
+
+    box-shadow:
+        0 0 8px #39ff14,
+        0 0 18px #39ff14;
+}
+
+
+/* HOVER */
+
+.reserva-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #8cff70;
+
+    box-shadow:
+        inset 0 0 30px rgba(57, 255, 20, 0.12),
+        0 12px 30px rgba(0, 0, 0, 0.55),
+        0 0 20px rgba(57, 255, 20, 0.35);
+}
+
+
+/* TÍTULO DE LA RESERVA */
+
+.reserva-card h3 {
+    margin: 5px 0 18px;
+
+    color: #ffffff;
+
+    font-size: 22px;
+
+    text-shadow:
+        0 0 7px rgba(57, 255, 20, 0.65);
+}
+
+
+/* INFORMACIÓN DE LA RESERVA */
+
+.reserva-card p {
+    margin: 8px 0;
+
+    padding: 8px 10px;
+
+    color: #e8eee9;
+
+    font-size: 14px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(57, 255, 20, 0.13),
+            rgba(57, 255, 20, 0.03),
+            transparent
+        );
+
+    border-left: 2px solid #39ff14;
+
+    border-radius: 5px;
+}
+
+
+/* BOTÓN CANCELAR */
+
+.btn-cancelar-reserva {
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 11px 15px;
+
+    border: 1px solid #ff3b3b;
+    border-radius: 9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff3b3b,
+            #c92525
+        );
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.btn-cancelar-reserva:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 10px rgba(255, 59, 59, 0.70),
+        0 0 20px rgba(255, 59, 59, 0.30);
+}
+
+
+/* =========================================================
+   SEPARACIÓN DE LAS CARDS INFERIORES
+   ========================================================= */
+
+.container > .info-card {
+    margin-top: 40px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .profile-layout {
+        grid-template-columns:
+            280px minmax(0, 1fr);
+    }
+
+    .goals {
+        grid-template-columns: 1fr;
+    }
+
+    .trainer-info {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    .container {
+        width: 100%;
+
+        margin-left: 0;
+
+        padding: 35px 25px 50px;
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card {
+        max-width: 500px;
+
+        width: 100%;
+
+        margin: 0 auto;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reservas-card-section {
+        width: 100%;
+    }
+
+    #listaReservas {
+        max-width: 650px;
+
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 30px 18px 45px;
+    }
+
+    .perfil-header {
+        padding: 25px 20px;
+    }
+
+    .perfil-header h1 {
+        font-size: 34px;
+    }
+
+    .perfil-header p {
+        font-size: 15px;
+    }
+
+    .profile-card {
+        padding: 25px 20px;
+    }
+
+    .profile-card h2 {
+        font-size: 24px;
+    }
+
+    .info-card {
+        padding: 22px 18px;
+    }
+
+    .card-title {
+        font-size: 23px;
+    }
+
+    .privacy-card {
+        align-items: flex-start;
+    }
+
+    .modal-content {
+        padding: 25px 20px;
+    }
+
+    .public-info {
+        grid-template-columns: 1fr;
+    }
+
+    .reservas-card-section {
+        width: 100%;
+    }
+
+    .reserva-card {
+        padding: 21px 18px;
+    }
+
+    .reserva-card h3 {
+        font-size: 20px;
+    }
+}
+
+/* =========================================================
+   PERFIL — AJUSTE PARA CELULARES
+========================================================= */
+@media (max-width: 850px) {
+    body .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 24px 16px 40px !important;
+        box-sizing: border-box !important;
+    }
+
+    body .profile-layout {
+        width: 100% !important;
+        max-width: 100% !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 18px !important;
+    }
+
+    body .profile-card,
+    body .profile-content,
+    body .info-card,
+    body .reservas-card-section {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    body .info-grid,
+    body .public-info,
+    body #listaReservas {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    body .perfil-header {
+        width: 100% !important;
+        padding: 24px 18px !important;
+        box-sizing: border-box !important;
+    }
+}
+
+@media (max-width: 520px) {
+    body .container {
+        padding: 18px 12px 32px !important;
+    }
+
+    body .perfil-header h1 {
+        font-size: 30px !important;
+    }
+
+    body .perfil-header p {
+        font-size: 14px !important;
+    }
+
+    body .profile-card,
+    body .info-card {
+        padding: 20px 16px !important;
+    }
+
+    body .card-title {
+        flex-wrap: wrap !important;
+        gap: 12px !important;
+    }
+
+    body .modal-content {
+        width: calc(100vw - 24px) !important;
+        max-width: calc(100vw - 24px) !important;
+        max-height: 90vh !important;
+        overflow-y: auto !important;
+        box-sizing: border-box !important;
+    }
+}

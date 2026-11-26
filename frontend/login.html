@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GymFull | Iniciar sesión</title>
+
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+    <header class="login-header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon"></span>
+            <span>GYMFULL</span>
+        </a>
+
+        <a href="index.html" class="back">
+            ← Volver al inicio
+        </a>
+
+    </header>
+
+    <main class="login-container">
+
+        <!-- PANEL IZQUIERDO: IMAGEN -->
+        <section class="login-visual">
+
+            <img
+                src="img/login-gym.jpg"
+                alt="Deportista entrenando con pesas en el gimnasio"
+                class="gym-image"
+            >
+
+            <div class="image-overlay"></div>
+
+            <div class="visual-content">
+
+                <span class="visual-label">GYMFULL FITNESS</span>
+
+                <h2>
+                    SUPERA TUS
+                    <span>LÍMITES.</span>
+                </h2>
+
+                <p>
+                    Cada entrenamiento es una oportunidad
+                    para convertirte en tu mejor versión.
+                </p>
+
+                <div class="visual-line"></div>
+
+                <span class="visual-footer">
+                    FUERZA · DISCIPLINA · CONSTANCIA
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- PANEL DERECHO: FORMULARIO -->
+        <section class="login-content">
+
+            <div class="login-card">
+
+                <div class="badge">
+                    <span></span>
+                    PLATAFORMA FITNESS
+                </div>
+
+                <h1>Bienvenido de nuevo</h1>
+
+                <p class="subtitle">
+                    Nos alegra tenerte de vuelta.
+                    Inicia sesión para continuar con tus
+                    entrenamientos y alcanzar tus objetivos.
+                </p>
+
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+
+                        <label for="correo">
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            placeholder="Ingresa tu correo electrónico"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="password">
+                            Contraseña
+                        </label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Ingresa tu contraseña"
+                            required
+                        >
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="login-button"
+                        id="loginButton"
+                    >
+                        Iniciar sesión
+                    </button>
+
+                </form>
+
+
+                <div id="mensaje"></div>
+
+
+                <div class="register-text">
+
+                    ¿Todavía no tienes una cuenta?
+
+                    <a href="register.html">
+                        Regístrate aquí
+                    </a>
+
+                </div>
+
+                <div class="register-text recovery-text">
+
+                    <a href="recuperar.html">
+                        ¿Olvidaste tu contraseña?
+                    </a>
+
+                </div>
+
+
+                <div class="login-footer">
+                    GYMFULL © 2026 · TODOS LOS DERECHOS RESERVADOS
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>

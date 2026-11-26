@@ -1,0 +1,1946 @@
+/* =========================================================
+   GYMFULL — RUTINAS
+   TEMA OFICIAL
+   VERDE NEÓN + NEGRO + GRAFITO + BLANCO
+   ========================================================= */
+
+
+/* =========================================================
+   RESET
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background: #050805;
+}
+
+body {
+    min-height: 100vh;
+
+    color: #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 78% 5%,
+            rgba(57,255,20,.065),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 20% 75%,
+            rgba(24,201,10,.035),
+            transparent 30%
+        ),
+        linear-gradient(
+            145deg,
+            #070b08 0%,
+            #0b120c 48%,
+            #050805 100%
+        );
+
+    font-family:
+        "Trebuchet MS",
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   PÁGINA PRINCIPAL
+   ========================================================= */
+
+.rutinas-page {
+    min-height: 100vh;
+
+    margin-left: 245px;
+
+    width:
+        calc(100% - 245px);
+
+    background:
+        radial-gradient(
+            circle at 78% 5%,
+            rgba(57,255,20,.045),
+            transparent 27%
+        );
+}
+
+
+/* =========================================================
+   TOPBAR
+   MISMO TAMAÑO VISUAL QUE INICIO
+   ========================================================= */
+
+
+.rutinas-page .topbar {
+    position: relative;
+
+    width: calc(100% - 55px);
+
+    min-height: 82px;
+
+    margin:
+        28px 20px 25px 20px;
+
+    padding:
+        12px 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(
+            circle at 8% 50%,
+            rgba(57,255,20,.09),
+            transparent 25%
+        ),
+        linear-gradient(
+            145deg,
+            #151e17,
+            #0c130e 65%,
+            #070b08
+        );
+
+    border:
+        1px solid rgba(57,255,20,.20);
+
+    border-radius:
+        15px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.42),
+        inset 0 0 18px rgba(57,255,20,.012);
+
+    overflow: hidden;
+}
+
+
+
+/* =========================================================
+   LÍNEA VERDE LATERAL
+   ========================================================= */
+
+.rutinas-page .topbar::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 4px;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            180deg,
+            #8cff70,
+            #39ff14,
+            #18c90a
+        );
+
+    box-shadow:
+        0 0 12px rgba(57,255,20,.40);
+}
+
+
+/* =========================================================
+   BIENVENIDA
+   ========================================================= */
+
+.rutinas-page .welcome-user {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    min-width: 0;
+
+    padding:
+        5px 32px 5px 5px;
+
+    border-right:
+        1px solid rgba(57,255,20,.22);
+}
+
+
+/* =========================================================
+   FOTO / ICONO
+   ========================================================= */
+
+.rutinas-page .profile-photo {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #39ff14;
+
+    background:
+        radial-gradient(
+            circle,
+            #1b2b1d,
+            #080d09 75%
+        );
+
+    border:
+        1px solid rgba(57,255,20,.40);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 14px rgba(57,255,20,.10),
+        inset 0 0 12px rgba(57,255,20,.05);
+
+    font-size: 22px;
+}
+
+
+/* =========================================================
+   CONTENEDOR DEL TEXTO
+   ========================================================= */
+
+.rutinas-page .welcome-text {
+    min-width: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 3px;
+}
+
+
+/* =========================================================
+   HOLA
+   ========================================================= */
+
+.rutinas-page .welcome-text small {
+    color: #8b9890;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   NOMBRE
+   ========================================================= */
+
+.rutinas-page .welcome-text strong {
+    display: block;
+
+    max-width: 350px;
+
+    overflow: hidden;
+
+    color: #ffffff;
+
+    font-family:
+        "Lobster",
+        cursive;
+
+    font-size: 24px;
+
+    font-weight: 400;
+
+    line-height: 1.05;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    text-shadow:
+        0 0 10px rgba(57,255,20,.08);
+}
+
+
+/* =========================================================
+   ACCIONES DEL TOPBAR
+   ========================================================= */
+
+.rutinas-page .topbar-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding-left: 12px;
+}
+
+
+/* =========================================================
+   RACHA
+   ========================================================= */
+
+.rutinas-page .streak {
+    min-width: 108px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding:
+        9px 14px;
+
+    background:
+        rgba(57,255,20,.035);
+
+    border:
+        1px solid rgba(57,255,20,.17);
+
+    border-radius:
+        10px;
+}
+
+
+.rutinas-page .streak-icon {
+    font-size: 21px;
+
+    filter:
+        drop-shadow(
+            0 0 6px
+            rgba(255,120,20,.25)
+        );
+}
+
+
+.rutinas-page .streak strong {
+    display: inline-block;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 900;
+}
+
+
+.rutinas-page .streak small {
+    margin-left: 3px;
+
+    color: #7f8c83;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   NOTIFICACIONES
+   ========================================================= */
+
+.rutinas-page .notification-button {
+    position: relative;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #cbd5ce;
+
+    background:
+        rgba(57,255,20,.025);
+
+    border:
+        1px solid rgba(57,255,20,.18);
+
+    border-radius:
+        10px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition:
+        color .25s ease,
+        border-color .25s ease,
+        background .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.rutinas-page .notification-button:hover {
+    color: #39ff14;
+
+    background:
+        rgba(57,255,20,.07);
+
+    border-color:
+        rgba(57,255,20,.40);
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 0 15px rgba(57,255,20,.10);
+}
+
+
+/* =========================================================
+   PUNTO DE NOTIFICACIÓN
+   ========================================================= */
+
+.rutinas-page .notification-dot {
+    position: absolute;
+
+    top: 8px;
+    right: 8px;
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background:
+        #39ff14;
+
+    box-shadow:
+        0 0 8px rgba(57,255,20,.70);
+}
+
+/* =========================================================
+   ACCIONES DEL TOPBAR
+   ========================================================= */
+
+.rutinas-page .topbar-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding-left: 10px;
+}
+
+
+/* =========================================================
+   RACHA
+   ========================================================= */
+
+.rutinas-page .streak {
+    min-width: 100px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding:
+        8px 13px;
+
+    background:
+        rgba(57,255,20,.035);
+
+    border:
+        1px solid rgba(57,255,20,.16);
+
+    border-radius:
+        10px;
+}
+
+
+.rutinas-page .streak-icon {
+    font-size: 20px;
+
+    filter:
+        drop-shadow(
+            0 0 6px
+            rgba(255,120,20,.25)
+        );
+}
+
+
+.rutinas-page .streak strong {
+    display: inline-block;
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: 900;
+}
+
+
+.rutinas-page .streak small {
+    margin-left: 3px;
+
+    color: #7f8c83;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   NOTIFICACIONES
+   ========================================================= */
+
+.rutinas-page .notification-button {
+    position: relative;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #cbd5ce;
+
+    background:
+        rgba(57,255,20,.025);
+
+    border:
+        1px solid rgba(57,255,20,.18);
+
+    border-radius:
+        10px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition:
+        color .25s ease,
+        border-color .25s ease,
+        background .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.rutinas-page .notification-button:hover {
+    color: #39ff14;
+
+    background:
+        rgba(57,255,20,.07);
+
+    border-color:
+        rgba(57,255,20,.40);
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 0 15px rgba(57,255,20,.10);
+}
+
+
+.rutinas-page .notification-dot {
+    position: absolute;
+
+    top: 8px;
+    right: 8px;
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background:
+        #39ff14;
+
+    box-shadow:
+        0 0 8px rgba(57,255,20,.70);
+}
+
+
+
+/* =========================================================
+   CONTENIDO
+   ========================================================= */
+
+.rutinas-page .dashboard-content {
+    width: 100%;
+
+    padding:
+        0 35px 45px 20px;
+
+    background:
+        radial-gradient(
+            circle at 75% 0%,
+            rgba(57,255,20,.035),
+            transparent 28%
+        );
+}
+
+/* =========================================================
+   HERO — MIS RUTINAS
+   ========================================================= */
+
+.rutinas-header {
+    position: relative;
+
+    width: 100%;
+
+    min-height: 205px;
+
+    display: flex;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+
+    padding:
+        30px 45px;
+
+    background:
+        radial-gradient(
+            circle at 82% 15%,
+            rgba(57,255,20,.16),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 15% 100%,
+            rgba(24,201,10,.09),
+            transparent 34%
+        ),
+        linear-gradient(
+            145deg,
+            #172019 0%,
+            #0e170f 48%,
+            #050805 100%
+        );
+
+    border:
+        1px solid rgba(57,255,20,.38);
+
+    border-radius:
+        18px;
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,.55),
+        0 0 25px rgba(57,255,20,.06),
+        inset 0 0 25px rgba(57,255,20,.025);
+
+    overflow: hidden;
+}
+
+
+/* BRILLO */
+
+.rutinas-header::before {
+    content: "";
+
+    position: absolute;
+
+    top: -100%;
+    left: -35%;
+
+    width: 30%;
+    height: 300%;
+
+    transform:
+        rotate(27deg);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(57,255,20,.10),
+            rgba(255,255,255,.06),
+            transparent
+        );
+
+    animation:
+        rutinasHeaderLight 7s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+
+@keyframes rutinasHeaderLight {
+
+    0% {
+        left: -45%;
+        opacity: 0;
+    }
+
+    15% {
+        opacity: .7;
+    }
+
+    45% {
+        left: 125%;
+        opacity: .12;
+    }
+
+    100% {
+        left: 125%;
+        opacity: 0;
+    }
+}
+
+
+/* HALO */
+
+.rutinas-header::after {
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    right: -100px;
+    bottom: -150px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(57,255,20,.14),
+            transparent 68%
+        );
+
+    filter:
+        blur(8px);
+
+    pointer-events: none;
+}
+
+
+/* CONTENIDO */
+
+.rutinas-header > div {
+    position: relative;
+
+    z-index: 5;
+
+    width: 100%;
+}
+
+
+/* =========================================================
+   ETIQUETA
+   ========================================================= */
+
+.module-label {
+    position: relative;
+
+    z-index: 5;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-bottom: 10px;
+
+    padding:
+        7px 16px;
+
+    color: #031003;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70
+        );
+
+    border-radius:
+        30px;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    box-shadow:
+        0 0 18px rgba(57,255,20,.22),
+        inset 0 0 8px rgba(255,255,255,.18);
+}
+
+
+/* =========================================================
+   TÍTULO
+   ========================================================= */
+
+.rutinas-header h1 {
+    position: relative;
+
+    z-index: 5;
+
+    margin:
+        0 0 9px;
+
+    color: #ffffff;
+
+    font-family:
+        "Lobster",
+        cursive;
+
+    font-size:
+        clamp(42px, 5vw, 60px);
+
+    font-weight: 400;
+
+    line-height: 1.05;
+
+    text-shadow:
+        0 0 18px rgba(255,255,255,.08);
+}
+
+
+.rutinas-header h1 span {
+    color: #39ff14;
+
+    text-shadow:
+        0 0 10px rgba(57,255,20,.45),
+        0 0 28px rgba(57,255,20,.16);
+}
+
+
+.rutinas-header p {
+    position: relative;
+
+    z-index: 5;
+
+    max-width: 700px;
+
+    margin: 0;
+
+    color: #aeb9b1;
+
+    font-size: 13px;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   CARDS DE INFORMACIÓN
+   ========================================================= */
+
+.rutinas-info {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+
+    margin-bottom: 35px;
+}
+
+
+.info-card {
+    position: relative;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 16px;
+
+    min-height: 125px;
+
+    padding: 20px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 88% 10%,
+            rgba(57,255,20,.10),
+            transparent 32%
+        ),
+        linear-gradient(
+            145deg,
+            #172019,
+            #0e150f 58%,
+            #070b08 100%
+        );
+
+    border:
+        1px solid rgba(57,255,20,.18);
+
+    border-radius:
+        17px;
+
+    box-shadow:
+        0 10px 28px rgba(0,0,0,.48),
+        inset 0 0 18px rgba(57,255,20,.012);
+
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+
+.info-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -80%;
+
+    width: 65%;
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #39ff14,
+            #8cff70,
+            transparent
+        );
+
+    box-shadow:
+        0 0 12px rgba(57,255,20,.45);
+
+    animation:
+        infoCardLight 5s ease-in-out infinite;
+}
+
+
+@keyframes infoCardLight {
+
+    0% {
+        left: -80%;
+    }
+
+    50% {
+        left: 120%;
+    }
+
+    100% {
+        left: 120%;
+    }
+}
+
+
+.info-card:hover {
+    transform:
+        translateY(-6px);
+
+    border-color:
+        rgba(57,255,20,.48);
+
+    box-shadow:
+        0 16px 35px rgba(0,0,0,.58),
+        0 0 20px rgba(57,255,20,.10),
+        inset 0 0 20px rgba(57,255,20,.025);
+}
+
+
+.info-icon {
+    position: relative;
+
+    z-index: 3;
+
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #39ff14;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(57,255,20,.14),
+            rgba(57,255,20,.025)
+        );
+
+    border:
+        1px solid rgba(57,255,20,.28);
+
+    border-radius:
+        12px;
+
+    font-size: 22px;
+
+    box-shadow:
+        0 0 10px rgba(57,255,20,.07),
+        inset 0 0 10px rgba(57,255,20,.035);
+}
+
+
+.info-card h3 {
+    position: relative;
+
+    z-index: 3;
+
+    margin:
+        2px 0 7px;
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: 900;
+}
+
+
+.info-card p {
+    position: relative;
+
+    z-index: 3;
+
+    margin: 0;
+
+    color: #9eaaa1;
+
+    font-size: 12px;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   SECCIONES
+   ========================================================= */
+
+.rutinas-section {
+    position: relative;
+
+    margin-bottom: 38px;
+
+    padding: 22px 22px 22px 12px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(17,26,19,.72),
+            rgba(7,11,8,.55)
+        );
+
+    border:
+        1px solid rgba(57,255,20,.12);
+
+    border-radius:
+        17px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.28);
+}
+
+/* =========================================================
+   TÍTULO DE SECCIÓN
+   ========================================================= */
+
+.section-heading,
+.section-title {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 20px;
+
+    padding-bottom: 14px;
+
+    border-bottom:
+        1px solid rgba(57,255,20,.13);
+}
+
+
+.section-heading::before,
+.section-title::before {
+    content: "";
+
+    width: 4px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    border-radius:
+        10px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #8cff70,
+            #39ff14,
+            #18c90a
+        );
+
+    box-shadow:
+        0 0 13px rgba(57,255,20,.38);
+}
+
+
+.section-label {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #39ff14;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+
+.section-heading h2,
+.section-title h2 {
+    margin:
+        0 0 4px;
+
+    color: #ffffff;
+
+    font-family:
+        "Lobster",
+        cursive;
+
+    font-size:
+        clamp(27px, 3vw, 36px);
+
+    font-weight: 400;
+
+    line-height: 1.1;
+}
+
+
+.section-heading p,
+.section-title p {
+    color: #89958d;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   CUADRÍCULA DE RUTINAS
+   ========================================================= */
+
+.routine-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 16px;
+
+    transform: translateX(-10px);
+}
+
+
+/* En pantallas pequeñas vuelve a su posición normal */
+@media (max-width: 850px) {
+    .routine-grid {
+        transform: translateX(0);
+    }
+}
+
+
+/* =========================================================
+   ESTADO DE CARGA
+   ========================================================= */
+
+.loading-state {
+    grid-column:
+        1 / -1;
+
+    min-height: 130px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+
+    color: #9ca8a3;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(57,255,20,.07),
+            transparent 40%
+        ),
+        linear-gradient(
+            145deg,
+            #111a13,
+            #080d09
+        );
+
+    border:
+        1px dashed rgba(57,255,20,.25);
+
+    border-radius:
+        14px;
+}
+
+
+/* =========================================================
+   TARJETAS DE RUTINA
+   ========================================================= */
+
+.routine-card {
+    position: relative;
+
+    min-height: 170px;
+
+    padding: 20px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(57,255,20,.11),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #172019,
+            #0e150f 65%,
+            #080d09
+        );
+
+    border:
+        1px solid rgba(57,255,20,.20);
+
+    border-radius:
+        17px;
+
+    box-shadow:
+        0 10px 28px rgba(0,0,0,.48);
+
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+
+.routine-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -80%;
+
+    width: 65%;
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #39ff14,
+            #8cff70,
+            transparent
+        );
+
+    box-shadow:
+        0 0 12px rgba(57,255,20,.45);
+
+    animation:
+        routineLight 5s ease-in-out infinite;
+}
+
+
+@keyframes routineLight {
+
+    0% {
+        left: -80%;
+    }
+
+    50% {
+        left: 120%;
+    }
+
+    100% {
+        left: 120%;
+    }
+}
+
+
+.routine-card:hover {
+    transform:
+        translateY(-6px);
+
+    border-color:
+        rgba(57,255,20,.48);
+
+    box-shadow:
+        0 16px 35px rgba(0,0,0,.58),
+        0 0 20px rgba(57,255,20,.10);
+}
+
+
+.routine-card h3 {
+    position: relative;
+
+    z-index: 3;
+
+    margin-bottom: 9px;
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    font-weight: 900;
+}
+
+
+.routine-card p {
+    position: relative;
+
+    z-index: 3;
+
+    color: #aeb9b4;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   RUTINA PERSONAL
+   ========================================================= */
+
+.personal-routine-card {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(57,255,20,.10),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #172019,
+            #0e150f 70%,
+            #080d09
+        );
+
+    border:
+        1px solid rgba(57,255,20,.20);
+
+    border-radius:
+        17px;
+
+    box-shadow:
+        0 10px 28px rgba(0,0,0,.45);
+}
+
+
+.personal-routine-icon {
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #39ff14;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(57,255,20,.14),
+            rgba(57,255,20,.025)
+        );
+
+    border:
+        1px solid rgba(57,255,20,.28);
+
+    border-radius:
+        14px;
+
+    font-size: 24px;
+}
+
+
+.personal-routine-card h3 {
+    margin-bottom: 7px;
+
+    color: #ffffff;
+
+    font-size: 17px;
+}
+
+
+.personal-routine-card p {
+    margin-bottom: 10px;
+
+    color: #aeb9b4;
+
+    font-size: 13px;
+}
+
+
+.locked-badge {
+    display: inline-block;
+
+    padding:
+        5px 10px;
+
+    color: #ff7777;
+
+    background:
+        rgba(255,59,59,.08);
+
+    border:
+        1px solid rgba(255,59,59,.25);
+
+    border-radius:
+        20px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   CONTENEDOR CREAR
+   ========================================================= */
+
+.personal-create-container {
+    margin:
+        15px 0;
+}
+
+
+/* =========================================================
+   BOTÓN PRINCIPAL
+   ========================================================= */
+
+.btn-principal {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 39px;
+
+    padding:
+        10px 18px;
+
+    color: #020402;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #18c90a
+        );
+
+    border:
+        1px solid #39ff14;
+
+    border-radius:
+        9px;
+
+    font-family:
+        "Trebuchet MS",
+        Arial,
+        sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 900;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 12px rgba(57,255,20,.12);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.btn-principal:hover {
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 0 22px rgba(57,255,20,.28);
+}
+
+
+/* =========================================================
+   BOTÓN CANCELAR
+   ========================================================= */
+
+.btn-cancelar {
+    min-height: 39px;
+
+    padding:
+        10px 18px;
+
+    color: #ff7777;
+
+    background:
+        rgba(255,59,59,.07);
+
+    border:
+        1px solid rgba(255,59,59,.35);
+
+    border-radius:
+        9px;
+
+    font-family:
+        "Trebuchet MS",
+        Arial,
+        sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background .25s ease,
+        color .25s ease,
+        border-color .25s ease;
+}
+
+
+.btn-cancelar:hover {
+    color: #ffffff;
+
+    background:
+        rgba(255,59,59,.15);
+
+    border-color:
+        rgba(255,59,59,.65);
+}
+
+
+/* =========================================================
+   FORMULARIO
+   ========================================================= */
+
+.formulario {
+    position: relative;
+
+    padding: 23px;
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(57,255,20,.10),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #172019,
+            #0e150f 70%,
+            #080d09
+        );
+
+    border:
+        1px solid rgba(57,255,20,.20);
+
+    border-radius:
+        17px;
+
+    box-shadow:
+        0 10px 28px rgba(0,0,0,.45);
+}
+
+
+.formulario h2 {
+    margin-bottom: 7px;
+
+    color: #ffffff;
+
+    font-family:
+        "Lobster",
+        cursive;
+
+    font-size: 27px;
+
+    font-weight: 400;
+}
+
+
+.formulario > p {
+    margin-bottom: 20px;
+
+    color: #9da9a1;
+
+    font-size: 12px;
+}
+
+
+.formulario label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #d8dfdc;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+
+    padding:
+        12px 14px;
+
+    color: #ffffff;
+
+    background:
+        #101611;
+
+    border:
+        1px solid rgba(57,255,20,.20);
+
+    border-radius:
+        9px;
+
+    outline: none;
+
+    font-family:
+        "Trebuchet MS",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.formulario textarea {
+    min-height: 115px;
+
+    margin-bottom: 17px;
+
+    resize: vertical;
+}
+
+
+.formulario input:focus,
+.formulario textarea:focus {
+    border-color:
+        #39ff14;
+
+    box-shadow:
+        0 0 15px rgba(57,255,20,.12);
+}
+
+
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+    color: #707b75;
+}
+
+
+.acciones {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 1100
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .rutinas-page {
+        margin-left: 220px;
+
+        width:
+            calc(100% - 220px);
+    }
+
+    .rutinas-page .topbar {
+        width:
+            calc(100% - 50px);
+
+        margin:
+            18px 25px 22px;
+    }
+
+    .rutinas-page .dashboard-content {
+        padding:
+            0 25px 35px;
+    }
+
+    .routine-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 850
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .rutinas-page {
+        margin-left: 0;
+
+        width: 100%;
+    }
+
+    .rutinas-page .topbar {
+        width:
+            calc(100% - 36px);
+
+        margin:
+            18px;
+
+        min-height: 72px;
+    }
+
+    .rutinas-page .dashboard-content {
+        padding:
+            0 18px 30px;
+    }
+
+    .rutinas-info {
+        grid-template-columns:
+            1fr;
+    }
+
+    .rutinas-header {
+        min-height: 220px;
+
+        padding:
+            30px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 650
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    .rutinas-page .topbar {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 10px;
+
+        padding:
+            12px;
+    }
+
+    .rutinas-page .welcome-user {
+        padding:
+            3px 3px 12px;
+
+        border-right:
+            none;
+
+        border-bottom:
+            1px solid rgba(57,255,20,.16);
+    }
+
+    .rutinas-page .topbar-actions {
+        justify-content: flex-end;
+
+        padding-left: 0;
+    }
+
+    .rutinas-page .welcome-text strong {
+        max-width: 220px;
+
+        font-size: 20px;
+    }
+
+    .rutinas-header {
+        min-height: 225px;
+
+        padding:
+            26px 22px;
+
+        border-radius:
+            16px;
+    }
+
+    .rutinas-header h1 {
+        font-size: 40px;
+    }
+
+    .rutinas-header p {
+        font-size: 12px;
+    }
+
+    .rutinas-section {
+        padding:
+            17px;
+    }
+
+    .routine-grid {
+        grid-template-columns:
+            1fr;
+
+        gap: 12px;
+    }
+
+    .personal-routine-card {
+        align-items: flex-start;
+    }
+
+    .acciones {
+        justify-content: stretch;
+    }
+
+    .acciones button {
+        flex: 1;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 430
+   ========================================================= */
+
+@media (max-width: 430px) {
+
+    .rutinas-page .topbar {
+        width:
+            calc(100% - 24px);
+
+        margin:
+            12px;
+
+        border-radius:
+            13px;
+    }
+
+    .rutinas-page .dashboard-content {
+        padding:
+            0 12px 25px;
+    }
+
+    .rutinas-header {
+        min-height: 235px;
+
+        padding:
+            25px 18px;
+    }
+
+    .rutinas-header h1 {
+        font-size: 35px;
+    }
+
+    .module-label {
+        font-size: 9px;
+
+        padding:
+            6px 11px;
+    }
+
+    .rutinas-section {
+        padding:
+            14px;
+    }
+
+    .section-heading h2,
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .personal-routine-card {
+        flex-direction: column;
+    }
+
+    .acciones {
+        flex-direction: column;
+    }
+
+    .acciones button {
+        width: 100%;
+    }
+
+}

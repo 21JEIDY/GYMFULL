@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GYMFULL | Comunicados</title>
+
+    <link rel="stylesheet" href="css/global.css?v=10000">
+    <link rel="stylesheet" href="css/admin.css?v=10000">
+    <link rel="stylesheet" href="css/admin-comunicados.css?v=10001">
+</head>
+<body>
+
+    <!-- BARRA LATERAL -->
+    <aside class="sidebar">
+        <a href="admin.html" class="sidebar-logo">
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GymFull">
+            </span>
+            <span class="sidebar-logo-text">Gym<span>Full</span></span>
+        </a>
+
+        <nav class="sidebar-menu">
+            <a href="admin.html" class="sidebar-link">
+                <span class="sidebar-icon">⌂</span>
+                <span>Inicio</span>
+            </a>
+
+            <a href="admin-dashboard.html" class="sidebar-link">
+                <span class="sidebar-icon">◈</span>
+                <span>Resumen general</span>
+            </a>
+
+            <a href="admin-usuarios.html" class="sidebar-link">
+                <span class="sidebar-icon">👥</span>
+                <span>Usuarios</span>
+            </a>
+
+            <a href="admin-comunicados.html" class="sidebar-link active">
+                <span class="sidebar-icon">📢</span>
+                <span>Comunicados</span>
+            </a>
+
+            <a href="admin-publicaciones.html" class="sidebar-link">
+                <span class="sidebar-icon">💬</span>
+                <span>Publicaciones</span>
+            </a>
+
+            <a href="admin-reportes.html" class="sidebar-link">
+                <span class="sidebar-icon">📊</span>
+                <span>Reportes</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="sidebar-link logout">
+                <span class="sidebar-icon">↪</span>
+                <span>Cerrar sesión</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="comunicados-container">
+
+        <header class="comunicados-header">
+            <div>
+                <div class="comunicados-eyebrow">
+                    <span class="estado-luz"></span>
+                    CENTRO DE COMUNICACIÓN
+                </div>
+
+                <h1>Gestión de <span>comunicados</span></h1>
+
+                <p>
+                    Crea avisos importantes y organiza la información
+                    dirigida a los usuarios y entrenadores de GYMFULL.
+                </p>
+            </div>
+
+            <div class="comunicados-header-icon">📢</div>
+        </header>
+
+        <!-- INDICADORES -->
+        <section class="comunicados-stats">
+            <article class="comunicado-stat">
+                <span class="comunicado-stat-icon">📋</span>
+                <div>
+                    <p>Total de comunicados</p>
+                    <strong id="totalComunicados">0</strong>
+                </div>
+            </article>
+
+            <article class="comunicado-stat">
+                <span class="comunicado-stat-icon">📨</span>
+                <div>
+                    <p>Publicados</p>
+                    <strong id="totalPublicados">0</strong>
+                </div>
+            </article>
+
+            <article class="comunicado-stat">
+                <span class="comunicado-stat-icon">📝</span>
+                <div>
+                    <p>Borradores</p>
+                    <strong id="totalBorradores">0</strong>
+                </div>
+            </article>
+        </section>
+
+        <!-- FORMULARIO -->
+        <section class="comunicado-panel" id="panelFormulario">
+            <div class="comunicado-panel-heading">
+                <div>
+                    <span class="comunicado-kicker">NUEVO AVISO</span>
+                    <h2>Crear comunicado</h2>
+                    <p>Completa la información para preparar tu mensaje.</p>
+                </div>
+
+                <span class="comunicado-heading-icon">✚</span>
+            </div>
+
+            <form id="formComunicado">
+
+                <div class="campo-comunicado">
+                    <label for="tituloComunicado">Título del comunicado</label>
+                    <input
+                        type="text"
+                        id="tituloComunicado"
+                        name="titulo"
+                        maxlength="100"
+                        placeholder="Ej. Mantenimiento de la plataforma"
+                        required
+                    >
+                    <small>Usa un título corto y fácil de identificar.</small>
+                </div>
+
+                <div class="campo-comunicado">
+                    <label for="mensajeComunicado">Mensaje</label>
+                    <textarea
+                        id="mensajeComunicado"
+                        name="mensaje"
+                        rows="6"
+                        maxlength="2000"
+                        placeholder="Escribe aquí la información que deseas comunicar..."
+                        required
+                    ></textarea>
+                    <div class="contador-mensaje">
+                        <span>Máximo 2000 caracteres</span>
+                        <span id="contadorCaracteres">0/2000</span>
+                    </div>
+                </div>
+
+                <div class="campos-comunicado-grid">
+                    <div class="campo-comunicado">
+                        <label for="destinatariosComunicado">Destinatarios</label>
+                        <select id="destinatariosComunicado" name="destinatarios" required>
+                            <option value="Todos">Todos</option>
+                            <option value="Usuarios">Solo usuarios</option>
+                            <option value="Entrenadores">Solo entrenadores</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-comunicado">
+                        <label for="prioridadComunicado">Prioridad</label>
+                        <select id="prioridadComunicado" name="prioridad" required>
+                            <option value="Normal">Normal</option>
+                            <option value="Importante">Importante</option>
+                            <option value="Urgente">Urgente</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="comunicado-nota">
+                    <span>ⓘ</span>
+                    <p>
+                        Los destinatarios indican a quién va dirigido el aviso.
+                        Su entrega real dependerá de la conexión con el backend.
+                    </p>
+                </div>
+
+                <div class="comunicado-form-actions">
+                    <button type="reset" class="btn-comunicado btn-secundario">
+                        Limpiar
+                    </button>
+
+                    <button
+                        type="button"
+                        id="guardarBorrador"
+                        class="btn-comunicado btn-secundario"
+                    >
+                        Guardar borrador
+                    </button>
+
+                    <button
+                        type="submit"
+                        class="btn-comunicado btn-principal"
+                    >
+                        <span>↗</span> Publicar comunicado
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- HISTORIAL -->
+        <section class="comunicado-panel historial-panel">
+            <div class="comunicado-panel-heading historial-heading">
+                <div>
+                    <span class="comunicado-kicker">ADMINISTRACIÓN</span>
+                    <h2>Historial de comunicados</h2>
+                    <p>Consulta y organiza los avisos creados desde este navegador.</p>
+                </div>
+            </div>
+
+            <div class="filtros-comunicados">
+                <div class="buscador-comunicados">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="buscarComunicado"
+                        placeholder="Buscar por título o mensaje..."
+                    >
+                </div>
+
+                <select id="filtroEstado" aria-label="Filtrar por estado">
+                    <option value="Todos">Todos los estados</option>
+                    <option value="Publicado">Publicados</option>
+                    <option value="Borrador">Borradores</option>
+                </select>
+
+                <select id="filtroDestinatarios" aria-label="Filtrar por destinatarios">
+                    <option value="Todos">Todos los destinatarios</option>
+                    <option value="Usuarios">Usuarios</option>
+                    <option value="Entrenadores">Entrenadores</option>
+                </select>
+            </div>
+
+            <div id="listaComunicados" class="lista-comunicados">
+                <div class="comunicados-vacio">
+                    <span>📭</span>
+                    <h3>Aún no hay comunicados</h3>
+                    <p>Cuando crees un aviso, aparecerá aquí.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="comunicados-footer">
+            <span>GYM<span>FULL</span></span>
+            <p>Panel administrativo · Comunicados</p>
+        </footer>
+
+    </main>
+
+    <script src="js/admin-comunicados.js?v=10001"></script>
+</body>
+</html>

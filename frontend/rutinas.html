@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>pruebas - Rutinas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/index2.css?v=20">
+    <link rel="stylesheet" href="../css/rutinas.css?v=999">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         BARRA LATERAL
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <a href="index2.html" class="sidebar-logo">
+
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GymFull">
+            </span>
+
+            <span class="sidebar-logo-text">
+                Gym<span>Full</span>
+            </span>
+
+        </a>
+
+
+        <nav class="sidebar-menu">
+
+            <a href="index2.html" class="sidebar-link">
+
+                <span class="sidebar-icon">⌂</span>
+
+                <span>Inicio</span>
+
+            </a>
+
+
+            <a href="rutinas.html" class="sidebar-link active">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Rutinas</span>
+
+            </a>
+
+
+            <a href="entrenadores.html" class="sidebar-link">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Entrenadores</span>
+
+            </a>
+
+
+            <a href="clases.html" class="sidebar-link">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Clases</span>
+
+            </a>
+
+
+            <a href="comunidad.html" class="sidebar-link">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Comunidad</span>
+
+            </a>
+
+
+            <a href="perfil.html" class="sidebar-link">
+
+                <span class="sidebar-icon"></span>
+
+                <span>Mi perfil</span>
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="sidebar-link logout">
+
+                <span class="sidebar-icon">↪</span>
+
+                <span>Cerrar sesión</span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+    ====================================================== -->
+
+    <main class="dashboard rutinas-page">
+
+        <!-- =================================================
+             BARRA SUPERIOR
+        ================================================== -->
+
+        <header class="topbar">
+
+
+
+            <div class="welcome-user">
+
+                <div class="profile-photo">
+                    <span>👤</span>
+                </div>
+
+                <h1>
+                    Bienvenido
+                    <span id="nombreGrande"></span>
+                </h1>
+
+            </div>
+
+
+
+            <div class="topbar-actions">
+
+                <div class="streak">
+
+                    <span class="streak-icon">
+                        🔥
+                    </span>
+
+                    <div>
+
+                        <strong id="rachaActual">
+                            0
+                        </strong>
+
+                        <small>
+                            días
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <button class="notification-button" id="notificationButton" type="button">
+                    🔔
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- =================================================
+             CONTENIDO DE RUTINAS
+        ================================================== -->
+
+        <div class="dashboard-content">
+
+
+            <!-- =================================================
+                 ENCABEZADO
+            ================================================== -->
+
+            <section class="rutinas-header">
+
+                <div>
+
+                    <span class="module-label">
+                        🏋️ MÓDULO DE ENTRENAMIENTO
+                    </span>
+
+                    <h1>
+                        Mis <span>Rutinas</span>
+                    </h1>
+
+                    <p>
+                        Consulta tus rutinas oficiales de GymFull
+                        y las rutinas asignadas por tu entrenador.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 INFORMACIÓN
+            ================================================== -->
+
+            <section class="rutinas-info">
+
+                <article class="info-card">
+
+                    <div class="info-icon">
+                        ⭐
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Rutinas oficiales GymFull
+                        </h3>
+
+                        <p>
+                            Tienes acceso a las 7 rutinas oficiales,
+                            una para cada día de la semana.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="info-card">
+
+                    <div class="info-icon">
+                        👨‍🏫
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Rutinas de tu entrenador
+                        </h3>
+
+                        <p>
+                            Aquí aparecerán las rutinas que tu
+                            entrenador te haya asignado.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- =================================================
+                 RUTINAS OFICIALES
+            ================================================== -->
+
+            <section class="dashboard-section rutinas-section">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            GYMFULL
+                        </span>
+
+                        <h2>
+                            Rutinas oficiales
+                        </h2>
+
+                        <p>
+                            Una rutina oficial para cada día
+                            de la semana.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div id="officialRoutines" class="routine-grid">
+
+                    <div class="loading-state">
+                        Cargando rutinas oficiales...
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 RUTINAS DEL ENTRENADOR
+            ================================================== -->
+
+            <section class="dashboard-section rutinas-section">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            ENTRENADOR
+                        </span>
+
+                        <h2>
+                            Rutinas asignadas
+                        </h2>
+
+                        <p>
+                            Rutinas creadas y asignadas
+                            específicamente para ti.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div id="assignedRoutines" class="routine-grid">
+
+                    <div class="loading-state">
+                        Cargando rutinas asignadas...
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 RUTINAS PERSONALES
+            ================================================== -->
+
+            <section class="dashboard-section rutinas-section">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            RUTINA PERSONAL
+                        </span>
+
+                        <h2>
+                            Mis rutinas personales
+                        </h2>
+
+                        <p>
+                            Crea y guarda tus propias rutinas
+                            de entrenamiento.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PERMISO -->
+
+                <div id="personalPermission" class="personal-routine-card">
+
+                    <div id="personalPermissionIcon" class="personal-routine-icon">
+                        🔒
+                    </div>
+
+
+                    <div>
+
+                        <h3 id="personalPermissionTitle">
+                            Verificando permiso...
+                        </h3>
+
+                        <p id="personalPermissionText">
+                            Estamos comprobando tu valoración física.
+                        </p>
+
+                        <span id="personalPermissionBadge" class="locked-badge">
+                            Verificando...
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTÓN CREAR -->
+
+                <div id="personalCreateContainer" class="personal-create-container">
+
+                    <button type="button" id="btnCrearRutinaPersonal" class="btn-principal">
+                        + Crear rutina personal
+                    </button>
+
+                </div>
+
+
+                <!-- FORMULARIO -->
+
+                <div id="personalForm" class="formulario">
+
+                    <h2>
+                        Crear rutina personal
+                    </h2>
+
+                    <p>
+                        Esta rutina quedará guardada en tu cuenta.
+                    </p>
+
+
+                    <div class="fila">
+
+                        <label for="personalNombre">
+                            Nombre de la rutina
+                        </label>
+
+                        <input type="text" id="personalNombre" placeholder="Ejemplo: Rutina fuerza lunes"
+                            maxlength="100">
+
+                    </div>
+
+
+                    <div class="fila">
+
+                        <label for="personalDescripcion">
+                            Descripción
+                        </label>
+
+                        <textarea id="personalDescripcion" placeholder="Describe brevemente tu rutina..."></textarea>
+
+                    </div>
+
+
+                    <div class="acciones">
+
+                        <button type="button" id="btnCancelarRutinaPersonal" class="btn-cancelar">
+                            Cancelar
+                        </button>
+
+
+                        <button type="button" id="btnGuardarRutinaPersonal" class="btn-principal">
+                            Guardar rutina
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RUTINAS PERSONALES -->
+
+                <div id="personalRoutines" class="routine-grid personal-grid">
+
+                    <div class="loading-state">
+                        Cargando tus rutinas personales...
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="js/rutinas.js"></script>
+</body>
+
+</html>

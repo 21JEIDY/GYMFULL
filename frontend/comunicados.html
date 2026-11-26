@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GYMFULL | Notificaciones</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/index2.css">
+    <link rel="stylesheet" href="css/comunicados.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <a href="index2.html" class="sidebar-logo">
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GYMFULL">
+            </span>
+            <span class="sidebar-logo-text">Gym<span>Full</span></span>
+        </a>
+
+        <nav class="sidebar-menu">
+            <a href="index2.html" class="sidebar-link">
+                <span class="sidebar-icon">⌂</span>
+                <span>Inicio</span>
+            </a>
+
+            <a href="rutinas.html" class="sidebar-link">
+                <span class="sidebar-icon">💪</span>
+                <span>Rutinas</span>
+            </a>
+
+            <a href="entrenadores.html" class="sidebar-link">
+                <span class="sidebar-icon">🏋️</span>
+                <span>Entrenadores</span>
+            </a>
+
+            <a href="clases.html" class="sidebar-link">
+                <span class="sidebar-icon">▣</span>
+                <span>Clases</span>
+            </a>
+
+            <a href="comunidad.html" class="sidebar-link">
+                <span class="sidebar-icon">◎</span>
+                <span>Comunidad</span>
+            </a>
+
+            <a href="perfil.html" class="sidebar-link">
+                <span class="sidebar-icon">👤</span>
+                <span>Mi perfil</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="sidebar-link logout">
+                <span class="sidebar-icon">↪</span>
+                <span>Cerrar sesión</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="dashboard comunicados-dashboard">
+
+        <header class="topbar">
+            <div>
+                <span class="section-label">CENTRO DE AVISOS</span>
+                <h1>Mis <span class="texto-neon">notificaciones</span></h1>
+                <p>Entérate de las novedades y los avisos oficiales de GYMFULL.</p>
+            </div>
+
+            <a href="index2.html" class="volver-inicio">← Volver al inicio</a>
+        </header>
+
+        <div class="dashboard-content">
+
+            <section class="resumen-notificaciones">
+                <div class="resumen-icono">🔔</div>
+                <div>
+                    <span class="section-label">SIEMPRE INFORMADO</span>
+                    <h2>Comunicados oficiales</h2>
+                    <p>Consulta aquí la información compartida por la administración.</p>
+                </div>
+                <div class="contador-notificaciones">
+                    <strong id="totalComunicados">0</strong>
+                    <span>avisos</span>
+                </div>
+            </section>
+
+            <section class="lista-notificaciones">
+                <div class="notificaciones-heading">
+                    <div>
+                        <span class="section-label">ACTUALIZACIONES</span>
+                        <h2>Últimos comunicados</h2>
+                    </div>
+
+                    <button id="actualizarComunicados" class="boton-actualizar" type="button">
+                        ↻ Actualizar
+                    </button>
+                </div>
+
+                <div id="listaComunicados" class="notificaciones-lista">
+                    <div class="estado-notificaciones">
+                        <span class="cargando-icono">◌</span>
+                        <p>Cargando comunicados...</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="js/comunicados.js"></script>
+</body>
+</html>

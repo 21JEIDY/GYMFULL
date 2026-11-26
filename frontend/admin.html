@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GymFull | Administración</title>
+
+    <link rel="stylesheet" href="css/global.css?v=9999">
+    <link rel="stylesheet" href="css/admin.css?v=20">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         SIDEBAR ADMINISTRADOR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <!-- LOGO -->
+
+        <a href="admin.html" class="sidebar-logo">
+
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GymFull">
+            </span>
+
+            <span class="sidebar-logo-text">
+                Gym<span>Full</span>
+            </span>
+
+        </a>
+
+
+        <!-- MENÚ -->
+
+        <nav class="sidebar-menu">
+
+            <a href="admin.html" class="sidebar-link active">
+
+                <span class="sidebar-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Inicio
+                </span>
+
+            </a>
+
+
+            <a href="admin-dashboard.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ◈
+                </span>
+
+                <span>
+                    Resumen general
+                </span>
+
+            </a>
+
+
+            <a href="admin-usuarios.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    👥
+                </span>
+
+                <span>
+                    Usuarios
+                </span>
+
+            </a>
+
+
+            <a href="admin-comunicados.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    📢
+                </span>
+
+                <span>
+                    Comunicados
+                </span>
+
+            </a>
+
+
+            <a href="admin-publicaciones.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    💬
+                </span>
+
+                <span>
+                    Publicaciones
+                </span>
+
+            </a>
+
+
+            <a href="admin-reportes.html" class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    📊
+                </span>
+
+                <span>
+                    Reportes
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- PARTE INFERIOR -->
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="sidebar-link logout">
+
+                <span class="sidebar-icon">
+                    ↪
+                </span>
+
+                <span>
+                    Cerrar sesión
+                </span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+    ====================================================== -->
+
+    <main class="admin-container">
+
+
+        <!-- =================================================
+             HERO / BIENVENIDA
+        ================================================== -->
+
+        <section class="admin-welcome">
+
+            <div class="admin-welcome-content">
+
+                <div class="admin-status">
+
+                    <span></span>
+
+                    PANEL DE ADMINISTRACIÓN
+
+                </div>
+
+
+                <h1>
+
+                    Bienvenido,
+                    <span id="tituloAdmin">
+                        Administrador
+                    </span>
+
+                </h1>
+
+
+                <p>
+
+                    Gestiona y supervisa las diferentes áreas
+                    de GymFull desde un solo lugar.
+
+                </p>
+
+            </div>
+
+
+            <div class="admin-welcome-icon">
+
+                <span>
+                    ⚡
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             ACCESOS DE ADMINISTRACIÓN
+        ================================================== -->
+
+        <section class="admin-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span>
+                        ADMINISTRACIÓN
+                    </span>
+
+                    <h2>
+                        ¿Qué deseas gestionar?
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-menu-grid">
+
+
+                <!-- DASHBOARD -->
+
+                <a href="admin-dashboard.html" class="admin-menu-card">
+
+                    <div class="admin-menu-icon">
+                        ◈
+                    </div>
+
+                    <div class="admin-menu-content">
+
+                        <h3>
+                            Dashboard
+                        </h3>
+
+                        <p>
+                            Consulta las estadísticas y el resumen general de GymFull.
+                        </p>
+
+                    </div>
+
+                    <span class="admin-menu-arrow">
+                        →
+                    </span>
+
+                </a>
+
+
+                <!-- USUARIOS -->
+
+                <a href="admin-usuarios.html" class="admin-menu-card">
+
+                    <div class="admin-menu-icon">
+                        👥
+                    </div>
+
+                    <div class="admin-menu-content">
+
+                        <h3>
+                            Usuarios
+                        </h3>
+
+                        <p>
+                            Administra los usuarios, roles y estados de las cuentas.
+                        </p>
+
+                    </div>
+
+                    <span class="admin-menu-arrow">
+                        →
+                    </span>
+
+                </a>
+
+
+                <!-- COMUNICADOS -->
+
+                <a href="admin-comunicados.html" class="admin-menu-card">
+
+                    <div class="admin-menu-icon">
+                        📢
+                    </div>
+
+                    <div class="admin-menu-content">
+
+                        <h3>
+                            Comunicados
+                        </h3>
+
+                        <p>
+                            Crea y administra los comunicados dirigidos a los usuarios.
+                        </p>
+
+                    </div>
+
+                    <span class="admin-menu-arrow">
+                        →
+                    </span>
+
+                </a>
+
+
+                <!-- PUBLICACIONES -->
+
+                <a href="admin-publicaciones.html" class="admin-menu-card">
+
+                    <div class="admin-menu-icon">
+                        💬
+                    </div>
+
+                    <div class="admin-menu-content">
+
+                        <h3>
+                            Publicaciones
+                        </h3>
+
+                        <p>
+                            Gestiona las publicaciones realizadas en la comunidad.
+                        </p>
+
+                    </div>
+
+                    <span class="admin-menu-arrow">
+                        →
+                    </span>
+
+                </a>
+
+
+                <!-- REPORTES -->
+
+                <a href="admin-reportes.html" class="admin-menu-card">
+
+                    <div class="admin-menu-icon">
+                        📊
+                    </div>
+
+                    <div class="admin-menu-content">
+
+                        <h3>
+                            Reportes
+                        </h3>
+
+                        <p>
+                            Consulta información sobre ingresos, asistencia y clases.
+                        </p>
+
+                    </div>
+
+                    <span class="admin-menu-arrow">
+                        →
+                    </span>
+
+                </a>
+
+
+                <!-- PÁGINA PRINCIPAL -->
+
+                <a href="index2.html" class="admin-menu-card">
+
+                    <div class="admin-menu-icon">
+                        🏠
+                    </div>
+
+                    <div class="admin-menu-content">
+
+                        <h3>
+                            Página principal
+                        </h3>
+
+                        <p>
+                            Regresa a la página principal de GymFull.
+                        </p>
+
+                    </div>
+
+                    <span class="admin-menu-arrow">
+                        →
+                    </span>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             INFORMACIÓN DEL PANEL
+        ================================================== -->
+
+        <section class="admin-info-panel">
+
+            <div class="admin-info-icon">
+                🛡️
+            </div>
+
+            <div>
+
+                <span>
+                    ACCESO ADMINISTRATIVO
+                </span>
+
+                <h3>
+                    Panel de control GymFull
+                </h3>
+
+                <p>
+                    Desde este panel puedes acceder a las diferentes
+                    herramientas de administración de la plataforma.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             FOOTER
+        ================================================== -->
+
+        <footer class="admin-footer">
+
+            <span>
+                Gym<span>Full</span>
+            </span>
+
+            <p>
+                Panel de administración
+            </p>
+
+        </footer>
+
+    </main>
+
+    
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="/js/admin.js"></script>
+
+</body>
+
+</html>

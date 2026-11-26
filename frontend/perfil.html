@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil | GymFull</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/index2.css?v=1000">
+    <link rel="stylesheet" href="css/perfil.css?v=4">
+    <link rel="stylesheet" href="css/global.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <aside class="sidebar">
+
+        <a href="index2.html" class="sidebar-logo">
+
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GymFull">
+            </span>
+
+            <span class="sidebar-logo-text">
+                Gym<span>Full</span>
+            </span>
+
+        </a>
+
+        <nav class="sidebar-menu">
+
+            <a href="index2.html" class="sidebar-link">
+                <span class="sidebar-icon">⌂</span>
+                <span>Inicio</span>
+            </a>
+
+            <a href="rutinas.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Rutinas</span>
+            </a>
+
+            <a href="entrenadores.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Entrenadores</span>
+            </a>
+
+            <a href="clases.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Clases</span>
+            </a>
+
+            <a href="comunidad.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Comunidad</span>
+            </a>
+
+            <a href="perfil.html" class="sidebar-link active">
+                <span class="sidebar-icon"></span>
+                <span>Mi perfil</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="sidebar-link logout">
+                <span class="sidebar-icon">↪</span>
+                <span>Cerrar sesión</span>
+            </a>
+
+        </div>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="container">
+
+        <!-- ENCABEZADO -->
+        <section class="perfil-header">
+
+            <div class="badge">
+                <span></span>
+                PERFIL DE USUARIO
+            </div>
+
+            <h1>Mi <span>perfil</span></h1>
+
+            <p>
+                Consulta y actualiza tu información personal, objetivos y
+                configuración de privacidad.
+            </p>
+
+        </section>
+
+        <!-- PERFIL PRINCIPAL -->
+        <section class="profile-layout">
+
+            <!-- TARJETA IZQUIERDA -->
+            <aside class="profile-card">
+
+                <div class="avatar" id="avatar">A</div>
+
+                <h2 id="profileName">Johan Lopez</h2>
+
+                <p id="profileEmail">johanlopez@gmail.com</p>
+
+                <span class="user-type" id="userType">
+                    Usuario
+                </span>
+
+                <div class="profile-line"></div>
+
+                <div class="profile-stat">
+                    <span>Objetivo</span>
+                    <strong id="profileGoal">
+                        Ganar masa muscular
+                    </strong>
+                </div>
+
+                <div class="profile-stat">
+                    <span>Perfil</span>
+                    <strong id="profileVisibility">
+                        Público
+                    </strong>
+                </div>
+
+                <button class="main-button" onclick="openEditModal()">
+                    ✏️ Editar perfil
+                </button>
+
+            </aside>
+
+            <!-- INFORMACIÓN -->
+            <div class="profile-content">
+
+                <!-- INFORMACIÓN PERSONAL -->
+                <section class="info-card reservas-section">
+                    <div class="card-title">
+
+                        <div class="title-info">
+                            <span class="section-icon">👤</span>
+
+                            <div>
+                                <h2>Información personal</h2>
+                                <p>RF04 · HU04</p>
+                            </div>
+                        </div>
+
+                        <button class="edit-button" onclick="openEditModal()">
+                            Editar
+                        </button>
+
+                    </div>
+
+                    <div class="info-grid">
+
+                        <div class="info-item">
+                            <span>Nombre completo</span>
+                            <strong id="infoName">
+                                Alejandro Espitia
+                            </strong>
+                        </div>
+
+                        <div class="info-item">
+                            <span>Correo electrónico</span>
+                            <strong id="infoEmail">
+                                alejandro@email.com
+                            </strong>
+                        </div>
+
+                        <div class="info-item">
+                            <span>Teléfono</span>
+                            <strong id="infoPhone">
+                                No registrado
+                            </strong>
+                        </div>
+
+                        <div class="info-item">
+                            <span>Objetivo principal</span>
+                            <strong id="infoGoal">
+                                Ganar masa muscular
+                            </strong>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- OBJETIVOS -->
+                <section class="info-card">
+
+                    <div class="card-title">
+
+                        <div class="title-info">
+                            <span class="section-icon">🎯</span>
+
+                            <div>
+                                <h2>Mis objetivos</h2>
+                                <p>Objetivos de entrenamiento</p>
+                            </div>
+                        </div>
+
+                        <button class="edit-button" onclick="openEditModal()">
+                            Editar
+                        </button>
+
+                    </div>
+
+
+
+                    <div class="goals">
+
+                        <div class="goal">
+                            <span>💪</span>
+
+                            <div>
+                                <strong>Objetivo principal</strong>
+                                <p id="goalMain">
+                                    Ganar masa muscular
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <span>🔥</span>
+
+                            <div>
+                                <strong>Nivel de entrenamiento</strong>
+                                <p id="goalLevel">
+                                    Intermedio
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <span>📅</span>
+
+                            <div>
+                                <strong>Entrenamiento semanal</strong>
+                                <p id="goalDays">
+                                    4 días por semana
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <span>🎂</span>
+
+                            <div>
+                                <strong>Edad</strong>
+                                <p id="profileAge">
+                                    -
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <span>⚖️</span>
+
+                            <div>
+                                <strong>Peso</strong>
+                                <p id="profileWeight">
+                                    -
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <span>📏</span>
+
+                            <div>
+                                <strong>Estatura</strong>
+                                <p id="profileHeight">
+                                    -
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+            </div>
+
+        </section>
+
+
+        <!-- MIS RESERVAS -->
+        <section class="info-card reservas-card-section">
+            <div class="card-title">
+
+                <div class="title-info">
+                    <span class="section-icon">📅</span>
+
+                    <div>
+                        <h2>Mis clases reservadas</h2>
+                        <p>Clases a las que estás inscrito</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="listaReservas">
+
+                <p>Cargando reservas...</p>
+
+            </div>
+
+        </section>
+
+        <!-- ENTRENADOR -->
+        <section class="info-card trainer-card">
+
+            <div class="card-title">
+
+                <div class="title-info">
+                    <span class="section-icon">🏋️</span>
+
+                    <div>
+                        <h2>Información del entrenador</h2>
+                        <p>RF05 · HU05</p>
+                    </div>
+                </div>
+
+                <button class="edit-button" onclick="openTrainerModal()">
+                    Administrar
+                </button>
+
+            </div>
+
+            <div class="trainer-info">
+
+                <div>
+                    <span>Especialidad</span>
+                    <strong id="trainerSpecialty">
+                        Entrenamiento de fuerza
+                    </strong>
+                </div>
+
+                <div>
+                    <span>Experiencia</span>
+                    <strong id="trainerExperience">
+                        5 años
+                    </strong>
+                </div>
+
+                <div>
+                    <span>Certificación</span>
+                    <strong id="trainerCertification">
+                        Entrenador personal
+                    </strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PRIVACIDAD -->
+        <section class="info-card privacy-card">
+
+            <div>
+                <h2>🔐 Privacidad del perfil</h2>
+
+                <p>
+                    Permite que otros usuarios puedan consultar
+                    la información pública de tu perfil.
+                </p>
+            </div>
+
+            <label class="switch">
+
+                <input type="checkbox" id="privacyToggle" checked onchange="changePrivacy()">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </section>
+
+        </div>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL EDITAR PERFIL -->
+    <div class="modal" id="editModal">
+
+        <div class="modal-content">
+
+            <button class="close" onclick="closeEditModal()">×</button>
+
+            <h2>Editar perfil</h2>
+
+            <p>Actualiza tu información personal.</p>
+
+            <form id="profileForm">
+
+                <label>
+                    Nombre completo
+                    <input type="text" id="editName" required>
+                </label>
+
+                <label>
+                    Correo electrónico
+                    <input type="email" id="editEmail" required>
+                </label>
+
+                <label>
+                    Teléfono
+                    <input type="text" id="editPhone">
+                </label>
+
+                <label>
+                    Edad
+                    <input type="number" id="editAge" min="1" max="100" required>
+                </label>
+
+                <label>
+                    Peso (kg)
+                    <input type="number" id="editWeight" min="1" step="0.01" required>
+                </label>
+
+                <label>
+                    Estatura (cm)
+                    <input type="number" id="editHeight" min="50" max="250" step="0.01" required>
+                </label>
+
+
+                <label>
+                    Objetivo principal
+                    <select id="editGoal">
+                        <option>Ganar masa muscular</option>
+                        <option>Perder peso</option>
+                        <option>Mejorar resistencia</option>
+                        <option>Ganar fuerza</option>
+                        <option>Mantener condición física</option>
+                    </select>
+                </label>
+
+                <label>
+                    Nivel
+                    <select id="editLevel">
+                        <option>Principiante</option>
+                        <option>Intermedio</option>
+                        <option>Avanzado</option>
+                    </select>
+                </label>
+
+                <label>
+                    Días de entrenamiento
+                    <select id="editDays">
+                        <option>2 días por semana</option>
+                        <option>3 días por semana</option>
+                        <option>4 días por semana</option>
+                        <option>5 días por semana</option>
+                        <option>6 días por semana</option>
+                    </select>
+                </label>
+
+                <button type="submit" class="save-button">
+                    Guardar cambios
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================================
+     MODAL PERFIL FÍSICO
+========================================== -->
+
+    <div class="modal" id="physicalProfileModal">
+
+        <div class="modal-content">
+
+            <h2>¿Ya tienes un perfil físico?</h2>
+
+            <p>
+                Para personalizar tu experiencia necesitamos conocer algunos datos físicos.
+            </p>
+
+            <div id="physicalProfileButtons">
+
+                <button type="button" onclick="yaTengoPerfil()" class="physical-btn yes-btn">
+                    Sí, ya tengo uno
+                </button>
+
+                <button type="button" onclick="crearPerfilFisico()" class="physical-btn create-btn">
+                    No, quiero crear mi perfil
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MODAL ENTRENADOR -->
+    <div class="modal" id="trainerModal">
+
+        <div class="modal-content">
+
+            <button class="close" onclick="closeTrainerModal()">×</button>
+
+            <h2>Perfil profesional</h2>
+
+            <p>Administra tu información como entrenador.</p>
+
+            <form id="trainerForm">
+
+                <label>
+                    Especialidad
+                    <input type="text" id="editSpecialty" value="Entrenamiento de fuerza">
+                </label>
+
+                <label>
+                    Experiencia
+                    <input type="text" id="editExperience" value="5 años">
+                </label>
+
+                <label>
+                    Certificación
+                    <input type="text" id="editCertification" value="Entrenador personal">
+                </label>
+
+                <button type="submit" class="save-button">
+                    Guardar información
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- MODAL USUARIO -->
+    <div class="modal" id="userModal">
+
+        <div class="modal-content">
+
+            <button class="close" onclick="closeUserModal()">×</button>
+
+            <div class="public-avatar" id="publicAvatar">
+                D
+            </div>
+
+            <h2 id="publicName">
+                Daniela Gómez
+            </h2>
+
+            <p class="public-label">
+                Perfil público
+            </p>
+
+            <div class="public-info">
+
+                <div>
+                    <span>Objetivo</span>
+                    <strong id="publicGoal">
+                        Mejorar resistencia
+                    </strong>
+                </div>
+
+                <div>
+                    <span>Nivel</span>
+                    <strong>Intermedio</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/perfil.js?v=3"></script>
+</body>
+
+</html>

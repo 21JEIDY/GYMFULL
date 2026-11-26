@@ -1,0 +1,1688 @@
+
+/* =========================================================
+   GYMFULL — ENTRENADORES
+   TEMA OFICIAL
+   VERDE NEÓN + NEGRO + GRAFITO + BLANCO
+   ========================================================= */
+
+
+/* =========================================================
+   RESET
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+    background: #050805;
+}
+
+
+body {
+    min-height: 100vh;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 75% 0%,
+            rgba(57,255,20,.075),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 25% 70%,
+            rgba(24,201,10,.045),
+            transparent 30%
+        ),
+        linear-gradient(
+            145deg,
+            #070b08 0%,
+            #0b120c 45%,
+            #050805 100%
+        );
+
+    font-family:
+        "Trebuchet MS",
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   CONTENIDO — RESPETA SIDEBAR OFICIAL
+   ========================================================= */
+
+.trainer-hero,
+.trainers-main,
+.trainer-footer {
+    margin-left: 245px;
+    width: calc(100% - 245px);
+}
+
+
+
+/* =========================================================
+   HERO — MÁS SEPARADO DE LOS BORDES
+   ========================================================= */
+
+.trainer-hero {
+    position: relative;
+
+    min-height: 205px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 45px;
+
+    /* SEPARACIÓN DEL SIDEBAR Y DE LOS BORDES */
+    margin:
+        28px 35px 28px 275px;
+
+    /* EVITA QUE LA CARD SE PEGUE A LOS EXTREMOS */
+    width:
+        auto;
+
+    max-width:
+        1400px;
+
+    overflow: hidden;
+
+    border:
+        1px solid rgba(57,255,20,.38);
+
+    border-radius: 18px;
+
+    background:
+        radial-gradient(
+            circle at 82% 15%,
+            rgba(57,255,20,.16),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 15% 100%,
+            rgba(24,201,10,.09),
+            transparent 34%
+        ),
+        linear-gradient(
+            145deg,
+            #172019 0%,
+            #0e170f 48%,
+            #050805 100%
+        );
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,.55),
+        0 0 25px rgba(57,255,20,.06),
+        inset 0 0 25px rgba(57,255,20,.025);
+}
+
+/* =========================================================
+   BRILLO ANIMADO DEL HERO
+   ========================================================= */
+
+.trainer-hero::before {
+    content: "";
+
+    position: absolute;
+
+    top: -100%;
+    left: -35%;
+
+    width: 30%;
+    height: 300%;
+
+    transform: rotate(27deg);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(57,255,20,.10),
+            rgba(255,255,255,.06),
+            transparent
+        );
+
+    animation:
+        heroShine 7s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+
+@keyframes heroShine {
+
+    0% {
+        left: -45%;
+        opacity: 0;
+    }
+
+    15% {
+        opacity: .7;
+    }
+
+    45% {
+        left: 125%;
+        opacity: .12;
+    }
+
+    100% {
+        left: 125%;
+        opacity: 0;
+    }
+}
+
+
+/* =========================================================
+   HALO DEL HERO
+   ========================================================= */
+
+.trainer-hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    right: -100px;
+    bottom: -150px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(57,255,20,.14),
+            transparent 68%
+        );
+
+    filter: blur(8px);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   DECORACIONES
+   ========================================================= */
+
+.trainer-hero-decoration {
+    position: absolute;
+
+    pointer-events: none;
+
+    opacity: .7;
+}
+
+
+.decoration-one {
+    top: -80px;
+    left: 15%;
+
+    width: 120px;
+    height: 280px;
+
+    transform: rotate(42deg);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(57,255,20,.08),
+            transparent
+        );
+}
+
+
+.decoration-two {
+    top: -90px;
+    right: 15%;
+
+    width: 100px;
+    height: 280px;
+
+    transform: rotate(42deg);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(57,255,20,.06),
+            transparent
+        );
+}
+
+
+/* =========================================================
+   CONTENIDO HERO
+   ========================================================= */
+
+.trainer-hero-content {
+    position: relative;
+
+    z-index: 5;
+
+    width: 100%;
+    max-width: 950px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   ETIQUETA
+   ========================================================= */
+
+.trainer-label {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-bottom: 10px;
+
+    padding: 7px 16px;
+
+    color: #031003;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70
+        );
+
+    border-radius: 30px;
+
+    font-size: 10px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    box-shadow:
+        0 0 18px rgba(57,255,20,.22),
+        inset 0 0 8px rgba(255,255,255,.18);
+}
+
+
+.trainer-label span {
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   TITULO
+   ========================================================= */
+
+.trainer-hero h1 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Lobster",
+        cursive;
+
+    font-size:
+        clamp(42px, 5vw, 64px);
+
+    font-weight: 400;
+
+    line-height: 1.05;
+
+    text-shadow:
+        0 0 18px rgba(255,255,255,.08);
+}
+
+
+.trainer-hero h1 span {
+    color: #39ff14;
+
+    text-shadow:
+        0 0 10px rgba(57,255,20,.45),
+        0 0 28px rgba(57,255,20,.16);
+}
+
+
+/* =========================================================
+   DESCRIPCIÓN HERO
+   ========================================================= */
+
+.trainer-hero-content p {
+    max-width: 700px;
+
+    margin:
+        10px auto 0;
+
+    color: #aeb9b1;
+
+    font-size: 13px;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   CONTENIDO PRINCIPAL
+   ========================================================= */
+
+.trainers-main {
+    min-height: 600px;
+
+    padding:
+        0 22px 30px;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(57,255,20,.045),
+            transparent 38%
+        );
+}
+
+
+.trainers-container {
+    width: 100%;
+
+    max-width: 1380px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   ENCABEZADO
+   ========================================================= */
+
+.trainers-heading {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 18px;
+
+    padding:
+        16px 18px;
+
+    border:
+        1px solid rgba(57,255,20,.20);
+
+    border-radius: 15px;
+
+    background:
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(57,255,20,.08),
+            transparent 32%
+        ),
+        linear-gradient(
+            145deg,
+            #151e17,
+            #0b120c 75%,
+            #070b08
+        );
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.38),
+        inset 0 0 18px rgba(57,255,20,.015);
+}
+
+
+/* =========================================================
+   LÍNEA VERDE
+   ========================================================= */
+
+.heading-line {
+    width: 5px;
+    min-width: 5px;
+
+    height: 68px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #8cff70,
+            #39ff14,
+            #18c90a
+        );
+
+    box-shadow:
+        0 0 14px rgba(57,255,20,.45);
+}
+
+
+/* =========================================================
+   TEXTO ENCABEZADO
+   ========================================================= */
+
+.heading-content {
+    min-width: 0;
+}
+
+
+.heading-kicker {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #39ff14;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+
+.trainers-heading h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Lobster",
+        cursive;
+
+    font-size:
+        clamp(28px, 3vw, 40px);
+
+    font-weight: 400;
+
+    line-height: 1.1;
+}
+
+
+.trainers-heading p {
+    margin-top: 4px;
+
+    color: #89958d;
+
+    font-size: 12px;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   GRID
+   ========================================================= */
+
+.trainers-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0,1fr));
+
+    gap: 16px;
+}
+
+
+/* =========================================================
+   TARJETA ENTRENADOR
+   ========================================================= */
+
+.trainer-card {
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 19px;
+
+    overflow: hidden;
+
+    border:
+        1px solid rgba(57,255,20,.18);
+
+    border-radius: 17px;
+
+    background:
+        radial-gradient(
+            circle at 85% 10%,
+            rgba(57,255,20,.10),
+            transparent 30%
+        ),
+        linear-gradient(
+            145deg,
+            #172019 0%,
+            #0e150f 58%,
+            #070b08 100%
+        );
+
+    box-shadow:
+        0 10px 28px rgba(0,0,0,.48),
+        inset 0 0 18px rgba(57,255,20,.012);
+
+    text-align: left;
+
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+
+/* =========================================================
+   BRILLO SUPERIOR
+   ========================================================= */
+
+.trainer-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -80%;
+
+    width: 65%;
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #39ff14,
+            #8cff70,
+            transparent
+        );
+
+    box-shadow:
+        0 0 12px rgba(57,255,20,.45);
+
+    animation:
+        cardLight 5s ease-in-out infinite;
+}
+
+
+@keyframes cardLight {
+
+    0% {
+        left: -80%;
+    }
+
+    50% {
+        left: 120%;
+    }
+
+    100% {
+        left: 120%;
+    }
+}
+
+
+/* =========================================================
+   HALO LATERAL
+   ========================================================= */
+
+.trainer-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    right: -75px;
+    bottom: -75px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(57,255,20,.12),
+            transparent 68%
+        );
+
+    filter: blur(4px);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   HOVER
+   ========================================================= */
+
+.trainer-card:hover {
+    transform:
+        translateY(-7px);
+
+    border-color:
+        rgba(57,255,20,.48);
+
+    box-shadow:
+        0 16px 35px rgba(0,0,0,.58),
+        0 0 20px rgba(57,255,20,.10),
+        inset 0 0 20px rgba(57,255,20,.025);
+}
+
+
+/* =========================================================
+   AVATAR
+   ========================================================= */
+
+.trainer-avatar {
+    width: 84px;
+    height: 84px;
+
+    flex-shrink: 0;
+
+    margin:
+        2px auto 12px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    border:
+        2px solid rgba(57,255,20,.65);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            #1b2a1e,
+            #080d09 75%
+        );
+
+    box-shadow:
+        0 0 16px rgba(57,255,20,.12),
+        inset 0 0 15px rgba(57,255,20,.06);
+}
+
+
+.trainer-avatar img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+.trainer-avatar span,
+.trainer-avatar-placeholder {
+    color: #39ff14;
+
+    font-size: 32px;
+
+    filter:
+        drop-shadow(
+            0 0 8px rgba(57,255,20,.30)
+        );
+}
+
+
+/* =========================================================
+   INFORMACIÓN
+   ========================================================= */
+
+.trainer-main-info {
+    width: 100%;
+
+    margin: 0;
+
+    text-align: center;
+}
+
+
+.trainer-main-info h3,
+.trainer-card h3 {
+    margin:
+        0 0 4px;
+
+    color: #ffffff;
+
+    font-family:
+        "Lobster",
+        cursive;
+
+    font-size: 23px;
+
+    font-weight: 400;
+}
+
+
+.trainer-role {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #39ff14;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+
+.trainer-description {
+    min-height: 45px;
+
+    margin:
+        0 auto 9px;
+
+    color: #aab5ae;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   CONTACTO
+   ========================================================= */
+
+.trainer-contact {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap: 7px;
+
+    margin-top: 4px;
+
+    padding-top: 9px;
+
+    border-top:
+        1px solid rgba(57,255,20,.12);
+}
+
+
+.copy-item {
+    min-width: 0;
+    min-height: 32px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    padding:
+        6px 8px;
+
+    color: #b9c4bd;
+
+    background:
+        rgba(3,10,5,.60);
+
+    border:
+        1px solid rgba(255,255,255,.055);
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    font-family:
+        "Trebuchet MS",
+        Arial,
+        sans-serif;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease;
+}
+
+
+.copy-item:hover {
+    color: #ffffff;
+
+    background:
+        rgba(57,255,20,.07);
+
+    border-color:
+        rgba(57,255,20,.30);
+
+    transform:
+        translateY(-2px);
+}
+
+
+.copy-icon {
+    width: 18px;
+
+    flex-shrink: 0;
+
+    color: #39ff14;
+
+    text-align: center;
+
+    font-size: 12px;
+}
+
+
+.copy-text {
+    flex: 1;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    color: #aeb9b2;
+
+    font-size: 9px;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+}
+
+
+.copy-hint {
+    display: none;
+}
+
+
+/* =========================================================
+   BENEFICIOS
+   ========================================================= */
+
+.trainer-benefits {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,minmax(0,1fr));
+
+    gap: 6px;
+
+    margin-top: 9px;
+
+    padding-top: 9px;
+
+    border-top:
+        1px solid rgba(57,255,20,.10);
+}
+
+
+.benefit {
+    min-height: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    padding: 5px;
+
+    color: #b5c0b9;
+
+    background:
+        rgba(3,10,5,.50);
+
+    border:
+        1px solid rgba(255,255,255,.05);
+
+    border-radius: 7px;
+
+    text-align: center;
+
+    font-size: 9px;
+
+    line-height: 1.15;
+}
+
+
+.benefit-icon {
+    color: #39ff14;
+
+    font-size: 16px;
+
+    line-height: 1;
+
+    text-shadow:
+        0 0 8px rgba(57,255,20,.35);
+}
+
+
+/* =========================================================
+   BOTONES
+   ========================================================= */
+
+.trainer-actions {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        1.2fr .8fr;
+
+    gap: 7px;
+
+    margin-top: 10px;
+}
+
+
+.trainer-actions button {
+    width: 100%;
+
+    min-height: 37px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    padding:
+        8px;
+
+    border-radius: 8px;
+
+    font-family:
+        "Trebuchet MS",
+        Arial,
+        sans-serif;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    cursor: pointer;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        background .2s ease,
+        border-color .2s ease;
+}
+
+
+/* =========================================================
+   ELEGIR
+   ========================================================= */
+
+.trainer-actions .trainer-select-btn {
+    color: #031003;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70
+        );
+
+    border:
+        1px solid #39ff14;
+
+    box-shadow:
+        0 0 12px rgba(57,255,20,.10);
+}
+
+
+.trainer-actions .trainer-select-btn:hover {
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 0 22px rgba(57,255,20,.28);
+}
+
+
+/* =========================================================
+   VER PERFIL
+   ========================================================= */
+
+.trainer-actions .trainer-profile-btn {
+    color: #39ff14;
+
+    background:
+        rgba(57,255,20,.025);
+
+    border:
+        1px solid rgba(57,255,20,.30);
+}
+
+
+.trainer-actions .trainer-profile-btn:hover {
+    color: #031003;
+
+    background:
+        #39ff14;
+
+    border-color:
+        #39ff14;
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 0 18px rgba(57,255,20,.22);
+}
+
+
+/* =========================================================
+   SELECCIONADO
+   ========================================================= */
+
+.trainer-actions .trainer-select-btn.selected {
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #20b90d,
+            #168b0a
+        );
+
+    border-color:
+        #39ff14;
+
+    box-shadow:
+        0 0 20px rgba(57,255,20,.18);
+}
+
+
+/* =========================================================
+   DESACTIVADO
+   ========================================================= */
+
+.trainer-actions .trainer-select-btn:disabled {
+    opacity: .60;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   CARGANDO
+   ========================================================= */
+
+.trainer-loading {
+    grid-column:
+        1 / -1;
+
+    min-height: 220px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(57,255,20,.10),
+            transparent 38%
+        ),
+        linear-gradient(
+            145deg,
+            #151e17,
+            #080d09
+        );
+
+    border:
+        1px solid rgba(57,255,20,.20);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.42);
+}
+
+
+.loading-icon {
+    font-size: 38px;
+
+    filter:
+        drop-shadow(
+            0 0 12px rgba(57,255,20,.40)
+        );
+
+    animation:
+        loadingPulse 1.4s infinite ease-in-out;
+}
+
+
+.trainer-loading p {
+    margin: 0;
+
+    color: #9da9a1;
+
+    font-size: 13px;
+}
+
+
+@keyframes loadingPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+
+/* =========================================================
+   MENSAJE VACÍO
+   ========================================================= */
+
+.empty-message {
+    grid-column:
+        1 / -1;
+
+    width: 100%;
+
+    padding:
+        45px 25px;
+
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            rgba(57,255,20,.08),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #151e17,
+            #080d09
+        );
+
+    border:
+        1px solid rgba(57,255,20,.20);
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,.40);
+}
+
+
+.empty-message h3 {
+    margin:
+        0 0 10px;
+
+    color: #39ff14;
+
+    font-family:
+        "Lobster",
+        cursive;
+
+    font-size: 28px;
+
+    text-shadow:
+        0 0 12px rgba(57,255,20,.18);
+}
+
+
+.empty-message p {
+    margin: 0;
+
+    color: #9da9a1;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.trainer-footer {
+    padding:
+        14px 22px;
+
+    background:
+        radial-gradient(
+            circle at 10% 50%,
+            rgba(57,255,20,.07),
+            transparent 30%
+        ),
+        linear-gradient(
+            145deg,
+            #111a13,
+            #070b08
+        );
+
+    border-top:
+        1px solid rgba(57,255,20,.20);
+
+    box-shadow:
+        0 -5px 25px rgba(0,0,0,.35);
+}
+
+
+.footer-content {
+    width: 100%;
+
+    max-width: 1380px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+}
+
+
+.footer-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: #031003;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70
+        );
+
+    border-radius: 10px;
+
+    font-size: 19px;
+
+    box-shadow:
+        0 0 15px rgba(57,255,20,.22);
+}
+
+
+.footer-content p {
+    flex: 1;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Lobster",
+        cursive;
+
+    font-size: 18px;
+}
+
+
+.footer-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding:
+        9px 17px;
+
+    color: #39ff14;
+
+    background:
+        rgba(57,255,20,.025);
+
+    border:
+        1px solid rgba(57,255,20,.35);
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        all .2s ease;
+}
+
+
+.footer-button:hover {
+    color: #031003;
+
+    background:
+        #39ff14;
+
+    box-shadow:
+        0 0 18px rgba(57,255,20,.24);
+}
+
+
+/* =========================================================
+   TOAST
+   ========================================================= */
+
+.copy-toast {
+    position: fixed;
+
+    left:
+        calc(50% + 122px);
+
+    bottom: 25px;
+
+    transform:
+        translate(-50%,120px);
+
+    padding:
+        11px 18px;
+
+    color: #031003;
+
+    background:
+        #39ff14;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    font-weight: 900;
+
+    box-shadow:
+        0 0 25px rgba(57,255,20,.30);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition:
+        transform .25s ease,
+        opacity .25s ease;
+
+    z-index: 9999;
+}
+
+
+.copy-toast.show {
+    transform:
+        translate(-50%,0);
+
+    opacity: 1;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .trainer-hero,
+    .trainers-main,
+    .trainer-footer {
+        margin-left: 220px;
+
+        width:
+            calc(100% - 220px);
+    }
+
+
+    .trainer-hero {
+        margin:
+            18px 15px 22px 220px;
+    }
+
+
+    .trainers-grid {
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+
+    .trainers-main {
+        padding:
+            0 15px 25px;
+    }
+
+
+    .copy-toast {
+        left:
+            calc(50% + 110px);
+    }
+}
+
+
+/* =========================================================
+   TABLET PEQUEÑA
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .trainer-hero,
+    .trainers-main,
+    .trainer-footer {
+        margin-left: 0;
+
+        width: 100%;
+    }
+
+
+    .trainer-hero {
+        margin:
+            15px;
+
+        width:
+            calc(100% - 30px);
+
+        min-height: 220px;
+    }
+
+
+    .trainers-main {
+        padding:
+            0 15px 25px;
+    }
+
+
+    .trainers-grid {
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+
+    .trainer-hero h1 {
+        font-size:
+            clamp(38px,8vw,55px);
+    }
+}
+
+
+/* =========================================================
+   CELULAR
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    .trainer-hero {
+        min-height: 230px;
+
+        padding:
+            25px 18px;
+    }
+
+
+    .trainer-hero h1 {
+        font-size: 39px;
+    }
+
+
+    .trainer-hero-content p {
+        font-size: 12px;
+    }
+
+
+    .trainers-heading {
+        align-items: flex-start;
+
+        padding:
+            12px;
+    }
+
+
+    .trainers-heading h2 {
+        font-size: 30px;
+    }
+
+
+    .trainers-heading p {
+        font-size: 11px;
+    }
+
+
+    .trainers-grid {
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+    }
+
+
+    .trainer-card {
+        padding:
+            18px;
+    }
+
+
+    .trainer-contact {
+        grid-template-columns: 1fr;
+    }
+
+
+    .trainer-actions {
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+
+    .trainer-benefits {
+        grid-template-columns:
+            repeat(3,1fr);
+    }
+
+
+    .footer-content {
+        flex-wrap: wrap;
+    }
+
+
+    .footer-content p {
+        font-size: 15px;
+    }
+
+
+    .copy-toast {
+        left: 50%;
+    }
+}
+
+
+/* =========================================================
+   CELULAR PEQUEÑO
+   ========================================================= */
+
+@media (max-width: 430px) {
+
+    .trainer-hero {
+        margin:
+            10px;
+
+        width:
+            calc(100% - 20px);
+
+        min-height: 240px;
+    }
+
+
+    .trainer-hero h1 {
+        font-size: 34px;
+    }
+
+
+    .trainer-label {
+        font-size: 9px;
+
+        padding:
+            5px 10px;
+    }
+
+
+    .trainers-main {
+        padding:
+            0 10px 20px;
+    }
+
+
+    .trainer-actions {
+        grid-template-columns: 1fr;
+    }
+
+
+    .footer-content {
+        flex-direction: column;
+
+        justify-content: center;
+
+        text-align: center;
+    }
+
+
+    .footer-button {
+        width: 100%;
+    }
+}
+

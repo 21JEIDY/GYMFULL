@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>GymFull - Entrenador</title>
+
+    <link
+        rel="stylesheet"
+        href="css/entrenador.css"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         ENCABEZADO
+    ====================================================== -->
+
+    <header class="topbar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                ✦
+            </div>
+
+            <div>
+                <h1>GYMFULL</h1>
+                <span>Panel del entrenador</span>
+            </div>
+
+        </div>
+
+
+        <div class="trainer-account">
+
+            <div class="trainer-avatar">
+                👤
+            </div>
+
+            <div>
+
+                <strong id="trainerName">
+                    Entrenador
+                </strong>
+
+                <span>
+                    Entrenador
+                </span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         CONTENEDOR
+    ====================================================== -->
+
+    <div class="layout">
+
+
+        <!-- =================================================
+             MENÚ
+        ================================================== -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+
+                <span>
+                    PANEL
+                </span>
+
+            </div>
+
+
+            <nav>
+
+                
+
+                <button
+                    type="button"
+                    class="menu-btn active"
+                    data-section="inicio"
+                >
+
+                    <span>⌂</span>
+
+                    Inicio
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    data-section="usuarios"
+                >
+
+                    <span>♙</span>
+
+                    Mis usuarios
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    data-section="crear-rutina"
+                >
+
+                    <span>＋</span>
+
+                    Crear rutina
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    data-section="mis-rutinas"
+                >
+
+                    <span>⚡</span>
+
+                    Mis rutinas
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    data-section="asignar"
+                >
+
+                    <span>↗</span>
+
+                    Asignar rutina
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="menu-btn"
+                    data-section="valoraciones"
+                >
+
+                    <span>◈</span>
+
+                    Valoraciones
+
+                </button>
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+                <button
+                    type="button"
+                    class="menu-btn logout-btn"
+                    id="logoutBtn"
+                >
+
+                    <span>↪</span>
+
+                    Cerrar sesión
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =================================================
+             CONTENIDO
+        ================================================== -->
+
+        <main class="main-content">
+
+
+            <!-- =================================================
+                 INICIO
+            ================================================== -->
+
+            <section
+                id="inicio"
+                class="page-section active"
+            >
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <span class="section-tag">
+                            PANEL DEL ENTRENADOR
+                        </span>
+
+                        <h2>
+                            Hola,
+                            <span id="welcomeName">
+                                Entrenador
+                            </span>
+                            👋
+                        </h2>
+
+                        <p>
+                            Administra tus usuarios,
+                            crea rutinas y realiza
+                            sus valoraciones.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ESTADÍSTICAS -->
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            ♙
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Mis usuarios
+                            </span>
+
+                            <strong id="totalUsers">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            ⚡
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Mis rutinas
+                            </span>
+
+                            <strong id="totalRoutines">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            ◈
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Valoraciones
+                            </span>
+
+                            <strong id="totalEvaluations">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- ACCIONES -->
+
+                <div class="content-card">
+
+                    <div class="card-heading">
+
+                        <div>
+
+                            <h3>
+                                Acciones rápidas
+                            </h3>
+
+                            <p>
+                                Administra tu trabajo desde aquí.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="quick-actions">
+
+                        <button
+                            type="button"
+                            class="quick-card"
+                            data-go="crear-rutina"
+                        >
+
+                            <span>
+                                ＋
+                            </span>
+
+                            <strong>
+                                Crear rutina
+                            </strong>
+
+                            <small>
+                                Diseña una rutina para tus usuarios.
+                            </small>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="quick-card"
+                            data-go="usuarios"
+                        >
+
+                            <span>
+                                ♙
+                            </span>
+
+                            <strong>
+                                Ver usuarios
+                            </strong>
+
+                            <small>
+                                Consulta los usuarios que entrenas.
+                            </small>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="quick-card"
+                            data-go="asignar"
+                        >
+
+                            <span>
+                                ↗
+                            </span>
+
+                            <strong>
+                                Asignar rutina
+                            </strong>
+
+                            <small>
+                                Entrega una rutina a un usuario.
+                            </small>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RUTINAS RECIENTES -->
+
+                <div class="content-card">
+
+                    <div class="card-heading">
+
+                        <div>
+
+                            <h3>
+                                Mis rutinas recientes
+                            </h3>
+
+                            <p>
+                                Rutinas creadas por ti.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="outline-btn"
+                            data-go="mis-rutinas"
+                        >
+                            Ver todas
+                        </button>
+
+                    </div>
+
+
+                    <div
+                        id="homeRoutines"
+                        class="routine-grid"
+                    >
+
+                        <div class="empty-state">
+
+                            <span>
+                                ⚡
+                            </span>
+
+                            <p>
+                                Todavía no tienes rutinas creadas.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- MANUAL DE USUARIO -->
+
+                <section class="content-card trainer-manual">
+
+                    <div class="trainer-manual-icon">
+                        📘
+                    </div>
+
+                    <div class="trainer-manual-content">
+
+                        <span class="section-tag">
+                            CENTRO DE AYUDA
+                        </span>
+
+                        <h3>
+                            Manual de usuario GymFull
+                        </h3>
+
+                        <p>
+                            Consulta nuestro manual y aprende a administrar
+                            tus usuarios, crear rutinas y realizar
+                            valoraciones físicas.
+                        </p>
+
+                        <a
+                            href="documentos/Manual Técnico - GymFull.pdf"
+                            class="primary-btn trainer-manual-button"
+                            download
+                        >
+
+
+                        
+                            📄 Descargar manual tecnico
+                            <span>⬇</span>
+                        </a>
+
+                        <small>
+                            Documento PDF (.pdf)
+                        </small>
+
+                    </div>
+
+                </section>
+
+
+            <!-- =================================================
+                 USUARIOS
+            ================================================== -->
+
+            <section
+                id="usuarios"
+                class="page-section"
+            >
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <span class="section-tag">
+                            USUARIOS
+                        </span>
+
+                        <h2>
+                            Mis usuarios
+                        </h2>
+
+                        <p>
+                            Consulta la información declarada
+                            y las valoraciones realizadas.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="usersList"
+                    class="users-grid"
+                >
+
+                    <div class="empty-state">
+
+                        <span>
+                            ♙
+                        </span>
+
+                        <p>
+                            Cargando usuarios...
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 CREAR RUTINA
+            ================================================== -->
+
+            <section
+                id="crear-rutina"
+                class="page-section"
+            >
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <span class="section-tag">
+                            CREAR RUTINA
+                        </span>
+
+                        <h2>
+                            Diseña una nueva rutina
+                        </h2>
+
+                        <p>
+                            Crea la rutina y agrega los ejercicios
+                            que utilizarás con tus usuarios.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content-card routine-builder">
+
+
+                    <!-- INFORMACIÓN -->
+
+                    <div class="builder-title">
+
+                        <h3>
+                            Información de la rutina
+                        </h3>
+
+                        <p>
+                            Completa los datos principales.
+                        </p>
+
+                    </div>
+
+
+                    <form id="routineForm">
+
+
+                        <div class="form-grid">
+
+
+                            <div class="form-group">
+
+                                <label for="routineName">
+                                    Nombre de la rutina
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="routineName"
+                                    placeholder="Ej. Fuerza tren superior"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="routineDay">
+                                    Día
+                                </label>
+
+                                <select
+                                    id="routineDay"
+                                >
+
+                                    <option value="">
+                                        Seleccionar día
+                                    </option>
+
+                                    <option value="Lunes">
+                                        Lunes
+                                    </option>
+
+                                    <option value="Martes">
+                                        Martes
+                                    </option>
+
+                                    <option value="Miércoles">
+                                        Miércoles
+                                    </option>
+
+                                    <option value="Jueves">
+                                        Jueves
+                                    </option>
+
+                                    <option value="Viernes">
+                                        Viernes
+                                    </option>
+
+                                    <option value="Sábado">
+                                        Sábado
+                                    </option>
+
+                                    <option value="Domingo">
+                                        Domingo
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="routineDescription">
+                                Descripción
+                            </label>
+
+                            <textarea
+                                id="routineDescription"
+                                rows="3"
+                                placeholder="Describe el objetivo de esta rutina..."
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- EJERCICIOS -->
+
+                        <div class="builder-divider"></div>
+
+
+                        <div class="builder-title">
+
+                            <h3>
+                                Ejercicios
+                            </h3>
+
+                            <p>
+                                Agrega los ejercicios que tendrá la rutina.
+                            </p>
+
+                        </div>
+
+
+                        <div class="exercise-selector">
+
+
+                            <div class="form-group">
+
+                                <label for="exerciseSelect">
+                                    Ejercicio
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="exerciseSelect"
+                                    list="exerciseOptions"
+                                    placeholder="Escribe o selecciona un ejercicio"
+                                    autocomplete="off"
+                                >
+
+                                <datalist id="exerciseOptions"></datalist>
+
+                            </div>
+
+
+                            <div class="small-field">
+
+                                <label for="exerciseSeries">
+                                    Series
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="exerciseSeries"
+                                    min="1"
+                                    value="3"
+                                >
+
+                            </div>
+
+
+                            <div class="small-field">
+
+                                <label for="exerciseReps">
+                                    Repeticiones
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="exerciseReps"
+                                    min="1"
+                                    value="10"
+                                >
+
+                            </div>
+
+
+                            <div class="small-field">
+
+                                <label for="exerciseWeight">
+                                    Peso
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="exerciseWeight"
+                                    min="0"
+                                    step="0.1"
+                                    placeholder="kg"
+                                >
+
+                            </div>
+
+
+                            <div class="small-field">
+
+                                <label for="exerciseRest">
+                                    Descanso
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="exerciseRest"
+                                    min="0"
+                                    placeholder="seg"
+                                >
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                class="primary-btn add-exercise-btn"
+                                id="addExerciseBtn"
+                            >
+
+                                ＋ Agregar ejercicio
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- LISTA -->
+
+                        <div
+                            id="selectedExercises"
+                            class="selected-exercises"
+                        >
+
+                            <div class="empty-exercises">
+
+                                <span>
+                                    ⚡
+                                </span>
+
+                                <p>
+                                    Todavía no has agregado ejercicios.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div
+                            id="formMessage"
+                            class="form-message"
+                        ></div>
+
+
+                        <div class="form-actions">
+
+                            <button
+                                type="button"
+                                class="secondary-btn"
+                                id="clearRoutineBtn"
+                            >
+                                Limpiar
+                            </button>
+
+
+                            <button
+                                type="submit"
+                                class="primary-btn"
+                            >
+                                Guardar rutina
+                            </button>
+
+                        </div>
+
+
+                    </form>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 MIS RUTINAS
+            ================================================== -->
+
+            <section
+                id="mis-rutinas"
+                class="page-section"
+            >
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <span class="section-tag">
+                            MIS RUTINAS
+                        </span>
+
+                        <h2>
+                            Rutinas creadas
+                        </h2>
+
+                        <p>
+                            Administra las rutinas que has creado.
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="primary-btn"
+                        data-go="crear-rutina"
+                    >
+                        ＋ Nueva rutina
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="routinesList"
+                    class="routine-grid"
+                >
+
+                    <div class="empty-state">
+
+                        <span>
+                            ⚡
+                        </span>
+
+                        <p>
+                            Cargando rutinas...
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 ASIGNAR RUTINA
+            ================================================== -->
+
+            <section
+                id="asignar"
+                class="page-section"
+            >
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <span class="section-tag">
+                            ASIGNAR RUTINA
+                        </span>
+
+                        <h2>
+                            Asigna una rutina
+                        </h2>
+
+                        <p>
+                            Selecciona un usuario y una de tus
+                            rutinas para asignársela.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content-card assignment-card">
+
+                    <div class="form-grid">
+
+
+                        <div class="form-group">
+
+                            <label for="assignUser">
+                                Usuario
+                            </label>
+
+                            <select id="assignUser">
+
+                                <option value="">
+                                    Seleccionar usuario
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="assignRoutine">
+                                Rutina
+                            </label>
+
+                            <select id="assignRoutine">
+
+                                <option value="">
+                                    Seleccionar rutina
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="assignmentMessage"
+                        class="form-message"
+                    ></div>
+
+
+                    <div class="form-actions">
+
+                        <button
+                            type="button"
+                            class="primary-btn"
+                            id="assignRoutineBtn"
+                        >
+                            Asignar rutina
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ASIGNACIONES -->
+
+                <div class="content-card">
+
+                    <div class="card-heading">
+
+                        <div>
+
+                            <h3>
+                                Rutinas asignadas
+                            </h3>
+
+                            <p>
+                                Historial de asignaciones realizadas.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="assignmentsList"
+                        class="assignments-list"
+                    >
+
+                        <div class="empty-state">
+
+                            <span>
+                                ↗
+                            </span>
+
+                            <p>
+                                Cargando asignaciones...
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 VALORACIONES
+            ================================================== -->
+
+            <section
+                id="valoraciones"
+                class="page-section"
+            >
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <span class="section-tag">
+                            VALORACIÓN FÍSICA
+                        </span>
+
+                        <h2>
+                            Valora a tus usuarios
+                        </h2>
+
+                        <p>
+                            Registra la evaluación profesional
+                            realizada al usuario.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content-card">
+
+                    <div class="builder-title">
+
+                        <h3>
+                            Nueva valoración
+                        </h3>
+
+                        <p>
+                            Estos datos corresponden exclusivamente
+                            a la valoración del entrenador.
+                        </p>
+
+                    </div>
+
+
+                    <form id="evaluationForm">
+
+                        <div class="form-grid">
+
+
+                            <div class="form-group">
+
+                                <label for="evaluationUser">
+                                    Usuario
+                                </label>
+
+                                <select
+                                    id="evaluationUser"
+                                    required
+                                >
+
+                                    <option value="">
+                                        Seleccionar usuario
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="verifiedWeight">
+                                    Peso verificado
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="verifiedWeight"
+                                    step="0.01"
+                                    min="0"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="verifiedHeight">
+                                    Estatura verificada
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="verifiedHeight"
+                                    step="0.01"
+                                    min="0"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="evaluationLevel">
+                                    Nivel
+                                </label>
+
+                                <select
+                                    id="evaluationLevel"
+                                    required
+                                >
+
+                                    <option value="">
+                                        Seleccionar nivel
+                                    </option>
+
+                                    <option value="Principiante">
+                                        Principiante
+                                    </option>
+
+                                    <option value="Intermedio">
+                                        Intermedio
+                                    </option>
+
+                                    <option value="Avanzado">
+                                        Avanzado
+                                    </option>
+
+                                    <option value="Experto">
+                                        Experto
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="physicalCondition">
+                                    Condición física
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="physicalCondition"
+                                    placeholder="Evaluación profesional"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="evaluationObservations">
+                                Observaciones profesionales
+                            </label>
+
+                            <textarea
+                                id="evaluationObservations"
+                                rows="5"
+                                placeholder="Escribe tus observaciones..."
+                            ></textarea>
+
+                        </div>
+
+
+                        <div
+                            id="evaluationMessage"
+                            class="form-message"
+                        ></div>
+
+
+                        <div class="form-actions">
+
+                            <button
+                                type="submit"
+                                class="primary-btn"
+                            >
+                                Guardar valoración
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+
+                <!-- VALORACIONES EXISTENTES -->
+
+                <div class="content-card">
+
+                    <div class="card-heading">
+
+                        <div>
+
+                            <h3>
+                                Usuarios valorados
+                            </h3>
+
+                            <p>
+                                Resumen de las valoraciones realizadas.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="evaluationsList"
+                        class="evaluations-list"
+                    ></div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/entrenador.js"></script>
+
+</body>
+
+</html>

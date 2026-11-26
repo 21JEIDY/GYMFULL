@@ -1,0 +1,1208 @@
+/* =========================================================
+   GYMFULL - COMUNIDAD
+   GRIS OSCURO + VERDE NEÓN
+   ========================================================= */
+
+
+/* =========================================================
+   CONTENEDOR
+   ========================================================= */
+
+.community-container {
+
+    width: calc(100% - 185px);
+
+    min-height: 100vh;
+
+    margin-left: 185px;
+
+    padding: 55px 50px 80px;
+
+    animation: comunidadEntrada .5s ease;
+}
+
+
+/* =========================================================
+   ANIMACIÓN DE ENTRADA
+   ========================================================= */
+
+@keyframes comunidadEntrada {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   ENCABEZADO
+   ========================================================= */
+
+.community-header {
+
+    max-width: 1100px;
+
+    margin: 0 auto 38px;
+
+    text-align: center;
+}
+
+
+.section-label {
+
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: #39ff14;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    text-shadow:
+        0 0 7px #39ff14,
+        0 0 18px rgba(57, 255, 20, .5);
+}
+
+
+.community-header h1 {
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: "Lobster", cursive;
+
+    font-size: clamp(45px, 6vw, 68px);
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    letter-spacing: 1px;
+
+    text-shadow:
+        0 0 7px rgba(57, 255, 20, .8),
+        0 0 20px rgba(57, 255, 20, .35);
+}
+
+
+.community-header h1 span {
+
+    display: inline;
+
+    color: #39ff14;
+
+    background: none;
+
+    -webkit-text-fill-color: #39ff14;
+
+    text-shadow:
+        0 0 8px #39ff14,
+        0 0 20px rgba(57, 255, 20, .8),
+        0 0 35px rgba(57, 255, 20, .35);
+}
+
+
+.community-header p {
+
+    max-width: 650px;
+
+    margin: 18px auto 0;
+
+    color: #cbd5cf;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   CREAR PUBLICACIÓN
+   ========================================================= */
+
+.create-post {
+
+    position: relative;
+
+    max-width: 1000px;
+
+    margin: 0 auto 42px;
+
+    display: flex;
+
+    gap: 17px;
+
+    padding: 23px;
+
+    border: 1px solid rgba(57, 255, 20, .35);
+
+    border-radius: 18px;
+
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(57, 255, 20, .12),
+            transparent 32%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(38, 59, 44, .96),
+            rgba(15, 24, 18, .98)
+        );
+
+    box-shadow:
+        inset 0 0 30px rgba(57, 255, 20, .04),
+        0 12px 35px rgba(0, 0, 0, .45),
+        0 0 18px rgba(57, 255, 20, .08);
+
+    overflow: hidden;
+}
+
+
+.create-post::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #20b90d,
+        #39ff14,
+        #ffffff,
+        #39ff14,
+        #20b90d,
+        transparent
+    );
+
+    box-shadow:
+        0 0 8px #39ff14,
+        0 0 20px rgba(57, 255, 20, .6);
+}
+
+
+/* =========================================================
+   AVATAR
+   ========================================================= */
+
+.user-avatar {
+
+    width: 48px;
+
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 50%;
+
+    border: 2px solid #39ff14;
+
+    background:
+        radial-gradient(
+            circle,
+            #294a30,
+            #101813
+        );
+
+    font-size: 21px;
+
+    box-shadow:
+        0 0 8px #39ff14,
+        0 0 20px rgba(57, 255, 20, .35);
+}
+
+
+/* =========================================================
+   CONTENIDO CREAR
+   ========================================================= */
+
+.create-content {
+
+    width: 100%;
+}
+
+
+.create-content textarea {
+
+    width: 100%;
+
+    min-height: 105px;
+
+    padding: 15px;
+
+    resize: vertical;
+
+    outline: none;
+
+    border: 1px solid rgba(57, 255, 20, .25);
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #202a24,
+            #111815
+        );
+
+    color: #ffffff;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    transition: .25s ease;
+}
+
+
+.create-content textarea:focus {
+
+    border-color: #39ff14;
+
+    box-shadow:
+        0 0 8px rgba(57, 255, 20, .25),
+        0 0 20px rgba(57, 255, 20, .10);
+
+}
+
+
+.create-content textarea::placeholder {
+
+    color: #84918a;
+}
+
+
+/* =========================================================
+   FOOTER CREAR
+   ========================================================= */
+
+.create-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-top: 12px;
+}
+
+
+#characterCount {
+
+    color: #8d9692;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   BOTÓN PUBLICAR
+   ========================================================= */
+
+.publish-button {
+
+    padding: 12px 24px;
+
+    border: 1px solid #39ff14;
+
+    border-radius: 9px;
+
+    color: #061006;
+
+    background:
+        linear-gradient(
+            135deg,
+            #39ff14,
+            #8cff70,
+            #39ff14
+        );
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 8px rgba(57, 255, 20, .65),
+        0 0 20px rgba(57, 255, 20, .25);
+
+    transition: .25s ease;
+}
+
+
+.publish-button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 10px #39ff14,
+        0 0 25px #39ff14,
+        0 0 40px rgba(57, 255, 20, .45);
+}
+
+
+/* =========================================================
+   MURO
+   ========================================================= */
+
+.wall {
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+}
+
+
+.wall-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 20px;
+
+    padding-bottom: 14px;
+
+    border-bottom: 1px solid rgba(57, 255, 20, .18);
+}
+
+
+.wall-header h2 {
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: "Lobster", cursive;
+
+    font-size: 28px;
+
+    font-weight: 400;
+
+    text-shadow:
+        0 0 6px rgba(57, 255, 20, .5);
+}
+
+
+/* =========================================================
+   BOTÓN ACTUALIZAR
+   ========================================================= */
+
+.refresh-button {
+
+    padding: 9px 15px;
+
+    border: 1px solid rgba(57, 255, 20, .4);
+
+    border-radius: 9px;
+
+    background: rgba(57, 255, 20, .05);
+
+    color: #39ff14;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+
+.refresh-button:hover {
+
+    color: #061006;
+
+    background: #39ff14;
+
+    box-shadow:
+        0 0 12px #39ff14,
+        0 0 25px rgba(57, 255, 20, .4);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   CARDS DE PUBLICACIONES
+   ========================================================= */
+
+.post-card {
+
+    position: relative;
+
+    margin-bottom: 20px;
+
+    padding: 22px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(57, 255, 20, .28);
+
+    border-radius: 18px;
+
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(57, 255, 20, .13),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 0% 100%,
+            rgba(0, 255, 140, .07),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #263b2c,
+            #16261c 48%,
+            #09120d
+        );
+
+    box-shadow:
+        inset 0 0 25px rgba(57, 255, 20, .04),
+        0 10px 30px rgba(0, 0, 0, .45),
+        0 0 12px rgba(57, 255, 20, .08);
+
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+
+/* LÍNEA SUPERIOR */
+
+.post-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        #20b90d,
+        #39ff14,
+        #ffffff,
+        #39ff14,
+        #20b90d
+    );
+
+    box-shadow:
+        0 0 7px #39ff14,
+        0 0 18px rgba(57, 255, 20, .6);
+}
+
+
+/* CÍRCULO DE LUZ */
+
+.post-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: -50px;
+    right: -50px;
+
+    width: 130px;
+    height: 130px;
+
+    border-radius: 50%;
+
+    background: rgba(57, 255, 20, .10);
+
+    filter: blur(28px);
+
+    pointer-events: none;
+}
+
+
+.post-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: #39ff14;
+
+    box-shadow:
+        inset 0 0 35px rgba(57, 255, 20, .08),
+        0 15px 35px rgba(0, 0, 0, .55),
+        0 0 15px #39ff14,
+        0 0 35px rgba(57, 255, 20, .25);
+}
+
+
+/* =========================================================
+   CABECERA POST
+   ========================================================= */
+
+.post-top {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 18px;
+
+    z-index: 2;
+}
+
+
+.post-user {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    flex: 1;
+}
+
+
+.post-user .user-avatar {
+
+    width: 43px;
+    height: 43px;
+
+    font-size: 18px;
+}
+
+
+.post-user strong {
+
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    margin-bottom: 4px;
+}
+
+
+.post-user span {
+
+    color: #8d9692;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   OPCIONES
+   ========================================================= */
+
+.post-options {
+
+    display: flex;
+
+    gap: 6px;
+}
+
+
+.post-options button {
+
+    width: 34px;
+
+    height: 34px;
+
+    border: 1px solid rgba(57, 255, 20, .15);
+
+    border-radius: 8px;
+
+    background: rgba(57, 255, 20, .04);
+
+    color: #aeb8b2;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+
+.post-options button:hover {
+
+    color: #39ff14;
+
+    border-color: #39ff14;
+
+    background: rgba(57, 255, 20, .10);
+
+    box-shadow:
+        0 0 10px rgba(57, 255, 20, .25);
+}
+
+
+/* =========================================================
+   TEXTO PUBLICACIÓN
+   ========================================================= */
+
+.post-text {
+
+    position: relative;
+
+    z-index: 2;
+
+    margin: 0 0 18px;
+
+    color: #e4ebe6;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+}
+
+
+/* =========================================================
+   ACCIONES
+   ========================================================= */
+
+.post-actions {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid rgba(57, 255, 20, .14);
+}
+
+
+.post-actions button {
+
+    padding: 8px 13px;
+
+    border: 1px solid rgba(57, 255, 20, .12);
+
+    border-radius: 8px;
+
+    background: rgba(57, 255, 20, .03);
+
+    color: #9ca8a1;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    transition: .2s ease;
+}
+
+
+.post-actions button:hover {
+
+    color: #39ff14;
+
+    border-color: rgba(57, 255, 20, .5);
+
+    background: rgba(57, 255, 20, .08);
+
+    box-shadow:
+        0 0 10px rgba(57, 255, 20, .12);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   COMENTARIOS
+   ========================================================= */
+
+.comments {
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: 15px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid rgba(57, 255, 20, .12);
+}
+
+
+.comment {
+
+    padding: 11px 13px;
+
+    margin-bottom: 8px;
+
+    border-left: 2px solid #39ff14;
+
+    border-radius: 8px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(57, 255, 20, .08),
+            rgba(57, 255, 20, .02),
+            transparent
+        );
+
+    color: #c2cbc5;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+.comment strong {
+
+    color: #39ff14;
+
+    margin-right: 5px;
+}
+
+
+/* =========================================================
+   CAJA COMENTARIO
+   ========================================================= */
+
+.comment-box {
+
+    display: flex;
+
+    gap: 8px;
+
+    margin-top: 12px;
+}
+
+
+.comment-box input {
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 11px 12px;
+
+    outline: none;
+
+    border: 1px solid rgba(57, 255, 20, .2);
+
+    border-radius: 8px;
+
+    background: #17201b;
+
+    color: #ffffff;
+
+    transition: .2s ease;
+}
+
+
+.comment-box input:focus {
+
+    border-color: #39ff14;
+
+    box-shadow:
+        0 0 10px rgba(57, 255, 20, .15);
+}
+
+
+.comment-box input::placeholder {
+
+    color: #718078;
+}
+
+
+.comment-box button {
+
+    padding: 10px 16px;
+
+    border: 1px solid #39ff14;
+
+    border-radius: 8px;
+
+    background: #39ff14;
+
+    color: #061006;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+
+.comment-box button:hover {
+
+    box-shadow:
+        0 0 12px #39ff14,
+        0 0 25px rgba(57, 255, 20, .4);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   SIN PUBLICACIONES
+   ========================================================= */
+
+.empty-posts {
+
+    padding: 55px 25px;
+
+    text-align: center;
+
+    border: 1px dashed rgba(57, 255, 20, .35);
+
+    border-radius: 17px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(57, 255, 20, .07),
+            transparent 60%
+        );
+
+    color: #89958e;
+}
+
+
+.empty-posts h3 {
+
+    margin-bottom: 8px;
+
+    color: #39ff14;
+
+    font-family: "Lobster", cursive;
+
+    font-size: 27px;
+
+    font-weight: 400;
+
+    text-shadow:
+        0 0 8px rgba(57, 255, 20, .5);
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.modal {
+
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(0, 0, 0, .82);
+}
+
+
+.modal.show {
+
+    display: flex;
+}
+
+
+.modal-content {
+
+    position: relative;
+
+    width: min(520px, 95%);
+
+    padding: 30px;
+
+    border: 1px solid #39ff14;
+
+    border-radius: 19px;
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(57, 255, 20, .16),
+            transparent 30%
+        ),
+        linear-gradient(
+            145deg,
+            #263b2c,
+            #121b16
+        );
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, .7),
+        0 0 15px #39ff14,
+        0 0 40px rgba(57, 255, 20, .3);
+}
+
+
+.modal-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+
+.modal-header h2 {
+
+    margin: 0;
+
+    color: #39ff14;
+
+    font-family: "Lobster", cursive;
+
+    font-size: 28px;
+
+    font-weight: 400;
+
+    text-shadow:
+        0 0 8px #39ff14;
+}
+
+
+.modal-header button {
+
+    width: 35px;
+
+    height: 35px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: #ffffff;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+
+.modal-header button:hover {
+
+    color: #39ff14;
+
+    text-shadow:
+        0 0 10px #39ff14;
+}
+
+
+#editPostText {
+
+    width: 100%;
+
+    min-height: 150px;
+
+    padding: 13px;
+
+    margin-bottom: 15px;
+
+    resize: vertical;
+
+    outline: none;
+
+    border: 1px solid rgba(57, 255, 20, .25);
+
+    border-radius: 10px;
+
+    background: #17201b;
+
+    color: #ffffff;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+
+    font-size: 14px;
+}
+
+
+#editPostText:focus {
+
+    border-color: #39ff14;
+
+    box-shadow:
+        0 0 10px rgba(57, 255, 20, .2);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .community-container {
+
+        width: 100%;
+
+        margin-left: 0;
+
+        padding: 40px 25px 60px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .community-container {
+
+        padding: 35px 18px 50px;
+    }
+
+
+    .community-header h1 {
+
+        font-size: 48px;
+    }
+
+
+    .create-post {
+
+        padding: 17px;
+
+        flex-direction: column;
+    }
+
+
+    .user-avatar {
+
+        width: 44px;
+
+        height: 44px;
+    }
+
+
+    .wall-header {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .post-card {
+
+        padding: 19px;
+    }
+
+
+    .post-actions {
+
+        gap: 6px;
+    }
+
+
+    .comment-box {
+
+        flex-direction: column;
+    }
+
+
+    .comment-box button {
+
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .community-header h1 {
+
+        font-size: 40px;
+
+        letter-spacing: 0;
+    }
+
+
+    .community-header p {
+
+        font-size: 14px;
+    }
+
+
+    .create-footer {
+
+        align-items: flex-end;
+
+        flex-direction: column;
+    }
+
+
+    .publish-button {
+
+        width: 100%;
+    }
+
+
+    .post-top {
+
+        align-items: flex-start;
+    }
+
+}

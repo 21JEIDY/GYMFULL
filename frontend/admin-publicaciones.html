@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GymFull | Administración de Publicaciones</title>
+
+    <link rel="stylesheet" href="css/global.css?v=10000">
+    <link rel="stylesheet" href="css/admin.css?v=10000">
+    <link rel="stylesheet" href="css/admin-publicaciones.css?v=10008">
+    <script src="js/admin-publicaciones.js" defer></script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- BARRA LATERAL -->
+        <aside class="sidebar">
+
+            <a href="admin.html" class="sidebar-logo">
+                <span class="sidebar-logo-icon">
+                    <img src="img/LOGOOO.png" alt="GymFull">
+                </span>
+
+                <span class="sidebar-logo-text">
+                    Gym<span>Full</span>
+                </span>
+            </a>
+
+            <nav class="sidebar-menu">
+
+                <a href="admin.html" class="sidebar-link">
+                    <span class="sidebar-icon">⌂</span>
+                    <span>Inicio</span>
+                </a>
+
+                <a href="admin-dashboard.html" class="sidebar-link">
+                    <span class="sidebar-icon">◈</span>
+                    <span>Resumen general</span>
+                </a>
+
+                <a href="admin-usuarios.html" class="sidebar-link">
+                    <span class="sidebar-icon">👥</span>
+                    <span>Usuarios</span>
+                </a>
+
+                <a href="admin-comunicados.html" class="sidebar-link">
+                    <span class="sidebar-icon">📢</span>
+                    <span>Comunicados</span>
+                </a>
+
+                <a href="admin-publicaciones.html" class="sidebar-link active">
+                    <span class="sidebar-icon">💬</span>
+                    <span>Publicaciones</span>
+                </a>
+
+                <a href="admin-reportes.html" class="sidebar-link">
+                    <span class="sidebar-icon">📊</span>
+                    <span>Reportes</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="index.html" class="sidebar-link logout">
+                    <span class="sidebar-icon">↪</span>
+                    <span>Cerrar sesión</span>
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="eyebrow">GESTIÓN DE CONTENIDO</p>
+
+                    <h1>
+                        Publicaciones <span>GymFull.</span>
+                    </h1>
+
+                    <p class="subtitle">
+                        Administra el contenido y mantén activa tu comunidad.
+                    </p>
+                </div>
+
+                <div class="top-status">
+                    <span></span>
+                    Sistema activo
+                </div>
+
+            </header>
+
+
+            <!-- ESTADÍSTICAS -->
+            <section class="stats">
+
+                <article class="stat-card">
+                    <div class="stat-icon">▤</div>
+                    <p>Total publicaciones</p>
+                    <h2 id="totalPublicaciones">0</h2>
+                    <small>Contenido registrado</small>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon">♡</div>
+                    <p>Reacciones</p>
+                    <h2 id="totalReacciones">0</h2>
+                    <small>Interacciones recibidas</small>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon">☏</div>
+                    <p>Comentarios</p>
+                    <h2 id="totalComentarios">0</h2>
+                    <small>Participación de usuarios</small>
+                </article>
+
+            </section>
+
+
+            <!-- CREAR PUBLICACIÓN -->
+            <section class="content-grid">
+
+                <div class="composer panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-tag">CREAR CONTENIDO</span>
+                            <h2>Nueva publicación</h2>
+                        </div>
+
+                        <span class="neon-dot"></span>
+                    </div>
+
+                    <form id="formPublicacion">
+
+                        <label for="textoPublicacion">
+                            ¿Qué deseas compartir con la comunidad?
+                        </label>
+
+                        <textarea
+                            id="textoPublicacion"
+                            placeholder="Escribe aquí tu publicación..."
+                            required></textarea>
+
+                        <div class="image-upload">
+
+                            <label for="imagenPublicacion" class="upload-label">
+                                <span>＋</span>
+
+                                <div>
+                                    <strong>Agregar imagen</strong>
+                                    <small>Vista previa de tu imagen</small>
+                                </div>
+                            </label>
+
+                            <input
+                                type="file"
+                                id="imagenPublicacion"
+                                accept="image/*"
+                                hidden>
+
+                        </div>
+
+                        <div
+                            id="previewContainer"
+                            class="preview-container"
+                            hidden>
+
+                            <img
+                                id="previewImagen"
+                                alt="Vista previa de la publicación">
+
+                            <button type="button" id="quitarImagen">
+                                Quitar imagen ×
+                            </button>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="publish-button"
+                            id="btnPublicar">
+
+                            PUBLICAR AHORA <span>↗</span>
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- PANEL INFORMATIVO -->
+                <aside class="tips-panel">
+
+                    <span class="section-tag">
+                        GYMFULL COMMUNITY
+                    </span>
+
+                    <h2>
+                        Una comunidad más fuerte empieza aquí.
+                    </h2>
+
+                    <p>
+                        Comparte novedades, consejos y contenido que motive
+                        a cada integrante a alcanzar sus objetivos.
+                    </p>
+
+                    <div class="tips-decoration">
+                        G<span>F</span>
+                    </div>
+
+                    <div class="tips-footer">
+                        DISCIPLINA · FUERZA · CONSTANCIA
+                    </div>
+
+                </aside>
+
+            </section>
+
+
+            <!-- PUBLICACIONES RECIENTES -->
+            <section class="posts-section">
+
+                <div class="posts-heading">
+
+                    <div>
+                        <span class="section-tag">
+                            CONTENIDO PUBLICADO
+                        </span>
+
+                        <h2>Publicaciones recientes</h2>
+                    </div>
+
+                    <button
+                        id="btnActualizar"
+                        class="refresh-button"
+                        type="button">
+
+                        ↻ Actualizar
+
+                    </button>
+
+                </div>
+
+                <div id="listaPublicaciones" class="posts-list">
+
+                    <div class="loading">
+                        Cargando publicaciones...
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- NOTIFICACIONES -->
+    <div id="toast" class="toast"></div>
+
+</body>
+</html>

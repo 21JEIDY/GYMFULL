@@ -1,0 +1,50 @@
+
+    4.INICIAR SERVIDOR
+python -m uvicorn backend.main:app --reload
+
+    3. clave secreta del JWT
+setx GYMFULL_SECRET_KEY "DUx1Wx5qYr6h-BcBi_D_5vlPw9YMWD1KzcLftMwa-Hc"
+
+
+    MIRAR LA CONECCION A LA BD
+python -c "from backend.database import obtener_conexion; conexion=obtener_conexion(); print('CONEXION A POSTGRESQL CORRECTA'); conexion.close()"     
+    
+    2. INSTALADORES
+pip install "python-jose[cryptography]"
+python -m pip install "psycopg[binary]"
+pip install uvicorn 
+pip install bcrypt
+pip install fastapi
+pip install python-dotenv
+
+    1. ENTORNO VIRTUAL
+.\venv\Scripts\Activate
+python -m venv venv  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    1.eliana
+python -m venv venv --without-pip
+dir .\venv\Scripts
+.\venv\Scripts\Activate.ps1
+
+
+python -m ensurepip --upgrade
+
+python -m pip install "psycopg[binary]"
+pip install uvicorn 
+pip install bcrypt
+pip install fastapi
+pip install python-dotenv
+python -c "from backend.database import obtener_conexion; conexion=obtener_conexion(); print('CONEXION A POSTGRESQL CORRECTA'); conexion.close()"     

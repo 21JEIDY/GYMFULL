@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GymFull — Usuarios</title>
+
+    <!-- ESTILOS GLOBALES -->
+    <link rel="stylesheet" href="css/global.css?v=10000">
+
+    <!-- ESTILOS ADMIN -->
+    <link rel="stylesheet" href="css/admin.css?v=10000">
+
+    <!-- ESTILOS DE ESTA PÁGINA -->
+    <link rel="stylesheet" href="css/admin-usuarios.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         SIDEBAR ADMINISTRADOR
+         ===================================================== -->
+
+    <aside class="sidebar">
+
+        <a href="admin.html" class="sidebar-logo">
+
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GymFull">
+            </span>
+
+            <span class="sidebar-logo-text">
+                Gym<span>Full</span>
+            </span>
+
+        </a>
+
+
+        <nav class="sidebar-menu">
+
+            <a href="admin.html" class="sidebar-link">
+
+                <span class="sidebar-icon">⌂</span>
+                <span>Inicio</span>
+
+            </a>
+
+
+            <a href="admin-dashboard.html" class="sidebar-link">
+
+                <span class="sidebar-icon">◈</span>
+                <span>Resumen general</span>
+
+            </a>
+
+
+            <a href="admin-usuarios.html"
+               class="sidebar-link active">
+
+                <span class="sidebar-icon">👥</span>
+                <span>Usuarios</span>
+
+            </a>
+
+
+            <a href="admin-comunicados.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">📢</span>
+                <span>Comunicados</span>
+
+            </a>
+
+
+            <a href="admin-publicaciones.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">💬</span>
+                <span>Publicaciones</span>
+
+            </a>
+
+
+            <a href="admin-reportes.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">📊</span>
+                <span>Reportes</span>
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html"
+               class="sidebar-link logout">
+
+                <span class="sidebar-icon">↪</span>
+                <span>Cerrar sesión</span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+         ===================================================== -->
+
+    <main class="usuarios-container">
+
+
+        <!-- =================================================
+             ENCABEZADO
+             ================================================= -->
+
+        <section class="usuarios-header">
+
+            <div>
+
+                <div class="usuarios-status">
+
+                    <span></span>
+
+                    GESTIÓN DE USUARIOS
+
+                </div>
+
+
+                <h1>
+
+                    Usuarios de <span>GymFull</span>
+
+                </h1>
+
+
+                <p>
+
+                    Administra las cuentas registradas,
+                    consulta su información y crea nuevos
+                    usuarios desde este panel.
+
+                </p>
+
+            </div>
+
+
+            <div class="usuarios-header-icon">
+
+                👥
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             BARRA DE ACCIONES
+             ================================================= -->
+
+        <section class="usuarios-actions">
+
+            <div class="usuarios-actions-info">
+
+                <span>ADMINISTRACIÓN</span>
+
+                <h2>
+                    Usuarios registrados
+                </h2>
+
+                <p>
+                    Consulta y administra las cuentas de GymFull.
+                </p>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="btn-crear-usuario"
+                onclick="abrirModalCrearUsuario()"
+            >
+
+                <span>＋</span>
+
+                Crear usuario
+
+            </button>
+
+        </section>
+
+
+
+        <!-- =================================================
+             TABLA DE USUARIOS
+             ================================================= -->
+
+        <section class="usuarios-table-card">
+
+
+            <div class="usuarios-table-header">
+
+                <div>
+
+                    <span>LISTADO</span>
+
+                    <h2>
+                        Usuarios registrados
+                    </h2>
+
+                </div>
+
+
+                <div class="usuarios-table-tools">
+
+
+                    <!-- BUSCADOR -->
+
+                    <div class="usuarios-search">
+
+                        <span class="usuarios-search-icon">
+                            ⌕
+                        </span>
+
+                        <input
+                            type="search"
+                            id="buscarUsuario"
+                            placeholder="Buscar usuario..."
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+                    <!-- TOTAL -->
+
+                    <div class="usuarios-total">
+
+                        <span>Total</span>
+
+                        <strong id="totalUsuarios">
+                            0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="usuarios-table-wrapper">
+
+                <table class="usuarios-table">
+
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+
+                            <th>Usuario</th>
+
+                            <th>Correo</th>
+
+                            <th>Teléfono</th>
+
+                            <th>Rol</th>
+
+                            <th>Estado</th>
+
+                            <th>Acciones</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="listaUsuarios">
+
+                        <tr>
+
+                            <td
+                                colspan="7"
+                                class="usuarios-loading"
+                            >
+
+                                Cargando usuarios...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             INFORMACIÓN
+             ================================================= -->
+
+        <section class="usuarios-info">
+
+
+            <div class="usuarios-info-icon">
+
+                ✓
+
+            </div>
+
+
+            <div>
+
+                <span>GESTIÓN</span>
+
+                <h3>
+                    Control de cuentas
+                </h3>
+
+                <p>
+
+                    Desde este espacio puedes consultar
+                    las cuentas registradas y crear nuevos
+                    usuarios para GymFull.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FOOTER
+             ================================================= -->
+
+        <footer class="usuarios-footer">
+
+            <span>
+                Gym<span>Full</span>
+            </span>
+
+            <p>
+                Panel administrativo · Gestión de usuarios
+            </p>
+
+        </footer>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         MODAL CREAR / EDITAR USUARIO
+         ===================================================== -->
+
+    <div id="modalUsuario"
+         class="modal-usuario">
+
+
+        <div class="modal-usuario-content">
+
+
+            <div class="modal-usuario-header">
+
+                <div>
+
+                    <span>GYMFULL</span>
+
+                    <h2 id="tituloModalUsuario">
+                        Crear usuario
+                    </h2>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="modal-cerrar"
+                    onclick="cerrarModalUsuario()"
+                >
+
+                    ×
+
+                </button>
+
+            </div>
+
+
+
+            <form id="formUsuario">
+
+
+                <input
+                    type="hidden"
+                    id="idUsuario"
+                    value=""
+                >
+
+
+                <div class="form-grid">
+
+
+                    <!-- NOMBRE -->
+
+                    <div class="form-group">
+
+                        <label for="nombreUsuario">
+                            Nombre
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombreUsuario"
+                            placeholder="Nombre"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- APELLIDO -->
+
+                    <div class="form-group">
+
+                        <label for="apellidoUsuario">
+                            Apellido
+                        </label>
+
+                        <input
+                            type="text"
+                            id="apellidoUsuario"
+                            placeholder="Apellido"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- CORREO -->
+
+                    <div class="form-group">
+
+                        <label for="correoUsuario">
+                            Correo
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correoUsuario"
+                            placeholder="correo@ejemplo.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- TELÉFONO -->
+
+                    <div class="form-group">
+
+                        <label for="telefonoUsuario">
+                            Teléfono
+                        </label>
+
+                        <input
+                            type="text"
+                            id="telefonoUsuario"
+                            placeholder="Teléfono"
+                        >
+
+                    </div>
+
+
+                    <!-- CONTRASEÑA -->
+
+                    <div
+                        class="form-group"
+                        id="campoPassword"
+                    >
+
+                        <label for="passwordUsuario">
+                            Contraseña
+                        </label>
+
+                        <input
+                            type="password"
+                            id="passwordUsuario"
+                            placeholder="Mínimo 6 caracteres"
+                            minlength="6"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- ROL -->
+
+                    <div class="form-group">
+
+                        <label for="rolUsuario">
+                            Rol
+                        </label>
+
+                        <select id="rolUsuario">
+
+                            <option value="1">
+                                Usuario
+                            </option>
+
+                            <option value="2">
+                                Entrenador
+                            </option>
+
+                            <option value="3">
+                                Administrador
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- BOTONES -->
+
+                <div class="modal-usuario-actions">
+
+                    <button
+                        type="button"
+                        class="btn-modal-cancelar"
+                        onclick="cerrarModalUsuario()"
+                    >
+
+                        Cancelar
+
+                    </button>
+
+
+                    <button
+                        type="submit"
+                        class="btn-modal-guardar"
+                        id="btnGuardarUsuario"
+                    >
+
+                        Guardar cambios
+
+                    </button>
+
+                </div>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         ALERTA PERSONALIZADA
+         BLOQUEAR / DESBLOQUEAR / ELIMINAR
+         ===================================================== -->
+
+    <div
+        id="alertaGym"
+        class="alerta-gym"
+    >
+
+        <div class="alerta-box">
+
+
+            <!-- ICONO -->
+
+            <div
+                id="alertaIcono"
+                class="alerta-icono"
+            >
+                !
+            </div>
+
+
+            <!-- TÍTULO -->
+
+            <h3 id="alertaTitulo">
+                ¿Estás seguro?
+            </h3>
+
+
+            <!-- MENSAJE -->
+
+            <p id="alertaMensaje">
+                Esta acción no se puede deshacer.
+            </p>
+
+
+            <!-- BOTONES -->
+
+            <div class="alerta-botones">
+
+                <button
+                    id="alertaCancelar"
+                    type="button"
+                >
+
+                    Cancelar
+
+                </button>
+
+
+                <button
+                    id="alertaAceptar"
+                    type="button"
+                >
+
+                    Aceptar
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         ===================================================== -->
+
+    <script src="js/admin.js?v=10002"></script>
+
+
+</body>
+
+</html>

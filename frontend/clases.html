@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Clases - GymFull</title>
+
+    <link rel="stylesheet" href="css/index2.css?v=9999">
+    <link rel="stylesheet" href="css/global.css?v=9999">
+    <link rel="stylesheet" href="css/clases.css?v=9999">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <a href="index2.html" class="sidebar-logo">
+
+            <span class="sidebar-logo-icon">
+                <img src="img/LOGOOO.png" alt="GymFull">
+            </span>
+
+            <span class="sidebar-logo-text">
+                Gym<span>Full</span>
+            </span>
+
+        </a>
+
+        <nav class="sidebar-menu">
+
+            <a href="index2.html" class="sidebar-link">
+                <span class="sidebar-icon">⌂</span>
+                <span>Inicio</span>
+            </a>
+
+            <a href="rutinas.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Rutinas</span>
+            </a>
+
+            <a href="entrenadores.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Entrenadores</span>
+            </a>
+
+            <a href="clases.html" class="sidebar-link active">
+                <span class="sidebar-icon"></span>
+                <span>Clases</span>
+            </a>
+
+            <a href="comunidad.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Comunidad</span>
+            </a>
+
+            <a href="perfil.html" class="sidebar-link">
+                <span class="sidebar-icon"></span>
+                <span>Mi perfil</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="sidebar-link logout">
+                <span class="sidebar-icon">↪</span>
+                <span>Cerrar sesión</span>
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <main class="clases-container">
+
+        <h1>Clases GymFull</h1>
+
+        <p class="subtitulo-clases">
+            Encuentra una clase y reserva tu cupo.
+        </p>
+
+        <section id="listaClases">
+            <!-- Las clases se cargan desde PostgreSQL -->
+        </section>
+
+    </main>
+
+    <div class="modal" id="claseModal">
+
+        <div class="modal-content">
+
+            <button class="cerrar-modal" onclick="cerrarClaseModal()">
+                ×
+            </button>
+
+            <h2 id="modalNombreClase"></h2>
+
+            <p id="modalDescripcion"></p>
+            <p id="modalEntrenador"></p>
+            <p id="modalFecha"></p>
+            <p id="modalHora"></p>
+            <p id="modalDuracion"></p>
+            <p id="modalCupos"></p>
+            <p id="modalLugar"></p>
+
+            <button class="boton-reservar">
+                Reservar cupo
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="js/clases.js?v=9999"></script>
+
+</body>
+
+</html>
