@@ -2,7 +2,10 @@
 let publicaciones = [];
 let publicacionEditar = null;
 
-const API = "http://127.0.0.1:8000";
+const API = window.location.hostname === "localhost" ||
+    window.location.hostname === "127.0.0.1"
+    ? "http://127.0.0.1:8000"
+    : window.location.origin;
 
 // Usuario actual
 const usuario = JSON.parse(localStorage.getItem("usuario"));
@@ -132,9 +135,8 @@ function mostrarPublicaciones() {
 
                 </div>
 
-                ${
-                    post.id_usuario === usuario.id_usuario
-                    ? `
+                ${post.id_usuario === usuario.id_usuario
+                ? `
                     <div class="post-options">
 
                         <button
@@ -149,8 +151,8 @@ function mostrarPublicaciones() {
 
                     </div>
                     `
-                    : ""
-                }
+                : ""
+            }
 
             </div>
 
@@ -179,8 +181,7 @@ function mostrarPublicaciones() {
 
             <div class="comments">
 
-                ${
-                    post.comentarios.map(comentario => `
+                ${post.comentarios.map(comentario => `
                         <div class="comment">
 
                             <strong>
@@ -193,7 +194,7 @@ function mostrarPublicaciones() {
 
                         </div>
                     `).join("")
-                }
+            }
 
                 <div class="comment-box">
 

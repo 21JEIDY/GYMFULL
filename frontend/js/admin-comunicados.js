@@ -3,8 +3,20 @@
    GYMFULL - GESTIÓN DE COMUNICADOS
    Conexión con FastAPI y PostgreSQL
 ========================================= */
+// =========================================================
+// GYMFULL — ADMINISTRADOR
+// RESUMEN GENERAL
+// =========================================================
 
-const API_BASE = "http://127.0.0.1:8000";
+const API = window.location.hostname === "localhost" ||
+    window.location.hostname === "127.0.0.1"
+    ? "http://127.0.0.1:8000"
+    : window.location.origin;
+
+
+// =========================================================
+// CARGAR ESTADÍSTICAS
+// =========================================================
 const API_COMUNICADOS = `${API_BASE}/admin/comunicados`;
 
 const formulario = document.getElementById("formComunicado");
@@ -376,9 +388,8 @@ function renderizarComunicados() {
                 </div>
 
                 <div class="comunicado-item-actions">
-                    ${
-                        item.estado === "Borrador"
-                        ? `
+                    ${item.estado === "Borrador"
+                ? `
                             <button
                                 type="button"
                                 class="btn-accion-comunicado"
@@ -388,7 +399,7 @@ function renderizarComunicados() {
                                 Publicar
                             </button>
                         `
-                        : `
+                : `
                             <button
                                 type="button"
                                 class="btn-accion-comunicado"
@@ -398,7 +409,7 @@ function renderizarComunicados() {
                                 Pasar a borrador
                             </button>
                         `
-                    }
+            }
 
                     <button
                         type="button"

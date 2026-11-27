@@ -1,4 +1,17 @@
-const API_URL = "http://127.0.0.1:8000";
+// =========================================================
+// GYMFULL — ADMINISTRADOR
+// RESUMEN GENERAL
+// =========================================================
+
+const API = window.location.hostname === "localhost" ||
+    window.location.hostname === "127.0.0.1"
+    ? "http://127.0.0.1:8000"
+    : window.location.origin;
+
+
+// =========================================================
+// CARGAR ESTADÍSTICAS
+// =========================================================
 console.log("🔥 RUTINAS.JS CARGADO");
 
 let usuario = null;

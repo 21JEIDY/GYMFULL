@@ -1,5 +1,7 @@
-const API_URL = "http://127.0.0.1:8000";
-
+const API = window.location.hostname === "localhost" ||
+    window.location.hostname === "127.0.0.1"
+    ? "http://127.0.0.1:8000"
+    : window.location.origin;
 
 document.addEventListener("DOMContentLoaded", () => {
 
@@ -734,10 +736,10 @@ function escaparHTML(valor) {
 
     return String(valor)
 
-        .replace( /&/g, "&amp;" )
-        .replace( /</g, "&lt;" )
-        .replace( />/g, "&gt;" )
-        .replace( /"/g, "&quot;" )
-        .replace( /'/g, "&#039;" );
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
 
 }
